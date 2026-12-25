@@ -130,6 +130,8 @@ const WB_PREFIX = `${PREFIX}wb:data:`;
 
 /**
  * Export all Study Hub progress & whiteboard scratchpads across all courses.
+ * Note: Local AI credentials (studyhub:v1:ai:*) are intentionally excluded so
+ * progress backup files never contain private API keys.
  */
 export function exportAllProgress() {
   const data = {

@@ -248,6 +248,7 @@ export function initNotesMode(panel, ctx) {
 
   return {
     openChapter,
+    getCurrentChapter: () => chapters.find((c) => c.id === currentChapterId) || chapters[0] || null,
     refresh: () => {
       renderSidebar();
       renderChapter();

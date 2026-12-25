@@ -13,6 +13,7 @@ import {
   importAllProgress
 } from "./storage.js";
 import { initWhiteboard } from "./whiteboard.js";
+import { initTutor } from "./tutor.js";
 
 const TERM_RANK = { Winter: 1, Spring: 2, Summer: 3, Fall: 4 };
 
@@ -56,9 +57,29 @@ async function initHub() {
     syncTheme();
   });
 
-  initWhiteboard({
+  let courses = [];
+  let tutorCtrl = null;
+
+  const wbCtrl = initWhiteboard({
     scopeId: "hub",
     toggleBtn: document.getElementById("hubWbToggle"),
+    onToast: showToast,
+    onAskAI: (snap) => tutorCtrl?.askWithWhiteboard(snap)
+  });
+
+  tutorCtrl = initTutor({
+    scopeId: "hub",
+    toggleBtn: document.getElementById("hubAiToggle"),
+    getWhiteboard: () => wbCtrl,
+    getHubSummary: () => {
+      if (!courses.length) return "No courses loaded yet.";
+      return courses
+        .map((c) => {
+          const r = computeReadiness(c.id, c.counts);
+          return `- ${c.title} (${c.code || c.id}, ${c.term} ${c.year}): ${c.subtitle || ""} | Readiness: ${r.percent}% (${r.label}) | Tags: ${(c.tags || []).join(", ")}`;
+        })
+        .join("\n");
+    },
     onToast: showToast
   });
 
@@ -91,7 +112,6 @@ async function initHub() {
   const searchEl = document.getElementById("hubSearch");
   const sortEl = document.getElementById("hubSort");
 
-  let courses = [];
   try {
     const res = await fetch("./courses/registry.json");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);

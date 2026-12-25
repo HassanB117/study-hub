@@ -24,6 +24,7 @@ import { initEssaysMode } from "./modes/essays.js";
 import { initExamsMode } from "./modes/exams.js";
 import { initCramMode } from "./modes/cram.js";
 import { initWhiteboard } from "./whiteboard.js";
+import { initTutor } from "./tutor.js";
 
 function showToast(msg) {
   let el = document.querySelector(".sh-toast");
@@ -227,6 +228,7 @@ export async function mountCourse(courseSource, options = {}) {
             <div class="readiness-bar-mini"><span class="sh-readiness-bar" style="width:0%"></span></div>
             <span class="sh-readiness-text">0%</span>
           </div>
+          <button type="button" class="icon-btn sh-ai-toggle" title="Toggle AI Study Tutor (Ctrl+Shift+A)" aria-label="Toggle AI Study Tutor" aria-expanded="false">✨ AI Tutor</button>
           <button type="button" class="icon-btn sh-wb-toggle" title="Toggle side whiteboard" aria-label="Toggle whiteboard" aria-expanded="false">✏️ Board</button>
           <button type="button" class="icon-btn sh-theme-toggle" title="Switch dark/light mode" aria-label="Toggle theme">🌙</button>
         </div>
@@ -275,6 +277,8 @@ export async function mountCourse(courseSource, options = {}) {
     readinessText.textContent = `${r.percent}% · ${r.label}`;
   }
 
+  let tutorCtrl = null;
+
   function switchMode(modeId) {
     if (!tabDefs.some((t) => t.id === modeId)) return;
     currentMode = modeId;
@@ -282,6 +286,7 @@ export async function mountCourse(courseSource, options = {}) {
     root.querySelectorAll(".mode-panel").forEach((p) => p.classList.toggle("active", p.id === `mode-${modeId}`));
     const activePanel = root.querySelector(`#mode-${modeId}`);
     if (activePanel) renderMath(activePanel);
+    tutorCtrl?.refreshContext?.();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -378,9 +383,42 @@ export async function mountCourse(courseSource, options = {}) {
   updateReadiness();
   renderMath(root);
 
-  initWhiteboard({
+  const wbCtrl = initWhiteboard({
     scopeId: course.id,
     toggleBtn: root.querySelector(".sh-wb-toggle"),
+    onToast: showToast,
+    onAskAI: (snap) => tutorCtrl?.askWithWhiteboard(snap)
+  });
+
+  tutorCtrl = initTutor({
+    scopeId: course.id,
+    toggleBtn: root.querySelector(".sh-ai-toggle"),
+    course,
+    getWhiteboard: () => wbCtrl,
+    getLiveState: () => {
+      const tab = tabDefs.find((t) => t.id === currentMode);
+      const ch = ctx.modes.notes?.getCurrentChapter?.();
+      const r = computeReadiness(course.id, counts);
+      const missedIds = progress.missedMcqs || [];
+      const missedSummary = missedIds.length
+        ? (course.mcqs || [])
+            .filter((q) => missedIds.includes(q.id))
+            .slice(0, 10)
+            .map((q) => {
+              const opts = q.options || q.opts || [];
+              const correctOpt = opts[q.ans] || "";
+              const clean = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+              return `  * [${q.ch || "MCQ"}] ${clean(q.q)} (Correct answer: ${clean(correctOpt)})`;
+            })
+            .join("\n")
+        : "";
+      return {
+        activeModeLabel: tab ? tab.label : currentMode,
+        activeChapterTitle: ch ? ch.title : "",
+        readinessText: `${r.percent}% (${r.label})`,
+        missedMcqsSummary: missedSummary
+      };
+    },
     onToast: showToast
   });
 }

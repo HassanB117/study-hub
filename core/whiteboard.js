@@ -58,9 +58,10 @@ function isDark() {
   return document.documentElement.getAttribute("data-theme") === "dark";
 }
 
-function resolveColor(colorId) {
+function resolveColor(colorId, darkOverride = null) {
   const entry = PALETTE.find((c) => c.id === colorId) || PALETTE[0];
-  return isDark() ? entry.dark : entry.light;
+  const dark = darkOverride === null ? isDark() : !!darkOverride;
+  return dark ? entry.dark : entry.light;
 }
 
 function distToSegment(px, py, x1, y1, x2, y2) {
@@ -174,9 +175,9 @@ function drawGridBackground(ctx, width, height, view, gridType, dark) {
   ctx.restore();
 }
 
-function drawObject(ctx, obj) {
+function drawObject(ctx, obj, darkOverride = null) {
   ctx.save();
-  const strokeColor = resolveColor(obj.color);
+  const strokeColor = resolveColor(obj.color, darkOverride);
   ctx.strokeStyle = strokeColor;
   ctx.fillStyle = strokeColor;
   ctx.lineCap = "round";
@@ -293,9 +294,9 @@ function getSavedWidth() {
 
 /**
  * Initialize the Study Hub Whiteboard docked panel and wire it to header toggle button(s).
- * @param {object} options - { scopeId, toggleBtn, onToast }
+ * @param {object} options - { scopeId, toggleBtn, onToast, onAskAI }
  */
-export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = null } = {}) {
+export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = null, onAskAI = null } = {}) {
   // Remove any previously mounted drawer if re-initialized
   document.querySelector(".wb-drawer")?.remove();
 
@@ -345,6 +346,7 @@ export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = nu
       </div>
 
       <div class="wb-header-actions">
+        ${onAskAI ? `<button type="button" class="wb-mini-btn wb-ask-ai-btn" title="Send this whiteboard page to AI Study Tutor">✨ Ask AI</button>` : ""}
         <button type="button" class="wb-mini-btn wb-grid-btn" title="Switch paper background">⁘</button>
         <button type="button" class="wb-mini-btn wb-export-btn" title="Download page as PNG">⬇ PNG</button>
         <button type="button" class="wb-mini-btn wb-close-btn" title="Close Whiteboard (Esc)">✕</button>
@@ -887,13 +889,12 @@ export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = nu
     goToPage(Math.min(board.pageIdx, board.pages.length - 1));
   });
 
-  // Export crisp 2x PNG
-  drawer.querySelector(".wb-export-btn").addEventListener("click", () => {
+  function renderSnapshotCanvas({ forceLight = false, dpr = 2 } = {}) {
     commitTextEditor();
-    const dpr = 2;
     const rect = stage.getBoundingClientRect();
-    const outW = Math.max(600, Math.round(rect.width));
-    const outH = Math.max(500, Math.round(rect.height));
+    const outW = Math.max(600, Math.round(rect.width || panelWidth || 640));
+    const outH = Math.max(500, Math.round(rect.height || 620));
+    const dark = forceLight ? false : isDark();
 
     const off = document.createElement("canvas");
     off.width = outW * dpr;
@@ -901,13 +902,34 @@ export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = nu
     const octx = off.getContext("2d");
     octx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    drawGridBackground(octx, outW, outH, view, board.grid, isDark());
+    drawGridBackground(octx, outW, outH, view, board.grid, dark);
     octx.save();
     octx.translate(view.tx, view.ty);
     octx.scale(view.scale, view.scale);
-    currentPage().objects.forEach((obj) => drawObject(octx, obj));
+    currentPage().objects.forEach((obj) => drawObject(octx, obj, dark));
     octx.restore();
+    return off;
+  }
 
+  function captureSnapshot({ forceLight = true, dpr = 1.5 } = {}) {
+    const page = currentPage();
+    const hasInk = (page.objects || []).length > 0;
+    const off = renderSnapshotCanvas({ forceLight, dpr });
+    const dataUrl = off.toDataURL("image/png");
+    const base64 = dataUrl.split(",")[1] || "";
+    return {
+      dataUrl,
+      base64,
+      mimeType: "image/png",
+      hasInk,
+      pageNum: board.pageIdx + 1,
+      totalPages: board.pages.length
+    };
+  }
+
+  // Export crisp 2x PNG
+  drawer.querySelector(".wb-export-btn").addEventListener("click", () => {
+    const off = renderSnapshotCanvas({ forceLight: false, dpr: 2 });
     const a = document.createElement("a");
     a.href = off.toDataURL("image/png");
     a.download = `${scopeId}-whiteboard-p${board.pageIdx + 1}.png`;
@@ -915,6 +937,11 @@ export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = nu
     a.click();
     a.remove();
     onToast?.("Whiteboard PNG exported.");
+  });
+
+  drawer.querySelector(".wb-ask-ai-btn")?.addEventListener("click", () => {
+    const snap = captureSnapshot({ forceLight: true, dpr: 1.5 });
+    onAskAI?.(snap);
   });
 
   // Drag left-edge resizer
@@ -958,7 +985,11 @@ export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = nu
 
   // Open / Close toggle
   function setOpen(next) {
-    isOpen = !!next;
+    const target = !!next;
+    if (target && !isOpen) {
+      window.dispatchEvent(new CustomEvent("studyhub:drawer-open", { detail: { id: "whiteboard" } }));
+    }
+    isOpen = target;
     commitTextEditor();
     document.body.classList.toggle("wb-open", isOpen);
     drawer.setAttribute("aria-hidden", String(!isOpen));
@@ -972,6 +1003,12 @@ export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = nu
       setTimeout(resizeCanvas, 280);
     }
   }
+
+  window.addEventListener("studyhub:drawer-open", (e) => {
+    if (e.detail?.id !== "whiteboard" && isOpen) {
+      setOpen(false);
+    }
+  });
 
   toggleBtn?.addEventListener("click", () => setOpen(!isOpen));
   drawer.querySelector(".wb-close-btn").addEventListener("click", () => setOpen(false));
@@ -1045,6 +1082,8 @@ export function initWhiteboard({ scopeId = "hub", toggleBtn = null, onToast = nu
     open: () => setOpen(true),
     close: () => setOpen(false),
     toggle: () => setOpen(!isOpen),
-    isOpen: () => isOpen
+    isOpen: () => isOpen,
+    captureSnapshot,
+    hasInk: () => (currentPage().objects || []).length > 0
   };
 }

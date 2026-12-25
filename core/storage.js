@@ -126,22 +126,29 @@ export function computeReadiness(courseId, counts = {}) {
   return { percent, label: summaryLabel, started };
 }
 
+const WB_PREFIX = `${PREFIX}wb:data:`;
+
 /**
- * Export all Study Hub progress across all courses to a portable JSON object.
+ * Export all Study Hub progress & whiteboard scratchpads across all courses.
  */
 export function exportAllProgress() {
   const data = {
     version: 1,
     exportedAt: new Date().toISOString(),
     theme: getTheme(),
-    courses: {}
+    courses: {},
+    whiteboards: {}
   };
   try {
     for (let i = 0; i < localStorage.length; i++) {
       const key = localStorage.key(i);
-      if (key && key.startsWith(COURSE_PREFIX)) {
+      if (!key) continue;
+      if (key.startsWith(COURSE_PREFIX)) {
         const courseId = key.slice(COURSE_PREFIX.length);
         data.courses[courseId] = JSON.parse(localStorage.getItem(key) || "{}");
+      } else if (key.startsWith(WB_PREFIX)) {
+        const scopeId = key.slice(WB_PREFIX.length);
+        data.whiteboards[scopeId] = JSON.parse(localStorage.getItem(key) || "{}");
       }
     }
   } catch {
@@ -151,7 +158,7 @@ export function exportAllProgress() {
 }
 
 /**
- * Import a previously exported progress JSON object.
+ * Import a previously exported progress & whiteboard JSON object.
  */
 export function importAllProgress(payload) {
   if (!payload || typeof payload !== "object" || !payload.courses) {
@@ -165,6 +172,17 @@ export function importAllProgress(payload) {
     if (prog && typeof prog === "object") {
       saveCourseProgress(courseId, { ...defaultCourseProgress(), ...prog });
       count++;
+    }
+  }
+  if (payload.whiteboards && typeof payload.whiteboards === "object") {
+    for (const [scopeId, wb] of Object.entries(payload.whiteboards)) {
+      if (wb && typeof wb === "object") {
+        try {
+          localStorage.setItem(`${WB_PREFIX}${scopeId}`, JSON.stringify(wb));
+        } catch {
+          // ignore
+        }
+      }
     }
   }
   return count;

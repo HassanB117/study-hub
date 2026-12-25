@@ -206,6 +206,7 @@ export function initFlashcardsMode(panel, ctx) {
   document.addEventListener("keydown", (e) => {
     if (ctx.getCurrentMode() !== "flashcards") return;
     if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
+    if (document.querySelector(".wb-drawer:hover")) return;
     if (e.code === "Space") {
       e.preventDefault();
       flip();

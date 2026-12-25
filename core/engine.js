@@ -23,6 +23,7 @@ import { initMcqMode } from "./modes/mcq.js";
 import { initEssaysMode } from "./modes/essays.js";
 import { initExamsMode } from "./modes/exams.js";
 import { initCramMode } from "./modes/cram.js";
+import { initWhiteboard } from "./whiteboard.js";
 
 function showToast(msg) {
   let el = document.querySelector(".sh-toast");
@@ -226,6 +227,7 @@ export async function mountCourse(courseSource, options = {}) {
             <div class="readiness-bar-mini"><span class="sh-readiness-bar" style="width:0%"></span></div>
             <span class="sh-readiness-text">0%</span>
           </div>
+          <button type="button" class="icon-btn sh-wb-toggle" title="Toggle side whiteboard" aria-label="Toggle whiteboard" aria-expanded="false">✏️ Board</button>
           <button type="button" class="icon-btn sh-theme-toggle" title="Switch dark/light mode" aria-label="Toggle theme">🌙</button>
         </div>
       </div>
@@ -375,4 +377,10 @@ export async function mountCourse(courseSource, options = {}) {
 
   updateReadiness();
   renderMath(root);
+
+  initWhiteboard({
+    scopeId: course.id,
+    toggleBtn: root.querySelector(".sh-wb-toggle"),
+    onToast: showToast
+  });
 }

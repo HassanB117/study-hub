@@ -12,6 +12,7 @@ import {
   triggerProgressDownload,
   importAllProgress
 } from "./storage.js";
+import { initWhiteboard } from "./whiteboard.js";
 
 const TERM_RANK = { Winter: 1, Spring: 2, Summer: 3, Fall: 4 };
 
@@ -53,6 +54,12 @@ async function initHub() {
   themeBtn.addEventListener("click", () => {
     setTheme(getTheme() === "dark" ? "light" : "dark");
     syncTheme();
+  });
+
+  initWhiteboard({
+    scopeId: "hub",
+    toggleBtn: document.getElementById("hubWbToggle"),
+    onToast: showToast
   });
 
   // Export / Import progress backup

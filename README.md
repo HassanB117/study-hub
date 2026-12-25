@@ -8,6 +8,7 @@ A zero-build, static **Study Hub** powered by one shared interactive engine (`co
 - **Separate Course Pages (`courses/<slug>.html`)**: Thin ~18-line HTML shells linking to the shared engine and each course's JSON data.
 - **Ready-to-Use Content Objects (`core/blocks.js`)**: `callout`, `trap`, `compare`, `table`, `pills`, `formula-list`, `example`, `flow`, `stat-grid`, `checklist`, `grid`, and custom `widget` slots.
 - **Automatic Study Modes**: Overview & Blueprint, Study Notes, 3D Flashcards, MCQ Practice & Quick Mock, Solved Exercises, Scenarios & Self-Graded Rubrics, Full Timed Mock Exams, and Printable 1-Page Cram Sheet.
+- **Docked Side Whiteboard (`core/whiteboard.js`)**: Toggle from the header (`✏️ Board`) on any page to dock a resizable vector whiteboard on the right while smoothly shifting the page left — with Pen, Highlighter, Shapes, Arrows, Text, Stroke Eraser, Pan/Zoom, Dot/Grid/Ruled/Blank paper, multi-page scratchpads auto-saved per course, Dark/Light auto-ink, Undo/Redo, and PNG export.
 - **Lazy Math & Arabic Support**: Automatically loads KaTeX when `features.math` is `true` and Cairo font when `features.arabic` is `true`.
 - **AI-Ready Workflow**: Includes `AGENTS.md` and `.agents/skills/add-course/SKILL.md` so any future AI session adds new courses consistently.
 

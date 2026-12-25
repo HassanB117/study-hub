@@ -1,0 +1,2096 @@
+{
+  "id": "bus-comm-final",
+  "title": "Business Communication & Research Methods",
+  "code": "BUS COMM",
+  "badge": "35/35",
+  "term": "Fall",
+  "year": 2026,
+  "createdAt": "2026-12-25",
+  "subtitle": "Chapters 6–13 · 40 MCQs (20 pts) + 5 Essays (15 pts)",
+  "features": {
+    "math": false,
+    "arabic": false
+  },
+  "parts": [
+    {
+      "id": "A",
+      "label": "Part A · Business Communication",
+      "accent": "a"
+    },
+    {
+      "id": "B",
+      "label": "Part B · Research Methods",
+      "accent": "b"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch6",
+      "number": 6,
+      "part": "A",
+      "accent": "a",
+      "shortTitle": "Business Comm, Mgmt & Success",
+      "title": "Chapter 6: Business Communication, Management, and Success",
+      "subtitle": "Foundations of workplace communication, audiences, effective messages, PAIBOC, and creative thinking.",
+      "meta": "22 slides · 5 topics",
+      "sections": [
+        {
+          "title": "1. What is Business Communication? (Verbal vs. Nonverbal)",
+          "badge": "Core Concept",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"mini-box accent-a\" style=\"margin-bottom:14px;\">\n            <h4>Definition</h4>\n            <p style=\"margin:0;\"><strong>Business communication</strong> is a specialized branch of general communication specifically concerned with <strong>business activities</strong> (communication between or among parties regarding business-related functions). Its process, methods, types, and principles are nearly the same as general communication — the basic difference lies in the <strong>area of application</strong>.</p>\n          </div>\n          <div class=\"card-grid-2\">\n            <div class=\"mini-box accent-a\">\n              <h4>🗣️ Verbal Communication (Words — Spoken or Written)</h4>\n              <ul class=\"clean-list\">\n                <li>Face-to-face / phone conversations &amp; meetings</li>\n                <li>E-mail and voice-mail messages</li>\n                <li>Letters, memos, and reports</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-b\">\n              <h4>👀 Nonverbal Communication (No Words)</h4>\n              <ul class=\"clean-list\">\n                <li>Pictures and company logos</li>\n                <li>Gestures and body language</li>\n                <li><strong>Who sits where</strong> at a meeting</li>\n                <li><strong>How long a visitor is kept waiting</strong></li>\n              </ul>\n            </div>\n          </div>\n          <div class=\"trap-box\">\n            <strong>⚠️ Exam Trap:</strong> Emails, letters, memos, and reports are <strong>Verbal</strong> (because they use words!). Logos, seating arrangements, and waiting time are <strong>Nonverbal</strong>.\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "2. Workplace Challenges, 4 Myths & Business vs. School Writing",
+          "badge": "MCQ Favorite",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box accent-warn\">\n              <h4>🚫 4 Myths About Workplace Writing (All FALSE!)</h4>\n              <ul class=\"clean-list\">\n                <li><em>\"Secretaries will do all my writing.\"</em></li>\n                <li><em>\"I'll use form letters or templates when I need to write.\"</em></li>\n                <li><em>\"I'm being hired as an accountant, not a writer.\"</em></li>\n                <li><em>\"I'll just pick up the phone.\"</em></li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>🌍 Workplace Challenges</h4>\n              <ul class=\"clean-list\">\n                <li>Good communication skills are <strong>vital</strong> in today’s workplace.</li>\n                <li>Technology makes the globe a <strong>smaller</strong> and <strong>busier</strong> place — messages must be understood <strong>immediately</strong>.</li>\n                <li>Better communication skills = better chance for <strong>success</strong>.</li>\n              </ul>\n            </div>\n          </div>\n          <div class=\"mini-box\" style=\"margin-top:14px;\">\n            <h4>🎓 Business Writing vs. School Writing — Differ in 7 Areas:</h4>\n            <div class=\"pill-list\">\n              <span class=\"pill-item\">1. Purpose</span>\n              <span class=\"pill-item\">2. Audience</span>\n              <span class=\"pill-item\">3. Information</span>\n              <span class=\"pill-item\">4. Organization</span>\n              <span class=\"pill-item\">5. Style</span>\n              <span class=\"pill-item\">6. Document design</span>\n              <span class=\"pill-item\">7. Visuals</span>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "3. Internal vs. External Audiences",
+          "badge": "Comparison",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr>\n                  <th>Audience Type</th>\n                  <th>Who They Are</th>\n                  <th>Examples from Slides (Fig 1.1 &amp; Fig 1.2)</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr>\n                  <td>Internal Audiences<br><span class=\"muted-text\">(Inside the org)</span></td>\n                  <td>\n                    • <strong>Supervisors / Superiors</strong> (upward)<br>\n                    • <strong>Peers</strong> (sideways / same level)<br>\n                    • <strong>Subordinates</strong> (downward)\n                  </td>\n                  <td>For <em>Sales Manager—West</em>: VP Sales &amp; President (superiors); Sales Managers East/Midwest/International (peers); District 1–3 Managers &amp; Sales Reps (subordinates).</td>\n                </tr>\n                <tr>\n                  <td>External Audiences<br><span class=\"muted-text\">(Outside the org)</span></td>\n                  <td>\n                    • Customers / Stockholders<br>\n                    • Unions / Government Agencies<br>\n                    • Press / General Public\n                  </td>\n                  <td>Clients, Investors, Lenders, Suppliers/Vendors, Distributors/Retailers, Legislators, Courts, Foreign governments, Media, Trade associations, Competitors, Special interest groups, Employment agencies, Subsidiaries, Professional services (auditors, legal).</td>\n                </tr>\n              </tbody>\n            </table>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "4. Purposes, Costs of Bad Writing & 5 Criteria for Effective Messages",
+          "badge": "Essay Goldmine",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-3\">\n            <div class=\"mini-box accent-a\">\n              <h4>🎯 3 Basic Purposes</h4>\n              <ul class=\"clean-list\">\n                <li><strong>To inform</strong></li>\n                <li><strong>To request or to persuade</strong></li>\n                <li><strong>To build goodwill</strong></li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-red\">\n              <h4>💸 Bad Writing Wastes Time By:</h4>\n              <ul class=\"clean-list\">\n                <li>Taking more time to read</li>\n                <li>Requiring more time to revise</li>\n                <li>Confusing ideas</li>\n                <li>Delaying action</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-green\">\n              <h4>✅ 5 Effective Message Criteria</h4>\n              <ul class=\"clean-list\">\n                <li>Is <strong>clear</strong></li>\n                <li>Is <strong>complete</strong></li>\n                <li>Is <strong>correct</strong></li>\n                <li><strong>Saves the reader’s time</strong></li>\n                <li><strong>Builds goodwill</strong></li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "5. Analyzing Situations, PAIBOC & Creative Thinking",
+          "badge": "High Priority",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<p style=\"margin-top:0;\"><strong>5 Questions to Analyze Any Business Communication Situation:</strong> (1) What’s at stake—to whom? (2) Should you send a message? (3) What channel should you use? (4) What should you say? (5) How should you say it?</p>\n          <h4 style=\"margin:14px 0 8px;\">The PAIBOC Framework (Memorize Every Letter!)</h4>\n          <div class=\"paiboc-grid\">\n            <div class=\"paiboc-item\">\n              <span class=\"paiboc-letter\">P</span>\n              <strong>Purposes</strong>\n              <span>What are your purposes in writing?</span>\n            </div>\n            <div class=\"paiboc-item\">\n              <span class=\"paiboc-letter\">A</span>\n              <strong>Audiences</strong>\n              <span>Who is (are) your audiences?</span>\n            </div>\n            <div class=\"paiboc-item\">\n              <span class=\"paiboc-letter\">I</span>\n              <strong>Information</strong>\n              <span>What information must your message include?</span>\n            </div>\n            <div class=\"paiboc-item\">\n              <span class=\"paiboc-letter\">B</span>\n              <strong>Benefits</strong>\n              <span>What reasons or reader benefits support your position?</span>\n            </div>\n            <div class=\"paiboc-item\">\n              <span class=\"paiboc-letter\">O</span>\n              <strong>Objections</strong>\n              <span>What objections can you expect your reader(s) to have?</span>\n            </div>\n            <div class=\"paiboc-item\">\n              <span class=\"paiboc-letter\">C</span>\n              <strong>Context</strong>\n              <span>How will the context affect reader response?</span>\n            </div>\n          </div>\n          <div class=\"mini-box accent-b\" style=\"margin-top:14px;\">\n            <h4>💡 Thinking Creatively</h4>\n            <p style=\"margin:0 0 6px;\">Essential to business success; often means <strong>shedding common paradigms</strong>. Three ways to become more creative:</p>\n            <ul class=\"clean-list\">\n              <li><strong>Brainstorming</strong></li>\n              <li><strong>Working within limits</strong></li>\n              <li><strong>Consciously seeking problems or dissonances</strong> that need work</li>\n            </ul>\n          </div>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "number": 7,
+      "part": "A",
+      "accent": "a",
+      "shortTitle": "Planning, Writing & Revising",
+      "title": "Chapter 7: Messages — Planning, Writing, and Revising",
+      "subtitle": "The flexible 3-stage writing process, time allocation, planning techniques, revising vs. editing vs. proofreading, cycling, and form letters.",
+      "meta": "21 slides · 5 topics",
+      "sections": [
+        {
+          "title": "1. The 3 Writing Activities & Process Flexibility",
+          "badge": "Core Process",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-3\">\n            <div class=\"mini-box accent-a\">\n              <h4>1. Planning</h4>\n              <ul class=\"clean-list\">\n                <li>Analyzing the problem</li>\n                <li>Defining your purposes</li>\n                <li>Analyzing the audience</li>\n                <li>Gathering needed information</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-b\">\n              <h4>2. Writing</h4>\n              <ul class=\"clean-list\">\n                <li>Putting words on paper or on a screen</li>\n                <li>Can be lists, fragmentary notes, or a formal draft</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-hl\">\n              <h4>3. Revising</h4>\n              <ul class=\"clean-list\">\n                <li>Evaluating work against goals</li>\n                <li>Getting feedback from someone else</li>\n                <li>Editing for standard English</li>\n                <li>Proofreading final copy for typos</li>\n              </ul>\n            </div>\n          </div>\n          <div class=\"card-grid-2\" style=\"margin-top:14px;\">\n            <div class=\"mini-box\">\n              <h4>🔄 4 Rules of Process Flexibility</h4>\n              <ul class=\"clean-list\">\n                <li>Activities do <strong>NOT</strong> have to come in order.</li>\n                <li>You do <strong>NOT</strong> have to finish one activity to start another.</li>\n                <li>You may do an activity <strong>several times</strong>, not just once.</li>\n                <li>Most writers do <strong>NOT</strong> use all activities for every document.</li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>✅ 7 Good Process Habits (\"Does it matter?\")</h4>\n              <ul class=\"clean-list\">\n                <li>Realize the <strong>first draft</strong> can be revised.</li>\n                <li>Write regularly &amp; break big jobs into <strong>smaller chunks</strong>.</li>\n                <li>Have <strong>clear goals</strong> for purpose and audience.</li>\n                <li>Have <strong>several different</strong> strategies; use rules <strong>flexibly</strong>.</li>\n                <li><strong>Edit after the draft is complete</strong> (not while drafting!).</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "2. Time Allocation: The 1/3 – 1/3 – 1/3 Rule",
+          "badge": "Must Memorize",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<p style=\"margin-top:0;\">To get the best results from limited time, spend <strong>only one-third</strong> of your time actually writing:</p>\n          <div class=\"time-bar\">\n            <div class=\"time-seg seg-plan\">1/3 Planning<br><small>Analyze, gather, organize</small></div>\n            <div class=\"time-seg seg-write\">1/3 Writing<br><small>Create the draft</small></div>\n            <div class=\"time-seg seg-revise\">1/3 Revising<br><small>Evaluate, revise, edit, proofread</small></div>\n          </div>\n          <div class=\"mini-box\" style=\"margin-top:12px;\">\n            <h4>⏱️ Figure 4.1 Memo Example (Total Time: 6 Hours)</h4>\n            <ul class=\"clean-list\">\n              <li><strong>Planning (1.5 hours):</strong> Understand policy, answer PAIBOC questions, think about document design, organize message.</li>\n              <li><strong>Writing (1.5 hours):</strong> Create a draft.</li>\n              <li><strong>Revising (3.0 hours — half the total time!):</strong> Reread draft, measure against PAIBOC, revise, ask for feedback, revise from feedback, edit grammar, run spell-check, proof by eye, initial memo, duplicate &amp; distribute.</li>\n            </ul>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "3. Planning Techniques & Customized Planning Guides",
+          "badge": "Application",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"mini-box accent-a\" style=\"margin-bottom:14px;\">\n            <h4>🧠 5 Pre-Writing Planning Techniques (Before Writing or Speaking)</h4>\n            <div class=\"pill-list\">\n              <span class=\"pill-item\">1. Brainstorm</span>\n              <span class=\"pill-item\">2. Freewrite</span>\n              <span class=\"pill-item\">3. Cluster</span>\n              <span class=\"pill-item\">4. Talk to Your Audiences</span>\n              <span class=\"pill-item\">5. Storyboard</span>\n            </div>\n          </div>\n          <div class=\"card-grid-2\">\n            <div class=\"mini-box\">\n              <h4>✈️ Trip Report Guide</h4>\n              <ul class=\"clean-list\">\n                <li>Big picture (can we go forward?)</li>\n                <li>Criteria / Goals &amp; What we did</li>\n                <li>Why we know enough to go forward</li>\n                <li>Next steps</li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>📑 Proposal Guide</h4>\n              <ul class=\"clean-list\">\n                <li>Customer’s Concern #1–#4 paired with Our Proposal/Answer</li>\n                <li>Ask for Action</li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>📧 E-mail Message Guide</h4>\n              <ul class=\"clean-list\">\n                <li>My Purpose &amp; Points I want to make</li>\n                <li>Document(s) to attach</li>\n                <li>Next steps</li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>💳 Credit Rejection Guide</h4>\n              <ul class=\"clean-list\">\n                <li>Reason → Refusal</li>\n                <li>Alternative (layaway, co-signer, more info)</li>\n                <li>Goodwill ending</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "4. Revising vs. Editing vs. Proofreading (Crucial Distinction!)",
+          "badge": "Exam Trap",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr>\n                  <th>Stage</th>\n                  <th>Exact Slide Definition</th>\n                  <th>What You Fix</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr>\n                  <td>Revising</td>\n                  <td>Making changes that will better satisfy your <strong>purposes</strong> and your <strong>audience</strong>.</td>\n                  <td>Big picture: Content &amp; Clarity, Organization &amp; Layout, Style &amp; Tone (Fig 4.4 checklist).</td>\n                </tr>\n                <tr>\n                  <td>Editing</td>\n                  <td>Making <strong>surface-level changes</strong> that make the document <strong>grammatically correct</strong>.</td>\n                  <td>Grammar, sentence mechanics, punctuation, standard English rules.</td>\n                </tr>\n                <tr>\n                  <td>Proofreading</td>\n                  <td>Checking to be sure the document is free from <strong>typographical errors</strong>.</td>\n                  <td>Typos, spelling slips, missing words, formatting glitches on final copy.</td>\n                </tr>\n              </tbody>\n            </table>\n          </div>\n          <div class=\"trap-box\">\n            <strong>⚠️ Exam Trap:</strong> Fixing a missing paragraph or reorganizing for your audience = <strong>Revising</strong>. Fixing verb tense/grammar = <strong>Editing</strong>. Catching \"teh\" instead of \"the\" = <strong>Proofreading</strong>.\n          </div>\n          <div class=\"card-grid-3\" style=\"margin-top:14px;\">\n            <div class=\"mini-box\">\n              <h4>📋 Fig 4.4: Content &amp; Clarity</h4>\n              <ul class=\"clean-list\">\n                <li>Meets needs of organization &amp; reader (and makes you look good)?</li>\n                <li>All info readers need to understand &amp; act?</li>\n                <li>All information accurate?</li>\n                <li>Each sentence clear &amp; free of contradictory statements?</li>\n                <li>Generalizations &amp; benefits backed by adequate supporting detail?</li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>📐 Fig 4.4: Organization &amp; Layout</h4>\n              <ul class=\"clean-list\">\n                <li>Organization pattern appropriate for purposes, audience &amp; situation?</li>\n                <li>Smooth transitions between ideas &amp; within paragraphs?</li>\n                <li>Design makes info easy to find &amp; visually inviting?</li>\n                <li>Points emphasized by layout deserve emphasis?</li>\n                <li>First and last paragraphs effective?</li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>✨ Fig 4.4: Style &amp; Tone</h4>\n              <ul class=\"clean-list\">\n                <li>Is the message easy to read?</li>\n                <li>Is the message friendly and free from biased language?</li>\n                <li>Does the message build goodwill?</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "5. Feedback, Cycling, Form Letters & Boilerplate",
+          "badge": "Key Terms",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box accent-b\">\n              <h4>🔁 Cycling &amp; Reader Questions (Fig 4.6)</h4>\n              <p style=\"margin:0 0 8px;\"><strong>Cycling</strong> is the process of <em>drafting → getting feedback → revising → getting more feedback</em>.</p>\n              <ul class=\"clean-list\">\n                <li><strong>Outline/Planning draft:</strong> On the right track? Topics to add or cut?</li>\n                <li><strong>Revising draft:</strong> Satisfies purposes? Adapted to audience? Clear? Needs development?</li>\n                <li><strong>Polishing draft:</strong> Word choice/sentence structure? Inconsistencies? Typos? Effective design?</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>📄 Form Letter vs. Boilerplate</h4>\n              <ul class=\"clean-list\">\n                <li><strong>Form letter:</strong> A <em>prewritten fill-in-the-blank letter</em> designed for routine situations.</li>\n                <li><strong>Boilerplate:</strong> Language — <em>sentences, paragraphs, even pages</em> — from a previous document that a writer includes in a new document.</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8",
+      "number": 8,
+      "part": "A",
+      "accent": "a",
+      "shortTitle": "Designing Documents, Slides & Screens",
+      "title": "Chapter 8: Designing Documents, Slides, and Screens",
+      "subtitle": "Paper design, white space, headings, justified vs. ragged margins, presentation slides & colors, web pages, and design testing.",
+      "meta": "20 slides · 4 topics",
+      "sections": [
+        {
+          "title": "1. Benefits of Good Design & 5 Paper Page Design Rules",
+          "badge": "Essay Favorite",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box accent-green\">\n              <h4>✨ 6 Benefits of Good Document Design</h4>\n              <ul class=\"clean-list\">\n                <li>Saves <strong>time</strong> and <strong>money</strong></li>\n                <li>Reduces <strong>legal problems</strong></li>\n                <li>Builds <strong>goodwill</strong></li>\n                <li>Looks inviting, friendly, and easy-to-read</li>\n                <li>Enhances your <strong>credibility</strong></li>\n                <li>Builds a professional and competent image</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>📄 5 Paper Page Design Guidelines</h4>\n              <ul class=\"clean-list\">\n                <li>Use <strong>white space</strong> for separation and emphasis (create via: <em>headings, mix of paragraph lengths, lists</em>).</li>\n                <li>Use <strong>headings</strong> to group points and divide into sections.</li>\n                <li>Limit words set in <strong>all CAPS</strong>.</li>\n                <li>Use <strong>no more than two fonts</strong>.</li>\n                <li>Decide whether to <strong>justify margins</strong> based on situation &amp; audience.</li>\n              </ul>\n            </div>\n          </div>\n          <div class=\"mini-box\" style=\"margin-top:14px;\">\n            <h4>🏷️ 3 Rules for Good Headings</h4>\n            <ul class=\"clean-list\">\n              <li>Make headings <strong>specific</strong>.</li>\n              <li>Make each heading cover <strong>all the material</strong> until the next heading.</li>\n              <li>Keep headings at any <strong>one level parallel</strong> (all nouns, all complete sentences, or all questions).</li>\n            </ul>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "2. Justified Margins vs. Ragged Margins",
+          "badge": "Comparison",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr>\n                  <th>Use Justified Margins When You...</th>\n                  <th>Use Ragged (Left-Aligned) Margins When You...</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr>\n                  <td>Can use <strong>proportional typefaces</strong></td>\n                  <td>Do <strong>NOT</strong> have proportional typefaces</td>\n                </tr>\n                <tr>\n                  <td>Want a <strong>more formal</strong> look</td>\n                  <td>Want a <strong>less formal</strong> look</td>\n                </tr>\n                <tr>\n                  <td>Want to use <strong>as few pages as possible</strong></td>\n                  <td>Want to <strong>revise one page without reprinting all</strong></td>\n                </tr>\n                <tr>\n                  <td>Write to <strong>skilled readers</strong></td>\n                  <td>Use <strong>very short line lengths</strong></td>\n                </tr>\n              </tbody>\n            </table>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "3. Presentation Slide Design & Colors (Professor's Example Topic!)",
+          "badge": "High Priority",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box accent-a\">\n              <h4>📽️ 5 Slide Design Rules</h4>\n              <ul class=\"clean-list\">\n                <li>Use a <strong>big font</strong>.</li>\n                <li>Use <strong>bullet-point phrases</strong> (not long sentences).</li>\n                <li>Use clear, concise language and appropriate clip art.</li>\n                <li>Make only <strong>three to five (3–5) points</strong> per slide.</li>\n                <li>Customize slides with company logo, charts, and scanned-in photos/drawings.</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-b\">\n              <h4>🎨 Effective vs. Ineffective Slide Colors (Fig 5.5)</h4>\n              <ul class=\"clean-list\">\n                <li><strong>✅ Effective:</strong> High contrast between words and background; repeat colors in words and design elements.</li>\n                <li><strong>❌ Ineffective:</strong> Too many bright colors (limit bright colors); dark colors on a dark background; light colors on a light background.</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "4. Web Page Design, Design Testing & Computer Tips",
+          "badge": "Scenario Ready",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box accent-a\">\n              <h4>🌐 8 Web Page Design Rules</h4>\n              <ul class=\"clean-list\">\n                <li>Provide an <strong>introductory statement</strong> on the first screen.</li>\n                <li>Offer an <strong>overview</strong> of the page content.</li>\n                <li>Include info most <strong>interesting &amp; useful</strong> to most readers.</li>\n                <li>Use <strong>small graphics</strong>; keep animation to a minimum.</li>\n                <li>Include a <strong>Skip Intro</strong> button if you have an animated intro page.</li>\n                <li>Provide <strong>visual variety</strong> &amp; <strong>unify multiple pages</strong>.</li>\n                <li>Put a link to the <strong>home page</strong> on every page.</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-hl\">\n              <h4>🧪 How to Test Whether Design Works</h4>\n              <ul class=\"clean-list\">\n                <li><strong>Test it with your audience</strong> (especially people <strong>most likely to have trouble</strong> with it).</li>\n                <li><strong>Watch someone</strong> use the document to do a task.</li>\n                <li>Ask the reader to describe their <strong>thought process</strong> afterward.</li>\n                <li><strong>Margin Test:</strong> Ask readers to mark a <strong>plus sign (+)</strong> by parts they like/agree with and a <strong>minus sign (–)</strong> by confusing or wrong parts.</li>\n              </ul>\n            </div>\n          </div>\n          <div class=\"mini-box\" style=\"margin-top:14px;\">\n            <h4>💻 Using Computers &amp; When to Think About Design</h4>\n            <ul class=\"clean-list\">\n              <li>Note that <strong>different versions of word processors</strong> handle commands differently.</li>\n              <li>Choose a businesslike font in <strong>11- or 12-point</strong> type (most common business fonts: <strong>Times Roman, Palatino, Helvetica, Arial</strong>; Fig 5.4 also contrasts <em>New Courier, Lucinda Calligraphy, Broadway, Technical</em>).</li>\n              <li>Use <strong>bold headings</strong> — avoid leaving a heading alone at the bottom of a page.</li>\n              <li>Adjust <strong>tab settings</strong> for visual impact; use <strong>print preview</strong> to save paper.</li>\n              <li>Think about design at <em>every stage</em>: <strong>Plan</strong> (audience) → <strong>Write</strong> (lists &amp; headings) → <strong>Feedback</strong> (users) → <strong>Revise</strong> (check guidelines).</li>\n            </ul>\n          </div>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch9",
+      "number": 9,
+      "part": "A",
+      "accent": "a",
+      "shortTitle": "Formats for Letters & Memos",
+      "title": "Chapter 9: Formats for Letters and Memos",
+      "subtitle": "Letters vs. Memos, Block vs. Modified Block, subject lines, punctuation, courtesy titles, professional image, and memo rules.",
+      "meta": "16 slides · 4 topics",
+      "sections": [
+        {
+          "title": "1. Letters vs. Memos & Format Definition",
+          "badge": "Basics",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-3\">\n            <div class=\"mini-box accent-a\">\n              <h4>✉️ Letters</h4>\n              <p style=\"margin:0;\">Normally go to people <strong>outside</strong> your organization (external audience).</p>\n            </div>\n            <div class=\"mini-box accent-b\">\n              <h4>📋 Memos</h4>\n              <p style=\"margin:0;\">Go to other people <strong>inside</strong> your organization (internal audience).</p>\n            </div>\n            <div class=\"mini-box\">\n              <h4>📐 Format</h4>\n              <p style=\"margin:0;\">The <strong>parts of a document</strong> and the <strong>way they are arranged</strong> on the page.</p>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "2. Block vs. Modified Block Letter Formats (Fig 9.1)",
+          "badge": "MCQ Favorite",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr>\n                  <th>Feature</th>\n                  <th>Block Format</th>\n                  <th>Modified Block Format</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr>\n                  <td>Date &amp; signature block</td>\n                  <td>Lined up at <strong>left margin</strong></td>\n                  <td>Lined up <strong>1/2 or 2/3 over to the right</strong></td>\n                </tr>\n                <tr>\n                  <td>Paragraph indentation</td>\n                  <td><strong>None</strong></td>\n                  <td><strong>Optional</strong></td>\n                </tr>\n                <tr>\n                  <td>Subject line</td>\n                  <td><strong>Optional</strong></td>\n                  <td><strong>Rare</strong></td>\n                </tr>\n              </tbody>\n            </table>\n          </div>\n          <div class=\"card-grid-2\" style=\"margin-top:14px;\">\n            <div class=\"mini-box\">\n              <h4>✍️ 5 Letter Setup Areas, Punctuation &amp; Spacing (Slides 9-4 to 9-8)</h4>\n              <ul class=\"clean-list\">\n                <li><strong>5 Setup Choices:</strong> Block vs. Modified Block · Salutation · Complimentary Close · Mixed vs. Open Punctuation · <strong>Subject Line vs. Reference Line</strong>.</li>\n                <li><strong>Mixed punctuation:</strong> Colon (<code>:</code>) after salutation + Comma (<code>,</code>) after complimentary close. (<strong>Open punctuation</strong> omits both).</li>\n                <li><strong>Margins &amp; Spacing:</strong> Left margin <code>1\"–1½\"</code>, right margin <code>⅝\"–1\"</code>; single-space paragraphs, double-space between paragraphs, triple-space before headings, <strong>3–4 spaces</strong> for signature; use <code>Encl.:</code> for enclosures &amp; <code>cc:</code> for copies; Page 2 uses plain paper with header (<em>Reader’s name, page number, date</em>).</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>📌 Subject Line Strategy by Message Type</h4>\n              <ul class=\"clean-list\">\n                <li><strong>Good news:</strong> Put the good news right in the subject line.</li>\n                <li><strong>Neutral info:</strong> Summarize it concisely in the subject line.</li>\n                <li><strong>Persuading a reluctant reader:</strong> Use <em>common ground</em>, a <em>reader benefit</em>, or a <em>directed</em> subject line showing your stance clearly.</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "3. Courtesy Titles (All 3 Scenarios!) & Professional Image",
+          "badge": "High Priority",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-3\">\n            <div class=\"mini-box accent-green\">\n              <h4>Case 1: Normal / Known</h4>\n              <p style=\"margin:0;\">Use <strong>Ms.</strong> or <strong>Mr.</strong> unless the reader has a <strong>professional title</strong> (<em>Dr., Rev., Prof., Senator</em>).</p>\n            </div>\n            <div class=\"mini-box accent-warn\">\n              <h4>Case 2: Know Name, NOT Gender</h4>\n              <ol class=\"clean-list\">\n                <li>Call the company and ask the receptionist.</li>\n                <li>Use the reader’s <strong>full name</strong> in the salutation (e.g., <em>Dear Sam Taylor:</em>).</li>\n              </ol>\n            </div>\n            <div class=\"mini-box accent-hl\">\n              <h4>Case 3: Know NEITHER Name nor Gender</h4>\n              <ol class=\"clean-list\">\n                <li>Use the reader’s <strong>position or job title</strong>.</li>\n                <li>Use a <strong>general group</strong> the reader belongs to.</li>\n                <li><strong>Omit the salutation</strong> and use a <strong>subject line</strong> in its place.</li>\n              </ol>\n            </div>\n          </div>\n          <div class=\"mini-box\" style=\"margin-top:14px;\">\n            <h4>💼 4 Ways to Make Documents Look Professional</h4>\n            <div class=\"pill-list\">\n              <span class=\"pill-item\">1. Good visual impact</span>\n              <span class=\"pill-item\">2. Edit &amp; proofread (no errors/typos)</span>\n              <span class=\"pill-item\">3. Ink or toner prints evenly</span>\n              <span class=\"pill-item\">4. Use a standard format</span>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "4. Memo Formatting Rules (Never Miss These!)",
+          "badge": "Exam Trap",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"mini-box accent-b\">\n            <h4>📋 6 Golden Rules for Memos</h4>\n            <ul class=\"clean-list\">\n              <li>Memos omit <strong>both</strong> the salutation (\"Dear...\") and the complimentary close (\"Sincerely,\").</li>\n              <li>Memos <strong>never indent</strong> paragraphs.</li>\n              <li><strong>Subject lines are required</strong>; headings are <strong>optional</strong>.</li>\n              <li><strong>Never</strong> use a separate heading for the <strong>first paragraph</strong>.</li>\n              <li>Memos are <strong>initialed in ink</strong> next to the <code>From:</code> line — no signature at the bottom.</li>\n              <li>If a memo runs <strong>two pages or more</strong>, put a heading at the top of page 2 and subsequent pages (brief subject/reader’s name, page number, date).</li>\n            </ul>\n          </div>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "part": "B",
+      "accent": "b",
+      "shortTitle": "Business & Management Research",
+      "title": "Chapter 10: Business and Management Research",
+      "subtitle": "Methods vs. Methodology, nature & features of business research, Basic vs. Applied research, brainstorming, research aims, and ethics.",
+      "meta": "12 slides · 3 topics",
+      "sections": [
+        {
+          "title": "1. Methods vs. Methodology & The Nature of Research",
+          "badge": "Exam Trap",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"mini-box accent-a\" style=\"margin-bottom:14px;\">\n            <h4>🔍 Introduction to the Research Process — 4 Things to Consider (Slide 3)</h4>\n            <ul class=\"clean-list\">\n              <li><strong>Realities and pitfalls</strong> of research</li>\n              <li><strong>Approaches, strategies and methods</strong></li>\n              <li><strong>Techniques and procedures</strong> for data collection and analysis</li>\n              <li><strong>Appropriate use of information technology</strong></li>\n            </ul>\n          </div>\n          <div class=\"card-grid-2\">\n            <div class=\"mini-box accent-b\">\n              <h4>🔧 Methods</h4>\n              <p style=\"margin:0;\">The <strong>techniques and procedures</strong> used to obtain data (e.g., questionnaires, interviews, observation).</p>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>🧭 Methodology</h4>\n              <p style=\"margin:0;\">The <strong>theory</strong> of how research should be undertaken.</p>\n            </div>\n          </div>\n          <div class=\"mini-box\" style=\"margin-top:14px;\">\n            <h4>📚 Definition &amp; 3 Characteristics of Research</h4>\n            <p style=\"margin:0 0 8px;\"><em>\"Something that people undertake in order to find things out in a <strong>systematic way</strong>, thereby increasing their knowledge.\"</em></p>\n            <ul class=\"clean-list\">\n              <li>Data are collected <strong>systematically</strong>.</li>\n              <li>Data are interpreted <strong>systematically</strong>.</li>\n              <li>There is a <strong>clear purpose</strong> to find things out.</li>\n            </ul>\n          </div>\n          <div class=\"mini-box\" style=\"margin-top:14px;\">\n            <h4>🏢 4 Features of Business &amp; Management Research</h4>\n            <ul class=\"clean-list\">\n              <li>Managers draw on knowledge from <strong>other disciplines</strong>.</li>\n              <li>Managers are more likely to allow access if they see <strong>commercial or personal advantage</strong>.</li>\n              <li>Managers now tend to be <strong>as educated as the researchers</strong>.</li>\n              <li>Managers require research to have some <strong>practical consequence</strong>.</li>\n            </ul>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "2. Basic Research vs. Applied Research (Fig 1.1)",
+          "badge": "High Priority",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr>\n                  <th>Dimension</th>\n                  <th>Basic Research (Pure / Academic)</th>\n                  <th>Applied Research (Practical / Problem-Solving)</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr>\n                  <td>Purpose</td>\n                  <td>\n                    • Expand knowledge of business &amp; management processes<br>\n                    • Results in <strong>universal principles</strong><br>\n                    • Value to <strong>society in general</strong>\n                  </td>\n                  <td>\n                    • Improve understanding of a <strong>particular</strong> business/management problem<br>\n                    • Results in a <strong>solution</strong> to the problem<br>\n                    • New knowledge limited to the problem; practical value to <strong>managers</strong>\n                  </td>\n                </tr>\n                <tr>\n                  <td>Context</td>\n                  <td>\n                    • Undertaken by people in <strong>academia</strong><br>\n                    • Topic &amp; objectives chosen by the <strong>researcher</strong><br>\n                    • <strong>Flexible</strong> timescales\n                  </td>\n                  <td>\n                    • Undertaken in <strong>organisations and academia</strong><br>\n                    • Objectives <strong>negotiated with originator</strong><br>\n                    • <strong>Tight</strong> timescales\n                  </td>\n                </tr>\n                <tr>\n                  <td>Impact</td>\n                  <td>Initially <strong>academic community</strong> &amp; researcher (may also impact policy/practice)</td>\n                  <td>Initially <strong>policy and practice community</strong> &amp; researcher (may also impact academia)</td>\n                </tr>\n              </tbody>\n            </table>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "3. Brainstorming, Selecting an Idea, Research Aims & Ethics",
+          "badge": "Essay Goldmine",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"mini-box accent-b\" style=\"margin-bottom:14px;\">\n            <h4>💡 5 Steps of Brainstorming (In Order!)</h4>\n            <div class=\"flow-row\">\n              <span class=\"flow-box flow-qual\">1. Define problem</span>\n              <span class=\"flow-arrow\">→</span>\n              <span class=\"flow-box flow-qual\">2. Ask for suggestions</span>\n              <span class=\"flow-arrow\">→</span>\n              <span class=\"flow-box flow-qual\">3. Record suggestions</span>\n              <span class=\"flow-arrow\">→</span>\n              <span class=\"flow-box flow-qual\">4. Review suggestions</span>\n              <span class=\"flow-arrow\">→</span>\n              <span class=\"flow-box flow-qual\">5. Analyse suggestions</span>\n            </div>\n          </div>\n          <div class=\"card-grid-2\">\n            <div class=\"mini-box\">\n              <h4>🎯 5 Factors in Selecting a Research Idea</h4>\n              <ul class=\"clean-list\">\n                <li>Impact of your <strong>personal feelings and beliefs</strong></li>\n                <li><strong>Access to data</strong></li>\n                <li><strong>Time and other resources</strong></li>\n                <li><strong>Validity and reliability</strong> of the data</li>\n                <li><strong>Ethical issues</strong></li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-red\">\n              <h4>⚖️ 6 Potential Ethical Concerns</h4>\n              <ul class=\"clean-list\">\n                <li>The <strong>research purpose</strong></li>\n                <li>The <strong>types of data</strong> to be collected</li>\n                <li>The <strong>methods</strong> used to collect data</li>\n                <li>Participants <strong>lack knowledge and consent</strong></li>\n                <li><strong>Implications</strong> for those asked to participate</li>\n                <li>How the research might be <strong>used &amp; consequences</strong></li>\n              </ul>\n            </div>\n          </div>\n          <div class=\"mini-box\" style=\"margin-top:14px;\">\n            <h4>🔄 Table 2.3: From Overarching Research Question → Research Aim</h4>\n            <div class=\"table-wrap\" style=\"margin-top:8px;\">\n              <table class=\"study-table\">\n                <thead><tr><th>Overarching Research Question</th><th>Research Aim</th></tr></thead>\n                <tbody>\n                  <tr><td>How does brand equity in media campaigns increase consumer trust, value and loyalty following product recalls?</td><td>…<strong>to assess</strong> the impact of brand equity on consumer trust, value and loyalty relationships in media campaigns following a series of product recalls.</td></tr>\n                  <tr><td>Can cybervetting predict person-environment fit and competence in post-pandemic graduate recruitment?</td><td>…<strong>to explore and explain</strong> the relationship between cybervetting and graduates’ person-environment fit and competence in post-pandemic recruitment.</td></tr>\n                  <tr><td>Does couponing affect motivation to purchase products in supermarkets?</td><td>…<strong>to establish</strong> the impact of supermarket couponing on buyer motivation.</td></tr>\n                  <tr><td>To what extent are small business start-ups’ borrowing decisions influenced by the owners’ need for independence?</td><td>…<strong>to examine</strong> the extent to which small business start-ups’ borrowing decisions are affected by the owners’ need for independence.</td></tr>\n                </tbody>\n              </table>\n            </div>\n          </div>\n          <div class=\"trap-box\">\n            <strong>📌 Closing Takeaway (Slide 12):</strong> <strong>\"There is no one best way for undertaking all research\"</strong> — Saunders et al. (2009). (Also remember from LO: keeping a <em>reflective diary/notebook</em> helps track your research progress.)\n          </div>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "part": "B",
+      "accent": "b",
+      "shortTitle": "Formulating Research Design",
+      "title": "Chapter 11: Formulating the Research Design",
+      "subtitle": "Methodological choice, Quantitative vs. Qualitative, Mixed Methods, Hypotheses, Theory & PLC, and Sampling Design.",
+      "meta": "14 slides · 5 topics",
+      "sections": [
+        {
+          "title": "1. Research Design Essentials & Highlighted Objectives",
+          "badge": "Highlighted in Slides",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"mini-box accent-hl\" style=\"margin-bottom:14px;\">\n            <h4>⭐ Highlighted Terms on Your Slides</h4>\n            <p style=\"margin:0;\">4 Research Purposes: <strong>Exploratory</strong>, <strong>Descriptive</strong>, <strong>Explanatory</strong>, and <strong>Evaluative</strong> research. Also pay special attention to: <strong>methodological coherence</strong>, <strong>quantitative / qualitative / mixed methods</strong>, <strong>strategy</strong>, <strong>time frames</strong>, <strong>ethical issues</strong>, <strong>criteria to evaluate quality</strong>, and <strong>role as researcher</strong>.</p>\n          </div>\n          <div class=\"card-grid-2\">\n            <div class=\"mini-box accent-b\">\n              <h4>📐 4 Research Design Essentials</h4>\n              <ul class=\"clean-list\">\n                <li>A <strong>time-based plan</strong></li>\n                <li>Based on <strong>Research Questions</strong></li>\n                <li>A guide for selecting <strong>sources of information &amp; methods</strong></li>\n                <li>A framework for specifying <strong>relationships among variables</strong></li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>🌳 Methodological Choice (Fig 5.2)</h4>\n              <ul class=\"clean-list\">\n                <li><strong>Quantitative:</strong> Mono-method OR Multi-method</li>\n                <li><strong>Qualitative:</strong> Mono-method OR Multi-method</li>\n                <li><strong>Mixed methods:</strong> Simple OR Complex</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "2. Quantitative vs. Qualitative Research (All 9 Characteristics!)",
+          "badge": "Guaranteed Exam Topic",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr>\n                  <th>Characteristic</th>\n                  <th>Quantitative Research</th>\n                  <th>Qualitative Research</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr><td>1. Independence of researcher</td><td><strong>Independent</strong></td><td><strong>Not independent</strong></td></tr>\n                <tr><td>2. Terms for people taking part</td><td><strong>Respondents</strong></td><td><strong>Participants, informants</strong></td></tr>\n                <tr><td>3. Focus of study</td><td>Variables and relationships between them</td><td>Attributed meanings and associated variables</td></tr>\n                <tr><td>4. Sampling techniques</td><td><strong>Probability</strong></td><td><strong>Non-probability</strong></td></tr>\n                <tr><td>5. Generalisation</td><td><strong>Statistical</strong></td><td><strong>To theory</strong></td></tr>\n                <tr><td>6. Data collection method(s)</td><td>Rigorously defined, highly structured</td><td>Unstructured or semi-structured</td></tr>\n                <tr><td>7. Data</td><td>Numerical and standardised</td><td>Non-standardised, generally requiring classification</td></tr>\n                <tr><td>8. Analysis</td><td>Through <strong>statistics and diagrams</strong></td><td>Through <strong>conceptualisation</strong></td></tr>\n                <tr><td>9. Derivation of meaning</td><td><strong>Numbers</strong></td><td><strong>Words (spoken/text) and images</strong></td></tr>\n              </tbody>\n            </table>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "3. Mixed Methods Research Designs (Fig 5.3)",
+          "badge": "Visual Flow",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box\">\n              <h4>1. Concurrent</h4>\n              <div class=\"flow-row\"><span class=\"flow-box flow-quant\">Quantitative</span> <span class=\"flow-arrow\">+</span> <span class=\"flow-box flow-qual\">Qualitative</span></div>\n              <p class=\"muted-text\" style=\"margin:4px 0 0;\">Both conducted at the <strong>same time</strong> (parallel).</p>\n            </div>\n            <div class=\"mini-box\">\n              <h4>2. Sequential Exploratory</h4>\n              <div class=\"flow-row\"><span class=\"flow-box flow-qual\">Qualitative</span> <span class=\"flow-arrow\">→</span> <span class=\"flow-box flow-quant\">Quantitative</span></div>\n              <p class=\"muted-text\" style=\"margin:4px 0 0;\"><strong>Qual first</strong> (explore ideas), then Quant (test/measure).</p>\n            </div>\n            <div class=\"mini-box\">\n              <h4>3. Sequential Explanatory</h4>\n              <div class=\"flow-row\"><span class=\"flow-box flow-quant\">Quantitative</span> <span class=\"flow-arrow\">→</span> <span class=\"flow-box flow-qual\">Qualitative</span></div>\n              <p class=\"muted-text\" style=\"margin:4px 0 0;\"><strong>Quant first</strong> (get numbers), then Qual (explain why).</p>\n            </div>\n            <div class=\"mini-box\">\n              <h4>4. Sequential Multiphase</h4>\n              <div class=\"flow-row\"><span class=\"flow-box flow-qual\">Qual</span><span class=\"flow-arrow\">→</span><span class=\"flow-box flow-quant\">Quant</span><span class=\"flow-arrow\">→</span><span class=\"flow-box flow-qual\">Qual</span></div>\n              <p class=\"muted-text\" style=\"margin:4px 0 0;\">Or <strong>Quant → Qual → Quant</strong> (3+ phases).</p>\n            </div>\n          </div>\n          <div class=\"trap-box\">\n            <strong>💡 Easy Memory Trick:</strong> <strong>ExplORatory</strong> = explore with <strong>Qual</strong> first. <strong>ExplANatory</strong> = explain <strong>Quant</strong> numbers with Qual second!\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "4. Hypotheses, Theory & Product Life Cycle (PLC)",
+          "badge": "Highlighted in Slides",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-3\">\n            <div class=\"mini-box\">\n              <h4>Descriptive Hypothesis</h4>\n              <p style=\"margin:0;font-size:0.88rem;\">Describes a single variable’s value/state.<br><em>Ex: \"Life expectancy of airplane model 707 exceeds 16 years.\"</em></p>\n            </div>\n            <div class=\"mini-box accent-green\">\n              <h4>Causal Hypothesis ⭐</h4>\n              <p style=\"margin:0;font-size:0.88rem;\">One variable <strong>causes</strong> a change in another.<br><em>Ex: \"An increase in price <strong>causes</strong> sales to decrease.\"</em></p>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>Correlational Hypothesis</h4>\n              <p style=\"margin:0;font-size:0.88rem;\">Variables occur/vary together (no proven direct cause).<br><em>Ex: \"People who eat dessert weigh more than those who don’t.\"</em></p>\n            </div>\n          </div>\n          <div class=\"card-grid-2\" style=\"margin-top:14px;\">\n            <div class=\"mini-box\">\n              <h4>🧩 4 Roles of Hypotheses</h4>\n              <ul class=\"clean-list\">\n                <li>Guide the direction of the study</li>\n                <li>Identify relevant facts</li>\n                <li>Suggest the most appropriate research design</li>\n                <li>Provide framework for organizing resulting conclusions</li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>🧠 4 Characteristics of a Theory</h4>\n              <ul class=\"clean-list\">\n                <li>Defines systematically integrated concepts/constructs/hypotheses</li>\n                <li>Complex, abstract, multiple variables</li>\n                <li>Develops over time</li>\n                <li>Used to <strong>explain or predict</strong></li>\n              </ul>\n            </div>\n          </div>\n          <div class=\"mini-box accent-b\" style=\"margin-top:14px;\">\n            <h4>📈 Theory Example: Product Life Cycle (PLC)</h4>\n            <p style=\"margin:0 0 8px;font-size:0.9rem;\">Links 5 variables: <strong>Sales, Primary Demand, Adopters, Profits, Innovation</strong>. Memorize the 4 stages &amp; strategic goals:</p>\n            <div class=\"flow-row\">\n              <span class=\"flow-box\"><strong>1. Introduction</strong><br><small>Gain awareness</small></span>\n              <span class=\"flow-arrow\">→</span>\n              <span class=\"flow-box\"><strong>2. Growth</strong><br><small>Stress differentiation</small></span>\n              <span class=\"flow-arrow\">→</span>\n              <span class=\"flow-box\"><strong>3. Maturity</strong><br><small>Maintain brand loyalty</small></span>\n              <span class=\"flow-arrow\">→</span>\n              <span class=\"flow-box\"><strong>4. Decline</strong><br><small>Harvesting, deletion</small></span>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "5. Sampling Design Steps & Population → Sample (Fig 7.1)",
+          "badge": "Visual Diagram",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box\">\n              <h4>📋 6 Steps in Sampling Design</h4>\n              <ol class=\"clean-list\">\n                <li>Define <strong>Target Population &amp; Case</strong></li>\n                <li>Define <strong>Population Parameters</strong></li>\n                <li>Define &amp; Evaluate <strong>Sample Frames</strong></li>\n                <li>Define <strong>Number of Cases</strong></li>\n                <li>Define <strong>Sampling Method</strong></li>\n                <li>Define <strong>Selection &amp; Recruiting Protocols</strong></li>\n              </ol>\n            </div>\n            <div class=\"nested-diagram\">\n              <div class=\"circle-outer\">\n                <div class=\"circle-label\">1. Population</div>\n                <div class=\"circle-sub\">Full set of all cases/elements (each individual = a <strong>Case or element</strong>)</div>\n                <div class=\"circle-mid\">\n                  <div class=\"circle-label\">2. Target Population</div>\n                  <div class=\"circle-sub\">Specific subset of the population relevant to your study</div>\n                  <div class=\"circle-inner\">\n                    <div class=\"circle-label\">3. Sample</div>\n                    <div class=\"circle-sub\">The actual selected group you collect data from</div>\n                  </div>\n                </div>\n              </div>\n            </div>\n          </div>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "part": "B",
+      "accent": "b",
+      "shortTitle": "Data Collection & Variables",
+      "title": "Chapter 12: Data Collection & Data Analysis",
+      "subtitle": "Observation, Primary vs. Secondary data, Interviews, Questionnaires, 7 Closed Question Types, and 6 Variable Types.",
+      "meta": "11 slides · 5 topics",
+      "sections": [
+        {
+          "title": "1. Observation, Primary vs. Secondary Data & Secondary Data Tree (Fig 8.1)",
+          "badge": "Taxonomy",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"mini-box accent-hl\" style=\"margin-bottom:14px;\">\n            <h4>👁️ Observation Highlights (Learning Objectives)</h4>\n            <p style=\"margin:0;\">3 main observational methods: <strong>Participant observation</strong>, <strong>Structured observation</strong>, and <strong>Internet-mediated observation</strong>. Media tools: <strong>video recording</strong>, <strong>static images</strong>, and <strong>audio-recording</strong> (always evaluate ethical concerns &amp; quality issues).</p>\n          </div>\n          <p style=\"margin:0 0 10px;\"><strong>Two Data Types:</strong> <strong>Primary</strong> (new data collected specifically for your project) vs. <strong>Secondary</strong> (existing data originally collected for another purpose).</p>\n          <div class=\"tree-grid\">\n            <div class=\"tree-branch\">\n              <div class=\"tree-head\">1. Survey Secondary Data</div>\n              <div class=\"tree-body\">\n                <ul class=\"clean-list\">\n                  <li><strong>Census:</strong> Governments’ censuses</li>\n                  <li><strong>Continuous/Regular:</strong> Gov, EU, &amp; org surveys</li>\n                  <li><strong>Ad-hoc:</strong> Gov, EU, org, &amp; academics’ surveys</li>\n                </ul>\n              </div>\n            </div>\n            <div class=\"tree-branch\">\n              <div class=\"tree-head blue\">2. Document Secondary Data</div>\n              <div class=\"tree-body\">\n                <ul class=\"clean-list\">\n                  <li><strong>Text:</strong> Emails, tweets, websites, reports, minutes, magazines, news, diaries, transcripts, reviews</li>\n                  <li><strong>Audio:</strong> Radio broadcasts, podcasts, audio recordings</li>\n                  <li><strong>Visual/Audio-visual:</strong> TV, films, videos, photos, cartoons, YouTube</li>\n                </ul>\n              </div>\n            </div>\n            <div class=\"tree-branch\">\n              <div class=\"tree-head\">3. Multiple Source Data</div>\n              <div class=\"tree-body\">\n                <ul class=\"clean-list\">\n                  <li><strong>Snapshot:</strong> Industry reports, gov/EU databases, news, market/financial databases, books, journals</li>\n                  <li><strong>Longitudinal:</strong> Same sources tracked over time + archives</li>\n                  <li><strong>Continually updated:</strong> Big data &amp; digital trails (internet use, crime records, electronic transactions)</li>\n                </ul>\n              </div>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "2. Secondary Data: Advantages vs. Disadvantages",
+          "badge": "Essay Favorite",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr>\n                  <th>✅ Advantages (7)</th>\n                  <th>❌ Disadvantages (5)</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr><td>1. Fewer resource requirements (saves time &amp; money)</td><td>1. Original purpose may not match your need</td></tr>\n                <tr><td>2. Unobtrusive (doesn’t disturb participants)</td><td>2. Access may be difficult or costly</td></tr>\n                <tr><td>3. Easier ethical review</td><td>3. Aggregations and definitions may be unsuitable</td></tr>\n                <tr><td>4. Longitudinal studies feasible</td><td>4. No real control over data quality</td></tr>\n                <tr><td>5. Comparative and contextual data</td><td>5. Original purpose can affect how data are presented</td></tr>\n                <tr><td>6. Potential unforeseen discoveries &amp; new insights</td><td>—</td></tr>\n                <tr><td>7. Public scrutiny possible</td><td>—</td></tr>\n              </tbody>\n            </table>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "3. Interviews (Fig 10.1) & Questionnaires (Fig 11.1)",
+          "badge": "Visual Trees",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box accent-b\">\n              <h4>🎙️ Interview Structure (Fig 10.1)</h4>\n              <ul class=\"clean-list\">\n                <li><strong>Standardised</strong> → <strong>Structured</strong> → <em>Researcher-completed questionnaire</em></li>\n                <li><strong>Non-standardised</strong> →\n                  <ul>\n                    <li><strong>Semi-structured</strong> (<em>Thematic format</em> OR <em>Distinctive format</em>)</li>\n                    <li><strong>Unstructured / in-depth interview</strong></li>\n                  </ul>\n                </li>\n              </ul>\n              <p class=\"muted-text\" style=\"margin:8px 0 0;\"><strong>10 Face-to-Face Interview Aspects:</strong> Appearance, opening, questioning approach, different question types, behaviour, attentive listening, summarising &amp; testing understanding, dealing with difficult participants, recording data, evaluating practice.</p>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>📝 Questionnaire Completion Modes (Fig 11.1)</h4>\n              <ul class=\"clean-list\">\n                <li><strong>Self-completed:</strong> Online (<em>Web</em> or <em>Mobile</em>), SMS (text), Postal (mail), Delivery &amp; collection</li>\n                <li><strong>Researcher-completed:</strong> Telephone, Face-to-face</li>\n              </ul>\n              <p class=\"muted-text\" style=\"margin:8px 0 0;\"><strong>4 Factors Influencing Choice:</strong> (1) Time available, (2) Financial implications, (3) Availability of research assistants/field workers, (4) Cloud-based survey software.</p>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "4. The 7 Types of Closed Questions",
+          "badge": "MCQ Favorite",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr><th>Type</th><th>How It Works</th><th>Quick Example</th></tr>\n              </thead>\n              <tbody>\n                <tr><td>1. List</td><td>Respondent is offered a list of items; <strong>any</strong> (one or more) may be selected.</td><td>\"Check all social apps you use.\"</td></tr>\n                <tr><td>2. Category</td><td><strong>Only ONE</strong> response can be selected from a given set of categories.</td><td>\"Select your age bracket: 18–24, 25–34...\"</td></tr>\n                <tr><td>3. Ranking</td><td>Respondent places items <strong>in order</strong> (1st, 2nd, 3rd).</td><td>\"Rank these 4 features from most to least important.\"</td></tr>\n                <tr><td>4. Rating</td><td>Uses a <strong>rating device</strong> (e.g., 1–5 Likert) to record responses.</td><td>\"Rate satisfaction from Strongly Disagree to Strongly Agree.\"</td></tr>\n                <tr><td>5. Quantity</td><td>Response is a <strong>number</strong> giving an exact amount.</td><td>\"How many hours per week do you study? ___\"</td></tr>\n                <tr><td>6. Matrix</td><td>Responses to <strong>two or more questions</strong> recorded using the <strong>same grid</strong>.</td><td>A table rating 5 services on the same 1–5 columns.</td></tr>\n                <tr><td>7. Scale</td><td>Combining multiple <strong>rating questions</strong> to measure a construct.</td><td>5 rating items combined to measure \"Customer Loyalty\".</td></tr>\n              </tbody>\n            </table>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "5. The 6 Types of Variables (Table 5.4 — Must Master!)",
+          "badge": "Guaranteed Exam Topic",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr><th>Variable</th><th>Exact Slide Meaning</th><th>Easy Example (Study Hours → Exam Score)</th></tr>\n              </thead>\n              <tbody>\n                <tr><td>Independent (IV)</td><td>Variable <strong>manipulated or changed</strong> to measure its impact on a DV.</td><td>Hours spent studying (the cause).</td></tr>\n                <tr><td>Dependent (DV)</td><td>Variable that <strong>may change in response</strong> to changes in IVs.</td><td>Final exam score (the outcome).</td></tr>\n                <tr><td>Mediating (MV)</td><td>Variable that <strong>transmits the effect</strong> between the IV and DV.</td><td><em>Concept mastery</em> (Study Hours → Mastery → Exam Score).</td></tr>\n                <tr><td>Moderator</td><td>Variable that <strong>affects the nature (strength/direction)</strong> of the IV–DV relationship.</td><td><em>Prior subject knowledge</em> changes how strongly hours boost score.</td></tr>\n                <tr><td>Control</td><td>Additional <strong>observable &amp; measurable</strong> variables kept <strong>constant</strong> so they don’t affect IV→DV.</td><td>Same exam room, same 2-hour time limit for everyone.</td></tr>\n                <tr><td>Confounding</td><td>Extraneous variables <strong>difficult to observe or measure</strong> that can undermine inferences between IV &amp; DV.</td><td>Hidden test anxiety or poor sleep the night before.</td></tr>\n              </tbody>\n            </table>\n          </div>\n          <div class=\"trap-box\">\n            <strong>⚠️ Top Exam Trap:</strong> <strong>Control</strong> = observable &amp; measurable (kept constant). <strong>Confounding</strong> = extraneous &amp; hard to observe/measure (threatens validity). <strong>Mediating</strong> = middle link in the chain (IV → MV → DV). <strong>Moderator</strong> = changes the strength/nature of the link!\n          </div>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "part": "B",
+      "accent": "b",
+      "shortTitle": "Writing & Presenting Report",
+      "title": "Chapter 13: Writing and Presenting the Research Report",
+      "subtitle": "Writing habits, Academic vs. Consultancy report structures, writing style, oral presentations, and academic poster design rules.",
+      "meta": "11 slides · 3 topics",
+      "sections": [
+        {
+          "title": "1. Traditional Academic vs. Consultancy Report Structure",
+          "badge": "Comparison",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"table-wrap\">\n            <table class=\"study-table\">\n              <thead>\n                <tr>\n                  <th>Traditional Academic Project Report (9 Parts)</th>\n                  <th>Traditional Consultancy Report (7 Parts)</th>\n                </tr>\n              </thead>\n              <tbody>\n                <tr><td>1. <strong>Abstract</strong></td><td>1. <strong>Executive summary</strong></td></tr>\n                <tr><td>2. Introduction</td><td>2. Introduction</td></tr>\n                <tr><td>3. <strong>Literature Review</strong> + 4. <strong>Method</strong></td><td>3. <strong>Background and method</strong> (combined!)</td></tr>\n                <tr><td>5. Findings / Results</td><td>4. Results / Findings</td></tr>\n                <tr><td>6. <strong>Discussion</strong> + 7. <strong>Conclusions</strong></td><td>5. <strong>Recommendations</strong> (action-oriented!)</td></tr>\n                <tr><td>8. References</td><td>6. References</td></tr>\n                <tr><td>9. Appendices</td><td>7. Appendices</td></tr>\n              </tbody>\n            </table>\n          </div>\n          <div class=\"trap-box\">\n            <strong>⚠️ Key Difference:</strong> Academic starts with an <strong>Abstract</strong> and has a separate <strong>Literature Review</strong>, <strong>Discussion</strong>, and <strong>Conclusions</strong>. Consultancy starts with an <strong>Executive Summary</strong> and focuses on practical <strong>Recommendations</strong>!\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "2. Writing Hints, Appropriate Style & Giving Presentations",
+          "badge": "Scenario Ready",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-3\">\n            <div class=\"mini-box\">\n              <h4>✍️ 9 Hints for Writing</h4>\n              <ul class=\"clean-list\">\n                <li>Set aside time every day</li>\n                <li>Write when your mind is fresh</li>\n                <li>Find a regular writing place</li>\n                <li>Create a structure &amp; set goals</li>\n                <li>Finish on a <strong>high point</strong> with a link to the next session</li>\n                <li>Start new session by <strong>reviewing</strong> previous session</li>\n                <li>Keep earlier versions &amp; <strong>back-ups</strong></li>\n                <li>Get <strong>friends to read</strong> the work</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-b\">\n              <h4>📝 5 Appropriate Style Rules</h4>\n              <ul class=\"clean-list\">\n                <li>Write <strong>simple sentences</strong></li>\n                <li><strong>Avoid jargon</strong></li>\n                <li>Do <strong>NOT</strong> use large numbers of quotations from literature</li>\n                <li>Check spelling and grammar</li>\n                <li>Avoid common grammatical errors</li>\n              </ul>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>🎤 5 Presentation Rules</h4>\n              <ul class=\"clean-list\">\n                <li>Decide whether to <strong>sit or stand</strong></li>\n                <li>Plan how to handle <strong>difficult questions</strong></li>\n                <li><strong>Avoid jargon</strong></li>\n                <li><strong>Face-to-face:</strong> Check room, layout &amp; equipment beforehand</li>\n                <li><strong>Online:</strong> Check platform compatibility, sound &amp; display</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        },
+        {
+          "title": "3. Academic Poster Structure & Exact Design Features (Slide 11)",
+          "badge": "Must Memorize Numbers",
+          "blocks": [
+            {
+              "type": "html",
+              "content": "<div class=\"card-grid-2\">\n            <div class=\"mini-box accent-b\">\n              <h4>📋 8 Poster Sections</h4>\n              <ol class=\"clean-list\">\n                <li>Title</li>\n                <li>Summary</li>\n                <li>Short introduction (including key literature)</li>\n                <li>Aim and objectives / research question</li>\n                <li>Methodology</li>\n                <li>Findings / Results</li>\n                <li>Discussion and/or</li>\n                <li>Conclusions or Recommendations</li>\n              </ol>\n            </div>\n            <div class=\"mini-box accent-a\">\n              <h4>🔠 Exact Poster Font Sizes (A1 / A0 Poster)</h4>\n              <ul class=\"clean-list\">\n                <li><strong>Title:</strong> usually <strong>80 pt</strong></li>\n                <li><strong>Authors:</strong> usually <strong>54 pt</strong> (same font as title)</li>\n                <li><strong>Subheading:</strong> usually <strong>36 pt</strong> (same font as title)</li>\n                <li><strong>Body of text:</strong> usually <strong>24 pt</strong> (alternative font to headings; <strong>1.5 line spacing</strong>)</li>\n                <li><strong>Captions:</strong> usually <strong>20 pt</strong> (same font as title)</li>\n                <li><strong>References:</strong> only key references, same font as captions (20 pt), consistent format</li>\n              </ul>\n            </div>\n          </div>\n          <div class=\"card-grid-3\" style=\"margin-top:14px;\">\n            <div class=\"mini-box\">\n              <h4>👀 Appearance &amp; Layout</h4>\n              <ul class=\"clean-list\">\n                <li>Minimise text, maximise meaningful graphics</li>\n                <li>Use <strong>columns</strong> (Landscape = 4 cols, Portrait = 3 cols)</li>\n                <li>Readable from <strong>1–2 metres away</strong></li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>🎨 Colour &amp; Graphics</h4>\n              <ul class=\"clean-list\">\n                <li>Use <strong>2–3 colours</strong> (complementary, not garish)</li>\n                <li>Use <strong>light backgrounds</strong></li>\n                <li>Avoid duplicating text &amp; graphics; use clear captions</li>\n              </ul>\n            </div>\n            <div class=\"mini-box\">\n              <h4>🧭 Message &amp; Sequencing</h4>\n              <ul class=\"clean-list\">\n                <li>Design around the <strong>take-home message</strong></li>\n                <li>Logical clear sequence</li>\n                <li>Number boxes if necessary</li>\n              </ul>\n            </div>\n          </div>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "ch": "ch6",
+      "part": "A",
+      "tag": "Definition",
+      "front": "How does Business Communication differ from general communication?",
+      "back": "Process, methods, types, and principles are nearly the same — the basic difference lies in the AREA OF APPLICATION (specifically concerned with business activities).",
+      "tip": "Great MCQ trap: it's NOT a totally different process!"
+    },
+    {
+      "id": "fc2",
+      "ch": "ch6",
+      "part": "A",
+      "tag": "Trap Pair",
+      "front": "Verbal vs. Nonverbal communication: Which one includes emails, and which includes company logos & waiting time?",
+      "back": "VERBAL = Emails, letters, memos, reports, voice-mail, face-to-face/phone talks (anything using words). NONVERBAL = Logos, pictures, body language, who sits where, how long a visitor waits.",
+      "tip": "Written words = Verbal!"
+    },
+    {
+      "id": "fc3",
+      "ch": "ch6",
+      "part": "A",
+      "tag": "List",
+      "front": "What are the 4 Myths about workplace writing?",
+      "back": "1) 'Secretaries will do all my writing.' 2) 'I'll use form letters/templates.' 3) 'I'm hired as an accountant, not a writer.' 4) 'I'll just pick up the phone.'",
+      "tip": "All 4 are FALSE in the real workplace."
+    },
+    {
+      "id": "fc4",
+      "ch": "ch6",
+      "part": "A",
+      "tag": "List",
+      "front": "What are the 3 basic purposes of workplace writing?",
+      "back": "1) To inform. 2) To request or to persuade. 3) To build goodwill.",
+      "tip": "Almost every business message should also build goodwill."
+    },
+    {
+      "id": "fc5",
+      "ch": "ch6",
+      "part": "A",
+      "tag": "Checklist",
+      "front": "What are the 5 criteria for an effective business message?",
+      "back": "1) Is clear. 2) Is complete. 3) Is correct. 4) Saves the reader’s time. 5) Builds goodwill.",
+      "tip": "Think: 3 C's (Clear, Complete, Correct) + Time + Goodwill."
+    },
+    {
+      "id": "fc6",
+      "ch": "ch6",
+      "part": "A",
+      "tag": "Acronym",
+      "front": "What does PAIBOC stand for?",
+      "back": "P = Purposes, A = Audiences, I = Information, B = Benefits (reader benefits/reasons), O = Objections, C = Context.",
+      "tip": "Memorize every single letter — classic MCQ & essay topic!"
+    },
+    {
+      "id": "fc7",
+      "ch": "ch6",
+      "part": "A",
+      "tag": "Concept",
+      "front": "What are the 3 ways to become more creative in business communication?",
+      "back": "1) Brainstorming. 2) Working within limits. 3) Consciously seeking problems or dissonances that need work (shedding common paradigms).",
+      "tip": "Limits actually spark creativity!"
+    },
+    {
+      "id": "fc8",
+      "ch": "ch7",
+      "part": "A",
+      "tag": "Process",
+      "front": "Must Planning, Writing, and Revising be done strictly in order and finished before starting the next?",
+      "back": "NO! They do not have to come in order, you don't have to finish one to start another, you may repeat an activity several times, and most writers don't use all activities for every document.",
+      "tip": "The writing process is recursive and flexible."
+    },
+    {
+      "id": "fc9",
+      "ch": "ch7",
+      "part": "A",
+      "tag": "Numbers",
+      "front": "How should you divide your time on a writing project?",
+      "back": "Spend only 1/3 actually writing, at least 1/3 planning (analyzing, gathering, organizing), and another 1/3 evaluating, revising, editing, and proofreading.",
+      "tip": "In the 6-hour memo example: 1.5h Plan, 1.5h Write, 3.0h Revise."
+    },
+    {
+      "id": "fc10",
+      "ch": "ch7",
+      "part": "A",
+      "tag": "List",
+      "front": "Name the 5 pre-writing planning techniques before writing or speaking.",
+      "back": "1) Brainstorm, 2) Freewrite, 3) Cluster, 4) Talk to Your Audiences, 5) Storyboard.",
+      "tip": "Great for 'Suggest 3 planning strategies' essay questions."
+    },
+    {
+      "id": "fc11",
+      "ch": "ch7",
+      "part": "A",
+      "tag": "Trap Trio",
+      "front": "Distinguish between Revising, Editing, and Proofreading.",
+      "back": "REVISING = changes to better satisfy purposes & audience. EDITING = surface-level changes for grammatical correctness. PROOFREADING = checking to ensure no typographical errors (typos).",
+      "tip": "Purpose/Audience → Grammar → Typos."
+    },
+    {
+      "id": "fc12",
+      "ch": "ch7",
+      "part": "A",
+      "tag": "Key Term",
+      "front": "What is 'Cycling' in the feedback process?",
+      "back": "The process of drafting, getting feedback, revising, and getting more feedback.",
+      "tip": "Repeated loops of draft → feedback → revise."
+    },
+    {
+      "id": "fc13",
+      "ch": "ch7",
+      "part": "A",
+      "tag": "Trap Pair",
+      "front": "What is the difference between a Form Letter and Boilerplate?",
+      "back": "FORM LETTER = a prewritten fill-in-the-blank letter for routine situations. BOILERPLATE = language (sentences, paragraphs, even pages) from a previous document included in a new document.",
+      "tip": "Form letter = whole template; Boilerplate = reused text chunks."
+    },
+    {
+      "id": "fc14",
+      "ch": "ch7",
+      "part": "A",
+      "tag": "Habit",
+      "front": "When should you edit a draft according to best writing practices?",
+      "back": "Edit AFTER the draft is complete (and realize the first draft can always be revised).",
+      "tip": "Editing while drafting slows you down and causes writer's block."
+    },
+    {
+      "id": "fc15",
+      "ch": "ch8",
+      "part": "A",
+      "tag": "List",
+      "front": "How can you create white space on a paper page?",
+      "back": "1) Use headings, 2) Use a mix of paragraph lengths, 3) Use lists. White space provides separation and emphasis.",
+      "tip": "Also limit ALL CAPS and use max 2 fonts."
+    },
+    {
+      "id": "fc16",
+      "ch": "ch8",
+      "part": "A",
+      "tag": "Rules",
+      "front": "What are the 3 rules for writing good Headings?",
+      "back": "1) Make headings specific. 2) Make each heading cover all material until the next heading. 3) Keep headings at any one level parallel (all nouns, all complete sentences, or all questions).",
+      "tip": "Parallel structure is a frequent MCQ item!"
+    },
+    {
+      "id": "fc17",
+      "ch": "ch8",
+      "part": "A",
+      "tag": "Comparison",
+      "front": "When should you use Justified vs. Ragged margins?",
+      "back": "JUSTIFIED: proportional typefaces, more formal look, fewest pages possible, skilled readers. RAGGED: no proportional typefaces, less formal look, revise one page without reprinting all, very short line lengths.",
+      "tip": "Short lines + justified margins create ugly rivers of white space!"
+    },
+    {
+      "id": "fc18",
+      "ch": "ch8",
+      "part": "A",
+      "tag": "Exam Example",
+      "front": "What are the 5 guidelines for designing Presentation Slides?",
+      "back": "1) Use a big font. 2) Use bullet-point phrases. 3) Clear, concise language + appropriate clip art. 4) Only 3 to 5 points per slide. 5) Customize with company logo, charts, scanned photos/drawings.",
+      "tip": "Literally your professor's example scenario!"
+    },
+    {
+      "id": "fc19",
+      "ch": "ch8",
+      "part": "A",
+      "tag": "Visuals",
+      "front": "What makes presentation slide colors Effective vs. Ineffective?",
+      "back": "EFFECTIVE: High contrast between words & background; repeat colors in words & design elements. INEFFECTIVE: Too many bright colors, dark text on dark background, light text on light background.",
+      "tip": "High contrast is #1."
+    },
+    {
+      "id": "fc20",
+      "ch": "ch8",
+      "part": "A",
+      "tag": "Web Design",
+      "front": "Key rules for designing effective Web pages?",
+      "back": "Introductory statement on first screen, content overview, most interesting/useful info, small graphics & minimal animation, 'Skip Intro' button for animated intros, visual variety, unify multiple pages, link to Home Page on every page.",
+      "tip": "Remember 'Skip Intro' and 'Home Page link on every page'."
+    },
+    {
+      "id": "fc21",
+      "ch": "ch8",
+      "part": "A",
+      "tag": "Testing",
+      "front": "How do you test whether your document design works?",
+      "back": "Test with your audience (especially people most likely to have trouble), watch someone do a task, ask their thought process afterward, and have readers put (+) by parts they like/agree with and (–) by confusing/wrong parts.",
+      "tip": "Plus (+) = like/agree; Minus (–) = confusing/wrong."
+    },
+    {
+      "id": "fc22",
+      "ch": "ch9",
+      "part": "A",
+      "tag": "Trap Pair",
+      "front": "What is the main audience difference between Letters and Memos?",
+      "back": "LETTERS normally go to people OUTSIDE your organization (external). MEMOS go to people INSIDE your organization (internal).",
+      "tip": "Format = the parts of a document and how they are arranged on the page."
+    },
+    {
+      "id": "fc23",
+      "ch": "ch9",
+      "part": "A",
+      "tag": "Comparison",
+      "front": "Block vs. Modified Block letter formats: How do they differ on 3 features?",
+      "back": "1) Date & signature: Block = left margin; Modified = 1/2 or 2/3 to the right. 2) Paragraph indent: Block = None; Modified = Optional. 3) Subject line: Block = Optional; Modified = Rare.",
+      "tip": "Memorize '1/2 or 2/3 over to the right'!"
+    },
+    {
+      "id": "fc24",
+      "ch": "ch9",
+      "part": "A",
+      "tag": "Rules",
+      "front": "How should you write Subject Lines for Good News, Neutral, and Persuasive letters?",
+      "back": "Good news: put it right in the subject line. Neutral: summarize concisely. Persuasive (reluctant reader): use common ground, a reader benefit, or a directed subject line.",
+      "tip": "Watch out for the 3 persuasive options!"
+    },
+    {
+      "id": "fc25",
+      "ch": "ch9",
+      "part": "A",
+      "tag": "Punctuation",
+      "front": "What is Mixed Punctuation in a business letter?",
+      "back": "A colon (:) after the salutation and a comma (,) after the complimentary close. (Open punctuation omits both).",
+      "tip": "Shown in Figures 9.2 and 9.3."
+    },
+    {
+      "id": "fc26",
+      "ch": "ch9",
+      "part": "A",
+      "tag": "Scenario",
+      "front": "Courtesy Titles: What if you know the reader's NAME but NOT their GENDER?",
+      "back": "Either: 1) Call the company and ask the receptionist, OR 2) Use the reader’s FULL NAME in the salutation (e.g., Dear Alex Morgan:).",
+      "tip": "Never guess Mr. or Ms.!"
+    },
+    {
+      "id": "fc27",
+      "ch": "ch9",
+      "part": "A",
+      "tag": "Scenario",
+      "front": "Courtesy Titles: What if you know NEITHER the reader's name NOR gender?",
+      "back": "1) Use the reader's position/job title, 2) Use a general group they belong to, OR 3) Omit the salutation and use a subject line in its place.",
+      "tip": "Default when known: Ms./Mr. unless they have Dr., Rev., Prof., or Senator."
+    },
+    {
+      "id": "fc28",
+      "ch": "ch9",
+      "part": "A",
+      "tag": "Rules",
+      "front": "List the golden formatting rules for Memos.",
+      "back": "Omit BOTH salutation and close; NEVER indent paragraphs; subject lines are REQUIRED; headings are optional; NEVER put a separate heading for paragraph 1; initialed in ink next to From (no signature); 2+ pages need a top header on page 2+.",
+      "tip": "Every single rule here is a favorite True/False or MCQ!"
+    },
+    {
+      "id": "fc29",
+      "ch": "ch10",
+      "part": "B",
+      "tag": "Trap Pair",
+      "front": "What is the difference between Methods and Methodology?",
+      "back": "METHODS = the techniques and procedures used to obtain data. METHODOLOGY = the theory of how research should be undertaken.",
+      "tip": "Method = tool/technique; Method-ology = theory (-ology = study/theory)."
+    },
+    {
+      "id": "fc30",
+      "ch": "ch10",
+      "part": "B",
+      "tag": "Definition",
+      "front": "What are the 3 defining characteristics of research?",
+      "back": "1) Data are collected systematically. 2) Data are interpreted systematically. 3) There is a clear purpose to find things out.",
+      "tip": "Research = finding things out systematically to increase knowledge."
+    },
+    {
+      "id": "fc31",
+      "ch": "ch10",
+      "part": "B",
+      "tag": "List",
+      "front": "What are the 4 features of Business and Management Research?",
+      "back": "1) Managers draw on knowledge from other disciplines. 2) Managers grant access more easily if they see commercial/personal advantage. 3) Managers tend to be as educated as researchers. 4) Managers require research to have practical consequence.",
+      "tip": "Managers care about practical value!"
+    },
+    {
+      "id": "fc32",
+      "ch": "ch10",
+      "part": "B",
+      "tag": "Comparison",
+      "front": "Basic Research vs. Applied Research: Contrast Purpose, Context, and Timescale.",
+      "back": "BASIC: expand knowledge / universal principles; academia; researcher chooses topic; flexible timescales; academic impact. APPLIED: solve a particular business problem; orgs & academia; objectives negotiated with originator; tight timescales; policy/practice impact.",
+      "tip": "Basic = universal + flexible; Applied = specific solution + tight deadline."
+    },
+    {
+      "id": "fc33",
+      "ch": "ch10",
+      "part": "B",
+      "tag": "Order",
+      "front": "What are the 5 steps of Brainstorming in research (Ch. 10)?",
+      "back": "1) Defining the problem → 2) Asking for suggestions → 3) Recording suggestions → 4) Reviewing suggestions → 5) Analysing suggestions.",
+      "tip": "Define → Ask → Record → Review → Analyse."
+    },
+    {
+      "id": "fc34",
+      "ch": "ch10",
+      "part": "B",
+      "tag": "List",
+      "front": "What are the 5 factors to consider when selecting a research idea?",
+      "back": "1) Personal feelings and beliefs, 2) Access to data, 3) Time and other resources, 4) Validity and reliability of the data, 5) Ethical issues.",
+      "tip": "Great for 3-point essay questions!"
+    },
+    {
+      "id": "fc35",
+      "ch": "ch10",
+      "part": "B",
+      "tag": "Ethics",
+      "front": "Name 4+ potential ethical concerns in research.",
+      "back": "1) Research purpose, 2) Types of data collected, 3) Methods used to collect data, 4) Participants lacking knowledge & consent, 5) Implications for participants, 6) How research might be used & its consequences.",
+      "tip": "Informed consent is always a core ethical issue."
+    },
+    {
+      "id": "fc36",
+      "ch": "ch11",
+      "part": "B",
+      "tag": "Highlighted",
+      "front": "What are the 4 Research Design Essentials (and 4 research purposes)?",
+      "back": "Essentials: 1) Time-based plan, 2) Based on Research Questions, 3) Guide for selecting sources & methods, 4) Framework specifying relationships among variables. Purposes: Exploratory, Descriptive, Explanatory, Evaluative.",
+      "tip": "Highlighted in magenta/yellow on your slides!"
+    },
+    {
+      "id": "fc37",
+      "ch": "ch11",
+      "part": "B",
+      "tag": "Comparison",
+      "front": "Quantitative vs. Qualitative: Who takes part, what sampling, and what generalisation?",
+      "back": "QUANT: Respondents | Probability sampling | Statistical generalisation | Independent researcher | Numbers. QUAL: Participants/Informants | Non-probability sampling | Generalisation to theory | Not independent | Words & images.",
+      "tip": "Memorize all 9 rows in Ch. 11 Study Notes!"
+    },
+    {
+      "id": "fc38",
+      "ch": "ch11",
+      "part": "B",
+      "tag": "Visual Flow",
+      "front": "Sequential Exploratory vs. Sequential Explanatory Mixed Methods?",
+      "back": "Sequential EXPLORATORY = Qualitative → Quantitative (explore first, then measure). Sequential EXPLANATORY = Quantitative → Qualitative (measure first, then explain why). Concurrent = both at once.",
+      "tip": "Exploratory starts with QUAL; Explanatory starts with QUANT."
+    },
+    {
+      "id": "fc39",
+      "ch": "ch11",
+      "part": "B",
+      "tag": "Highlighted",
+      "front": "Distinguish Descriptive, Causal, and Correlational Hypotheses.",
+      "back": "DESCRIPTIVE: describes one variable ('707 life exceeds 16 yrs'). CAUSAL: one variable CAUSES change in another ('price increase causes sales decrease'). CORRELATIONAL: variables move together ('dessert eaters weigh more').",
+      "tip": "Causal was highlighted in green on your slide!"
+    },
+    {
+      "id": "fc40",
+      "ch": "ch11",
+      "part": "B",
+      "tag": "List",
+      "front": "What are the 4 Roles of Hypotheses?",
+      "back": "1) Guide the direction of the study. 2) Identify relevant facts. 3) Suggest the most appropriate research design. 4) Provide framework for organizing resulting conclusions.",
+      "tip": "Directs, Identifies, Suggests design, Organizes conclusions."
+    },
+    {
+      "id": "fc41",
+      "ch": "ch11",
+      "part": "B",
+      "tag": "Model",
+      "front": "Name the 4 stages of the Product Life Cycle (PLC) and each stage's main goal.",
+      "back": "1) Introduction: Gain awareness. 2) Growth: Stress differentiation. 3) Maturity: Maintain brand loyalty. 4) Decline: Harvesting, deletion.",
+      "tip": "5 PLC variables: Sales, Primary Demand, Adopters, Profits, Innovation."
+    },
+    {
+      "id": "fc42",
+      "ch": "ch11",
+      "part": "B",
+      "tag": "Diagram",
+      "front": "Explain the nesting order of Population, Target Population, Sample, and Case/Element.",
+      "back": "Population (outermost — everyone) ⊃ Target Population (relevant group) ⊃ Sample (selected group actually studied). Each single unit/star is a Case or Element.",
+      "tip": "6 sampling steps start with Target Population & Case and end with Recruiting Protocols."
+    },
+    {
+      "id": "fc43",
+      "ch": "ch12",
+      "part": "B",
+      "tag": "Taxonomy",
+      "front": "What are the 3 main categories of Secondary Data (Fig 8.1)?",
+      "back": "1) Survey (Census, Continuous/Regular, Ad-hoc). 2) Document (Text, Audio, Visual/Audio-visual). 3) Multiple Source (Snapshot, Longitudinal, Continually updated / Big data).",
+      "tip": "Emails & tweets = Document (Text); Big data = Multiple Source (Continually updated)."
+    },
+    {
+      "id": "fc44",
+      "ch": "ch12",
+      "part": "B",
+      "tag": "Pros/Cons",
+      "front": "Give 3 Advantages and 3 Disadvantages of Secondary Data.",
+      "back": "ADV: Fewer resources, unobtrusive, easier ethical review, longitudinal feasible, comparative/contextual data, unforeseen discoveries, public scrutiny. DISADV: Original purpose may not match need, costly/difficult access, unsuitable definitions/aggregations, no control over quality, original purpose affects presentation.",
+      "tip": "Top essay question candidate!"
+    },
+    {
+      "id": "fc45",
+      "ch": "ch12",
+      "part": "B",
+      "tag": "Diagram",
+      "front": "How are Interviews classified in Fig 10.1?",
+      "back": "STANDARDISED → Structured → Researcher-completed questionnaire. NON-STANDARDISED → Semi-structured (Thematic or Distinctive format) AND Unstructured/in-depth interview.",
+      "tip": "Structured = Standardised; Semi & Unstructured = Non-standardised."
+    },
+    {
+      "id": "fc46",
+      "ch": "ch12",
+      "part": "B",
+      "tag": "Diagram",
+      "front": "Questionnaire completion modes: Self-completed vs. Researcher-completed?",
+      "back": "SELF-COMPLETED: Online (Web, Mobile), SMS (text), Postal (mail), Delivery & collection. RESEARCHER-COMPLETED: Telephone, Face-to-face.",
+      "tip": "4 choice factors: Time, Financial cost, Availability of assistants, Cloud survey software."
+    },
+    {
+      "id": "fc47",
+      "ch": "ch12",
+      "part": "B",
+      "tag": "Trap Pair",
+      "front": "Closed Questions: List vs. Category vs. Ranking vs. Matrix?",
+      "back": "LIST = select ANY items. CATEGORY = select ONLY ONE. RANKING = place in order. MATRIX = record responses to 2+ questions in the same grid. (Also: Rating = rating device; Quantity = number; Scale = combining rating items).",
+      "tip": "List = checkboxes (multi); Category = radio button (one only)."
+    },
+    {
+      "id": "fc48",
+      "ch": "ch12",
+      "part": "B",
+      "tag": "Trap Pair",
+      "front": "Variables: Mediating (MV) vs. Moderator?",
+      "back": "MEDIATING (MV) = transmits the effect BETWEEN IV and DV (the middle link). MODERATOR = affects the NATURE/strength of the relationship between IV and DV.",
+      "tip": "Mediator = 'passes it along'; Moderator = 'turns the dial up or down'."
+    },
+    {
+      "id": "fc49",
+      "ch": "ch12",
+      "part": "B",
+      "tag": "Trap Pair",
+      "front": "Variables: Control vs. Confounding?",
+      "back": "CONTROL = additional observable & measurable variables kept CONSTANT so they don't influence IV→DV. CONFOUNDING = extraneous variables DIFFICULT to observe/measure that can undermine inferences between IV & DV.",
+      "tip": "Control = measurable & held constant; Confounding = hidden threat!"
+    },
+    {
+      "id": "fc50",
+      "ch": "ch13",
+      "part": "B",
+      "tag": "Comparison",
+      "front": "Academic Project Report (9 parts) vs. Consultancy Report (7 parts)?",
+      "back": "ACADEMIC: Abstract, Intro, Literature Review, Method, Findings/Results, Discussion, Conclusions, References, Appendices. CONSULTANCY: Executive summary, Intro, Background & method, Results/Findings, Recommendations, References, Appendices.",
+      "tip": "Abstract + Lit Review + Conclusions (Academic) vs Executive Summary + Recommendations (Consultancy)."
+    },
+    {
+      "id": "fc51",
+      "ch": "ch13",
+      "part": "B",
+      "tag": "Style",
+      "front": "What are the 5 rules for an appropriate report writing style?",
+      "back": "1) Write simple sentences. 2) Avoid jargon. 3) Do NOT use large numbers of quotations from literature. 4) Check spelling & grammar. 5) Avoid common grammatical errors.",
+      "tip": "Too many direct quotes is a mistake!"
+    },
+    {
+      "id": "fc52",
+      "ch": "ch13",
+      "part": "B",
+      "tag": "Habits",
+      "front": "How should you end and start writing sessions according to Ch. 13?",
+      "back": "FINISH a writing session on a HIGH POINT and provide a link to a new session. START a new writing session by REVIEWING your previous session (also keep earlier versions & back-ups).",
+      "tip": "Plus: write daily, fresh mind, regular place, get friends to read."
+    },
+    {
+      "id": "fc53",
+      "ch": "ch13",
+      "part": "B",
+      "tag": "Presentation",
+      "front": "What specific checks differ between Face-to-Face and Online presentations?",
+      "back": "FACE-TO-FACE: check the room beforehand (have everything needed, familiar with layout, equipment works). ONLINE: check videoconferencing platform compatibility with presentation software + sound and display work.",
+      "tip": "Both: sit or stand, handle difficult questions, avoid jargon."
+    },
+    {
+      "id": "fc54",
+      "ch": "ch13",
+      "part": "B",
+      "tag": "Numbers",
+      "front": "Memorize the exact Academic Poster font sizes (A1/A0 poster)!",
+      "back": "Title = 80 pt | Authors = 54 pt | Subheading = 36 pt | Body = 24 pt (1.5 line spacing, alternative font) | Captions = 20 pt (same font as title) | References = same font as captions (20 pt).",
+      "tip": "80 → 54 → 36 → 24 → 20! Only Body uses an alternative font."
+    },
+    {
+      "id": "fc55",
+      "ch": "ch13",
+      "part": "B",
+      "tag": "Design",
+      "front": "Poster Appearance & Colour rules (Slide 11)?",
+      "back": "Minimise text, maximise meaningful graphics; use columns (Landscape = 4, Portrait = 3); readable from 1–2 metres away; use 2–3 complementary colours (not garish) on LIGHT backgrounds.",
+      "tip": "Avoid duplicating text and graphics!"
+    },
+    {
+      "id": "fc56",
+      "ch": "ch13",
+      "part": "B",
+      "tag": "List",
+      "front": "What are the 8 parts of planning & preparing a research poster?",
+      "back": "1) Title, 2) Summary, 3) Short introduction incl. key literature, 4) Aim & objectives/research question, 5) Methodology, 6) Findings/Results, 7) Discussion and/or, 8) Conclusions or Recommendations.",
+      "tip": "Design the whole poster around the 'take-home message'."
+    }
+  ],
+  "mcqConfig": {
+    "title": "Section 1 · MCQ Practice & 40-Question Official Mock",
+    "subtitle": "Mirrors your real exam: 40 MCQs × 0.5 mark = <strong>20 Marks</strong>. Instant explanations for every choice.",
+    "pointsPerQuestion": 0.5,
+    "quickMockCount": 40,
+    "shuffleOptions": true
+  },
+  "mcqs": [
+    {
+      "id": "q1",
+      "ch": "ch6",
+      "part": "A",
+      "q": "Which of the following is an example of NONVERBAL communication in a business setting?",
+      "options": [
+        "Sending an e-mail to a supplier",
+        "How long a visitor is kept waiting in reception",
+        "Writing a short internal memo",
+        "Leaving a voice-mail message"
+      ],
+      "ans": 1,
+      "exp": "Waiting time, seating arrangements, logos, pictures, and body language are nonverbal. E-mails, memos, and voice-mails use words, so they are verbal communication."
+    },
+    {
+      "id": "q2",
+      "ch": "ch6",
+      "part": "A",
+      "q": "What is the basic difference between business communication and general communication?",
+      "options": [
+        "Business communication never uses nonverbal cues",
+        "Business communication uses completely different principles and processes",
+        "The basic difference lies in their areas of application (business activities)",
+        "Business communication is always written rather than spoken"
+      ],
+      "ans": 2,
+      "exp": "Slide 1-4 explicitly states that the process, methods, types, and principles remain almost the same; the basic difference lies in their areas of application."
+    },
+    {
+      "id": "q3",
+      "ch": "ch6",
+      "part": "A",
+      "q": "Which statement is identified as a MYTH about workplace writing?",
+      "options": [
+        "Good communication skills are vital in today's workplace",
+        "I'm being hired as an accountant, not a writer",
+        "Messages must be understood immediately in a busy workplace",
+        "Better communication skills improve chances for success"
+      ],
+      "ans": 1,
+      "exp": "The 4 myths are: 'Secretaries will do all my writing', 'I'll use form letters/templates', 'I'm being hired as an accountant, not a writer', and 'I'll just pick up the phone.'"
+    },
+    {
+      "id": "q4",
+      "ch": "ch6",
+      "part": "A",
+      "q": "In Figure 1.1, a Sales Manager—West communicating with District 1, 2, and 3 Managers is communicating with which internal audience?",
+      "options": [
+        "Superiors",
+        "Peers",
+        "Subordinates",
+        "External stockholders"
+      ],
+      "ans": 2,
+      "exp": "District Managers and Sales Reps sit below the Sales Manager—West on the org chart, making them subordinates (downward internal communication)."
+    },
+    {
+      "id": "q5",
+      "ch": "ch6",
+      "part": "A",
+      "q": "Which of the following is NOT one of the three basic purposes of workplace writing?",
+      "options": [
+        "To inform",
+        "To request or to persuade",
+        "To build goodwill",
+        "To entertain the audience"
+      ],
+      "ans": 3,
+      "exp": "The 3 basic purposes of workplace writing are: (1) To inform, (2) To request or to persuade, and (3) To build goodwill."
+    },
+    {
+      "id": "q6",
+      "ch": "ch6",
+      "part": "A",
+      "q": "Which of the following is NOT listed among the 5 criteria that make a business message effective?",
+      "options": [
+        "Is clear and complete",
+        "Is correct",
+        "Uses complex technical vocabulary",
+        "Saves the reader's time and builds goodwill"
+      ],
+      "ans": 2,
+      "exp": "The 5 criteria for effective messages are: Clear, Complete, Correct, Saves the reader's time, and Builds goodwill."
+    },
+    {
+      "id": "q7",
+      "ch": "ch6",
+      "part": "A",
+      "q": "In the PAIBOC analysis framework, what does the letter 'O' stand for?",
+      "options": [
+        "Organization of paragraphs",
+        "Objections you can expect your reader(s) to have",
+        "Outcomes of the financial year",
+        "Objectives of the competitor"
+      ],
+      "ans": 1,
+      "exp": "PAIBOC = Purposes, Audiences, Information, Benefits, Objections ('What objections can you expect your reader(s) to have?'), Context."
+    },
+    {
+      "id": "q8",
+      "ch": "ch6",
+      "part": "A",
+      "q": "According to Chapter 6, ways to become more creative in business communication include brainstorming, consciously seeking problems/dissonances, and:",
+      "options": [
+        "Avoiding all rules and limits",
+        "Working within limits",
+        "Copying competitor templates",
+        "Relying strictly on common paradigms"
+      ],
+      "ans": 1,
+      "exp": "Thinking creatively means shedding common paradigms and includes: brainstorming, working within limits, and consciously seeking problems or dissonances that need work."
+    },
+    {
+      "id": "q9",
+      "ch": "ch7",
+      "part": "A",
+      "q": "Which statement accurately describes the relationship between Planning, Writing, and Revising?",
+      "options": [
+        "You must completely finish planning before writing a single word",
+        "Each activity should only be performed once per document",
+        "The activities do not have to come in order and may be done several times",
+        "All writers must use every single activity for every document"
+      ],
+      "ans": 2,
+      "exp": "The writing process is flexible: activities don't have to come in order, you don't need to finish one to start another, you may repeat activities, and you don't need all activities for all documents."
+    },
+    {
+      "id": "q10",
+      "ch": "ch7",
+      "part": "A",
+      "q": "To get the best results when you don't have much time, roughly how much time should you spend ACTUALLY writing?",
+      "options": [
+        "Two-thirds of your time",
+        "Only one-third of your time",
+        "Ninety percent of your time",
+        "One-tenth of your time"
+      ],
+      "ans": 1,
+      "exp": "The 1/3–1/3–1/3 rule: spend at least 1/3 planning, only 1/3 actually writing, and another 1/3 evaluating, revising, editing, and proofreading."
+    },
+    {
+      "id": "q11",
+      "ch": "ch7",
+      "part": "A",
+      "q": "Making changes to a draft so that it better satisfies your PURPOSES and your AUDIENCE is specifically called:",
+      "options": [
+        "Proofreading",
+        "Editing",
+        "Revising",
+        "Clustering"
+      ],
+      "ans": 2,
+      "exp": "Revising = better satisfying purposes & audience. Editing = surface-level grammar. Proofreading = eliminating typographical errors."
+    },
+    {
+      "id": "q12",
+      "ch": "ch7",
+      "part": "A",
+      "q": "Fixing subject-verb agreement and punctuation so a document satisfies standard English is best defined as:",
+      "options": [
+        "Revising",
+        "Editing",
+        "Proofreading",
+        "Storyboarding"
+      ],
+      "ans": 1,
+      "exp": "Editing is making surface-level changes that make the document grammatically correct."
+    },
+    {
+      "id": "q13",
+      "ch": "ch7",
+      "part": "A",
+      "q": "Checking a final printed document solely to ensure it is free from typographical errors (typos) is called:",
+      "options": [
+        "Proofreading",
+        "Cycling",
+        "Freewriting",
+        "Revising"
+      ],
+      "ans": 0,
+      "exp": "Proofreading = checking to be sure the document is free from typographical errors."
+    },
+    {
+      "id": "q14",
+      "ch": "ch7",
+      "part": "A",
+      "q": "What is the process of drafting, getting feedback, revising, and getting more feedback called?",
+      "options": [
+        "Storyboarding",
+        "Cycling",
+        "Clustering",
+        "Boilerplating"
+      ],
+      "ans": 1,
+      "exp": "Slide 4-19 defines Cycling as the process of drafting, getting feedback, revising, and getting more feedback."
+    },
+    {
+      "id": "q15",
+      "ch": "ch7",
+      "part": "A",
+      "q": "Reusing sentences, paragraphs, or even entire pages from a previous document in a new document is called:",
+      "options": [
+        "A form letter",
+        "Boilerplate",
+        "Freewriting",
+        "Clustering"
+      ],
+      "ans": 1,
+      "exp": "Boilerplate = recycled language (sentences, paragraphs, pages) from a previous document. A form letter is a prewritten fill-in-the-blank letter for routine situations."
+    },
+    {
+      "id": "q16",
+      "ch": "ch7",
+      "part": "A",
+      "q": "According to the 'Does it matter what process I use?' guidelines, when should you edit your document?",
+      "options": [
+        "At the end of every single sentence while drafting",
+        "Before gathering information",
+        "After the draft is complete",
+        "Only after printing and distributing it"
+      ],
+      "ans": 2,
+      "exp": "Slide 4-10 specifically advises: 'Edit after the draft is complete.'"
+    },
+    {
+      "id": "q17",
+      "ch": "ch8",
+      "part": "A",
+      "q": "When designing a paper document, what is the maximum number of fonts you should use?",
+      "options": [
+        "No more than two fonts",
+        "At least four fonts for variety",
+        "One font per paragraph",
+        "Five fonts to show creativity"
+      ],
+      "ans": 0,
+      "exp": "Slide 5-4 states: 'Use no more than two fonts' and 'Limit the use of words set in all CAPS.'"
+    },
+    {
+      "id": "q18",
+      "ch": "ch8",
+      "part": "A",
+      "q": "Which of the following is a rule for writing effective headings in business documents?",
+      "options": [
+        "Make headings vague to create suspense",
+        "Mix nouns, questions, and full sentences at the same heading level",
+        "Keep headings at any one level parallel (e.g., all nouns or all questions)",
+        "Place headings alone at the bottom of a page"
+      ],
+      "ans": 2,
+      "exp": "Good headings are specific, cover all material until the next heading, and stay parallel at any one level (and should never sit alone at the bottom of a page)."
+    },
+    {
+      "id": "q19",
+      "ch": "ch8",
+      "part": "A",
+      "q": "When should you use RAGGED (rather than justified) margins?",
+      "options": [
+        "When you want a more formal look",
+        "When you want to use as few pages as possible",
+        "When you use very short line lengths or want to revise one page without reprinting all",
+        "When writing to highly skilled readers with proportional typefaces"
+      ],
+      "ans": 2,
+      "exp": "Ragged margins are used when you don't have proportional typefaces, want a less formal look, want to revise one page without reprinting all, or use very short line lengths."
+    },
+    {
+      "id": "q20",
+      "ch": "ch8",
+      "part": "A",
+      "q": "How many bullet points should you put on a single presentation slide?",
+      "options": [
+        "One point maximum",
+        "Three to five points per slide",
+        "Seven to ten points per slide",
+        "As many full paragraphs as fit"
+      ],
+      "ans": 1,
+      "exp": "Slide 5-11: 'Make only three to five points per slide' using bullet-point phrases and a big font."
+    },
+    {
+      "id": "q21",
+      "ch": "ch8",
+      "part": "A",
+      "q": "According to Figure 5.5, which color choice is EFFECTIVE for presentation slides?",
+      "options": [
+        "Light gray text on a white background",
+        "Dark navy text on a black background",
+        "High contrast between words and background, repeating colors in words and design elements",
+        "Using six different bright neon colors on one slide"
+      ],
+      "ans": 2,
+      "exp": "Effective slide colors use high contrast and repeat colors across words and design elements. Dark-on-dark, light-on-light, and too many bright colors are ineffective."
+    },
+    {
+      "id": "q22",
+      "ch": "ch8",
+      "part": "A",
+      "q": "Which of the following is recommended when designing Web pages?",
+      "options": [
+        "Include heavy animations on every page without a skip option",
+        "Provide a link to the home page on every page and a Skip Intro button for animated intros",
+        "Hide the introductory statement on the last screen",
+        "Make every page look completely different with no unity"
+      ],
+      "ans": 1,
+      "exp": "Web design rules include: intro statement on first screen, overview, small graphics/minimal animation, Skip Intro button, visual variety, unify multiple pages, and home page link on every page."
+    },
+    {
+      "id": "q23",
+      "ch": "ch8",
+      "part": "A",
+      "q": "During a document design test, asking readers to place a plus sign (+) and minus sign (–) in the margins helps identify:",
+      "options": [
+        "Parts they like/agree with (+) and parts that seem confusing or wrong (–)",
+        "The total page count of the report",
+        "Whether the printer toner is running low",
+        "Only grammatical errors"
+      ],
+      "ans": 0,
+      "exp": "Slide 5-16: Ask readers (especially those most likely to have trouble) to mark (+) by parts they like/agree with and (–) by confusing or wrong parts."
+    },
+    {
+      "id": "q24",
+      "ch": "ch8",
+      "part": "A",
+      "q": "What font size is recommended for standard businesslike fonts (Times Roman, Palatino, Helvetica, Arial) in word-processed documents?",
+      "options": [
+        "8- or 9-point type",
+        "11- or 12-point type",
+        "18- or 20-point type",
+        "24-point type"
+      ],
+      "ans": 1,
+      "exp": "Slide 5-17 specifies choosing a businesslike font in 11- or 12-point type (Times Roman, Palatino, Helvetica, Arial)."
+    },
+    {
+      "id": "q25",
+      "ch": "ch9",
+      "part": "A",
+      "q": "What is the primary distinction between business letters and memos?",
+      "options": [
+        "Letters normally go to people outside your organization; memos go to people inside",
+        "Letters are informal; memos are only for legal contracts",
+        "Memos require a formal signature; letters do not",
+        "Letters never have subject lines; memos never have dates"
+      ],
+      "ans": 0,
+      "exp": "Slide 9-3: Letters normally go to people outside your organization, whereas memos go to other people in your organization."
+    },
+    {
+      "id": "q26",
+      "ch": "ch9",
+      "part": "A",
+      "q": "In MODIFIED BLOCK letter format, where are the date and signature block placed?",
+      "options": [
+        "Lined up at the far left margin",
+        "Lined up 1/2 or 2/3 over to the right",
+        "Centered at the bottom of the page",
+        "Omitted completely"
+      ],
+      "ans": 1,
+      "exp": "Figure 9.1: In Block format, date & signature are at the left margin. In Modified Block, they are lined up 1/2 or 2/3 over to the right."
+    },
+    {
+      "id": "q27",
+      "ch": "ch9",
+      "part": "A",
+      "q": "In Figure 9.1, how does BLOCK format handle paragraph indentation?",
+      "options": [
+        "Paragraphs must always be indented 1 inch",
+        "Paragraph indentation is optional",
+        "None (paragraphs are not indented)",
+        "Only the first paragraph is indented"
+      ],
+      "ans": 2,
+      "exp": "Block format = None (no paragraph indentation); Modified Block = Optional indentation."
+    },
+    {
+      "id": "q28",
+      "ch": "ch9",
+      "part": "A",
+      "q": "When writing a letter to persuade a RELUCTANT reader, what should you put in the subject line?",
+      "options": [
+        "Bad news directly in all caps",
+        "Common ground, a reader benefit, or a directed subject line showing your stance",
+        "Leave it blank because persuasive letters never use subject lines",
+        "Only the date and invoice number"
+      ],
+      "ans": 1,
+      "exp": "Slide 9-5: Good news → put in subject line; Neutral → summarize concisely; Reluctant reader → common ground, reader benefit, or directed subject line."
+    },
+    {
+      "id": "q29",
+      "ch": "ch9",
+      "part": "A",
+      "q": "If you know your reader's NAME (e.g., Jordan Lee) but NOT their GENDER, what should you do?",
+      "options": [
+        "Guess 'Mr.' because it is safer",
+        "Write 'Dear Sir or Madam'",
+        "Call the company to ask the receptionist OR use the reader's full name in the salutation",
+        "Address them by their first name only"
+      ],
+      "ans": 2,
+      "exp": "Slide 9-12: When you know the name but not the gender, either (1) call the company and ask the receptionist, or (2) use the reader's full name in the salutation."
+    },
+    {
+      "id": "q30",
+      "ch": "ch9",
+      "part": "A",
+      "q": "If you know NEITHER your reader's name NOR gender, which of the following is an approved option?",
+      "options": [
+        "Use their job title/position, a general group, or omit the salutation and use a subject line",
+        "Skip sending the letter",
+        "Use 'Dear Mr. Manager'",
+        "Use 'To Whom It May Concern' exclusively"
+      ],
+      "ans": 0,
+      "exp": "Slide 9-13 gives 3 options: (1) position/job title, (2) general group, or (3) omit salutation and use a subject line in its place."
+    },
+    {
+      "id": "q31",
+      "ch": "ch9",
+      "part": "A",
+      "q": "Which of the following is TRUE about formatting a business MEMO?",
+      "options": [
+        "Memos require both a salutation and a complimentary close",
+        "Memos always indent paragraphs and include a heading for paragraph 1",
+        "Memos omit both salutation and close, never indent paragraphs, and require a subject line",
+        "Memos must be signed at the bottom like formal letters"
+      ],
+      "ans": 2,
+      "exp": "Slide 9-14 & 9-15: Memos omit salutation & close, never indent paragraphs, require a subject line (headings optional), never put a heading on ¶1, and are initialed next to From."
+    },
+    {
+      "id": "q32",
+      "ch": "ch9",
+      "part": "A",
+      "q": "In a letter using MIXED punctuation, what punctuation marks appear after the salutation and complimentary close?",
+      "options": [
+        "Comma after salutation, period after close",
+        "Colon (:) after salutation, comma (,) after complimentary close",
+        "No punctuation after either",
+        "Semicolon after both"
+      ],
+      "ans": 1,
+      "exp": "Mixed punctuation uses a colon (:) after the salutation and a comma (,) after the complimentary close. Open punctuation omits both."
+    },
+    {
+      "id": "q33",
+      "ch": "ch10",
+      "part": "B",
+      "q": "What is the exact difference between 'Methods' and 'Methodology'?",
+      "options": [
+        "Methods is the theory; methodology is the questionnaire",
+        "Methods are techniques/procedures used to obtain data; methodology is the theory of how research should be undertaken",
+        "They are exact synonyms with no difference",
+        "Methodology only applies to qualitative studies"
+      ],
+      "ans": 1,
+      "exp": "Ch. 10 Slide 4: Methods = techniques and procedures used to obtain data; Methodology = theory of how research should be undertaken."
+    },
+    {
+      "id": "q34",
+      "ch": "ch10",
+      "part": "B",
+      "q": "Which of the following is one of the 3 defining characteristics of research?",
+      "options": [
+        "Data are collected and interpreted systematically, with a clear purpose to find things out",
+        "Data must always be collected through online surveys",
+        "Research must be funded by a government agency",
+        "Findings must prove the researcher's personal opinion"
+      ],
+      "ans": 0,
+      "exp": "Ch. 10 Slide 5: Research has 3 characteristics — data collected systematically, data interpreted systematically, and a clear purpose to find things out."
+    },
+    {
+      "id": "q35",
+      "ch": "ch10",
+      "part": "B",
+      "q": "Which statement is a key feature of business and management research?",
+      "options": [
+        "Managers ignore knowledge from other disciplines",
+        "Managers are less educated than researchers",
+        "Managers are more likely to allow access if they see commercial or personal advantage",
+        "Managers do not care about practical consequences"
+      ],
+      "ans": 2,
+      "exp": "Ch. 10 Slide 6 lists 4 features: draws on other disciplines, access via commercial/personal advantage, managers as educated as researchers, and requirement for practical consequence."
+    },
+    {
+      "id": "q36",
+      "ch": "ch10",
+      "part": "B",
+      "q": "Which characteristic belongs to BASIC research rather than APPLIED research?",
+      "options": [
+        "Tight timescales and objectives negotiated with an originator",
+        "Focuses on solving a particular business problem",
+        "Undertaken mainly in academia with flexible timescales to produce universal principles",
+        "Initial impact is solely on company managers"
+      ],
+      "ans": 2,
+      "exp": "Figure 1.1: Basic research expands knowledge into universal principles, is done in academia, researcher chooses topic, and has flexible timescales."
+    },
+    {
+      "id": "q37",
+      "ch": "ch10",
+      "part": "B",
+      "q": "A retail chain hires researchers on a tight 6-week deadline to solve a sudden drop in branch sales. This is an example of:",
+      "options": [
+        "Basic research",
+        "Applied research",
+        "Pure academic philosophy",
+        "A census"
+      ],
+      "ans": 1,
+      "exp": "Applied research addresses a particular management problem, aims for a practical solution, has negotiated objectives, and operates on tight timescales."
+    },
+    {
+      "id": "q38",
+      "ch": "ch10",
+      "part": "B",
+      "q": "What is the FIRST step in the 5-step brainstorming process (Ch. 10)?",
+      "options": [
+        "Recording suggestions",
+        "Analysing suggestions",
+        "Defining the problem",
+        "Reviewing suggestions"
+      ],
+      "ans": 2,
+      "exp": "The 5 steps in order: (1) Defining the problem, (2) Asking for suggestions, (3) Recording suggestions, (4) Reviewing suggestions, (5) Analysing suggestions."
+    },
+    {
+      "id": "q39",
+      "ch": "ch10",
+      "part": "B",
+      "q": "Which of the following is NOT listed among the 5 factors to consider when selecting a research idea?",
+      "options": [
+        "Access to data",
+        "Validity and reliability of the data",
+        "Ethical issues and time/resources",
+        "Guaranteeing the findings will be published in a newspaper"
+      ],
+      "ans": 3,
+      "exp": "The 5 factors are: personal feelings & beliefs, access to data, time & other resources, validity & reliability of data, and ethical issues."
+    },
+    {
+      "id": "q40",
+      "ch": "ch10",
+      "part": "B",
+      "q": "Which of the following represents a potential ETHICAL concern in business research?",
+      "options": [
+        "Using a computer spreadsheet for analysis",
+        "Persons involved lacking knowledge and consent to participate in research",
+        "Writing a clear research aim",
+        "Reviewing earlier literature"
+      ],
+      "ans": 1,
+      "exp": "Slide 11 highlights 6 ethical concerns including purpose, types of data, collection methods, lack of knowledge & consent, implications for participants, and how research is used."
+    },
+    {
+      "id": "q41",
+      "ch": "ch11",
+      "part": "B",
+      "q": "Which of the following correctly describes QUANTITATIVE research according to the Ch. 11 comparison table?",
+      "options": [
+        "Researcher is not independent; uses non-probability sampling",
+        "Uses respondents, probability sampling, statistical generalisation, and derives meaning from numbers",
+        "Uses participants/informants and analyses through conceptualisation",
+        "Derives meaning from spoken words and images"
+      ],
+      "ans": 1,
+      "exp": "Quantitative = independent researcher, respondents, variables & relationships, probability sampling, statistical generalisation, structured collection, numerical data, statistics/diagrams, numbers."
+    },
+    {
+      "id": "q42",
+      "ch": "ch11",
+      "part": "B",
+      "q": "In QUALITATIVE research, people taking part in the study are typically called:",
+      "options": [
+        "Respondents",
+        "Participants or informants",
+        "Variables",
+        "Parameters"
+      ],
+      "ans": 1,
+      "exp": "Quantitative calls them 'respondents'; Qualitative calls them 'participants, informants'."
+    },
+    {
+      "id": "q43",
+      "ch": "ch11",
+      "part": "B",
+      "q": "A researcher FIRST conducts a large quantitative survey and THEN holds qualitative interviews to explain the survey numbers. Which mixed methods design is this?",
+      "options": [
+        "Concurrent mixed methods",
+        "Sequential exploratory",
+        "Sequential explanatory",
+        "Mono-method qualitative"
+      ],
+      "ans": 2,
+      "exp": "Figure 5.3: Quantitative → Qualitative = Sequential EXPLANATORY (qual explains quant). Qualitative → Quantitative = Sequential EXPLORATORY."
+    },
+    {
+      "id": "q44",
+      "ch": "ch11",
+      "part": "B",
+      "q": "'An increase in price causes sales to decrease' is an example of which type of hypothesis?",
+      "options": [
+        "Descriptive hypothesis",
+        "Causal hypothesis",
+        "Correlational hypothesis",
+        "Null hypothesis"
+      ],
+      "ans": 1,
+      "exp": "Slide 1-8 (highlighted!): 'An increase in price causes sales to decrease' = Causal hypothesis. ('People who eat dessert weigh more' = Correlational; '707 exceeds 16 years' = Descriptive)."
+    },
+    {
+      "id": "q45",
+      "ch": "ch11",
+      "part": "B",
+      "q": "'People who eat dessert weigh more than those who don't' is an example of a:",
+      "options": [
+        "Causal hypothesis",
+        "Descriptive hypothesis",
+        "Correlational hypothesis",
+        "Sequential hypothesis"
+      ],
+      "ans": 2,
+      "exp": "It shows two variables occurring together without explicitly stating direct causation — Slide 1-8 labels this a Correlational hypothesis."
+    },
+    {
+      "id": "q46",
+      "ch": "ch11",
+      "part": "B",
+      "q": "In the Product Life Cycle (PLC) model, what is the main strategic focus during the MATURITY stage?",
+      "options": [
+        "Gain awareness",
+        "Stress differentiation",
+        "Maintain brand loyalty",
+        "Harvesting and deletion"
+      ],
+      "ans": 2,
+      "exp": "PLC stages: Introduction = Gain awareness; Growth = Stress differentiation; Maturity = Maintain brand loyalty; Decline = Harvesting, deletion."
+    },
+    {
+      "id": "q47",
+      "ch": "ch11",
+      "part": "B",
+      "q": "In Figure 7.1, what is the correct hierarchy from largest (broadest) to smallest (most specific)?",
+      "options": [
+        "Sample → Target population → Population → Case",
+        "Population → Target population → Sample → Case/element",
+        "Target population → Population → Sample → Case",
+        "Case → Sample → Population → Target population"
+      ],
+      "ans": 1,
+      "exp": "Population (all elements) contains the Target population (relevant subset), which contains the Sample (selected cases), made up of individual Cases/elements."
+    },
+    {
+      "id": "q48",
+      "ch": "ch11",
+      "part": "B",
+      "q": "Which of the following is NOT one of the 4 Research Design Essentials on Slide 4-4?",
+      "options": [
+        "Time-based plan",
+        "Based on Research Questions",
+        "Framework for specifying relationships among variables",
+        "Guaranteeing 100% response rate from all customers"
+      ],
+      "ans": 3,
+      "exp": "The 4 essentials are: Time-based plan, Based on Research Questions, Guide for selecting sources of information & methods, and Framework for specifying relationships among variables."
+    },
+    {
+      "id": "q49",
+      "ch": "ch12",
+      "part": "B",
+      "q": "In Figure 8.1, company emails, consumer reviews, and news articles fall under which category of secondary data?",
+      "options": [
+        "Survey — Census",
+        "Document — Text",
+        "Multiple source — Continually updated",
+        "Primary observation"
+      ],
+      "ans": 1,
+      "exp": "Document secondary data includes Text (emails, tweets, websites, reports, news, diaries, transcripts, consumer reviews), Audio, and Visual/Audio-visual."
+    },
+    {
+      "id": "q50",
+      "ch": "ch12",
+      "part": "B",
+      "q": "Which of the following is a DISADVANTAGE of using secondary data?",
+      "options": [
+        "Fewer resource requirements",
+        "Unobtrusive",
+        "Original purpose may not match your need and no real control over data quality",
+        "Longitudinal studies become feasible"
+      ],
+      "ans": 2,
+      "exp": "Secondary data disadvantages include: original purpose mismatch, difficult/costly access, unsuitable aggregations/definitions, no control over data quality, and presentation bias."
+    },
+    {
+      "id": "q51",
+      "ch": "ch12",
+      "part": "B",
+      "q": "According to Figure 10.1, a SEMI-STRUCTURED interview is classified as:",
+      "options": [
+        "Standardised (structured)",
+        "Non-standardised (with Thematic or Distinctive format)",
+        "A postal questionnaire",
+        "Secondary document data"
+      ],
+      "ans": 1,
+      "exp": "Non-standardised interviews include Semi-structured (Thematic or Distinctive format) and Unstructured/in-depth interviews."
+    },
+    {
+      "id": "q52",
+      "ch": "ch12",
+      "part": "B",
+      "q": "According to Figure 11.1, which of the following is a RESEARCHER-COMPLETED questionnaire mode?",
+      "options": [
+        "Web questionnaire",
+        "SMS (text) questionnaire",
+        "Postal (mail) questionnaire",
+        "Telephone or Face-to-face questionnaire"
+      ],
+      "ans": 3,
+      "exp": "Self-completed = Online (Web/Mobile), SMS, Postal, Delivery & collection. Researcher-completed = Telephone and Face-to-face."
+    },
+    {
+      "id": "q53",
+      "ch": "ch12",
+      "part": "B",
+      "q": "A closed question that allows the respondent to select ONLY ONE response from a given set of options is called a:",
+      "options": [
+        "List question",
+        "Category question",
+        "Ranking question",
+        "Matrix question"
+      ],
+      "ans": 1,
+      "exp": "Category = only ONE response selected. List = ANY of the items may be selected. Ranking = place in order. Matrix = 2+ questions recorded in the same grid."
+    },
+    {
+      "id": "q54",
+      "ch": "ch12",
+      "part": "B",
+      "q": "A variable that TRANSMITS the effect between the Independent Variable (IV) and Dependent Variable (DV) is called a:",
+      "options": [
+        "Mediating variable (MV)",
+        "Moderator variable",
+        "Control variable",
+        "Confounding variable"
+      ],
+      "ans": 0,
+      "exp": "Table 5.4: Mediating (MV) = transmits the effect between IV and DV. Moderator = affects the nature of the IV–DV relationship."
+    },
+    {
+      "id": "q55",
+      "ch": "ch12",
+      "part": "B",
+      "q": "Which variable is defined as an additional OBSERVABLE and MEASURABLE variable kept CONSTANT so it does not influence the IV→DV effect?",
+      "options": [
+        "Confounding variable",
+        "Dependent variable",
+        "Control variable",
+        "Moderator variable"
+      ],
+      "ans": 2,
+      "exp": "Control variables are observable & measurable and kept constant. Confounding variables are extraneous and difficult to observe or measure."
+    },
+    {
+      "id": "q56",
+      "ch": "ch12",
+      "part": "B",
+      "q": "An extraneous variable that is DIFFICULT to observe or measure and can potentially undermine inferences between IV and DV is a:",
+      "options": [
+        "Control variable",
+        "Confounding variable",
+        "Mediating variable",
+        "Independent variable"
+      ],
+      "ans": 1,
+      "exp": "Table 5.4 defines a Confounding variable as extraneous, difficult to observe or measure, and able to undermine inferences between IV and DV."
+    },
+    {
+      "id": "q57",
+      "ch": "ch13",
+      "part": "B",
+      "q": "Which section opens a traditional CONSULTANCY report instead of an 'Abstract'?",
+      "options": [
+        "Literature Review",
+        "Executive summary",
+        "Appendices",
+        "Hypothesis list"
+      ],
+      "ans": 1,
+      "exp": "Consultancy reports start with an Executive Summary (and end main body with Recommendations), while Academic reports start with an Abstract and include a Literature Review, Discussion, and Conclusions."
+    },
+    {
+      "id": "q58",
+      "ch": "ch13",
+      "part": "B",
+      "q": "Which section appears in a traditional ACADEMIC project report structure (9 parts) but is NOT a standalone section in a traditional consultancy report?",
+      "options": [
+        "Introduction",
+        "Literature Review",
+        "References",
+        "Appendices"
+      ],
+      "ans": 1,
+      "exp": "Academic reports have a dedicated Literature Review (plus Discussion and Conclusions), whereas Consultancy reports combine 'Background and method' and focus on 'Recommendations'."
+    },
+    {
+      "id": "q59",
+      "ch": "ch13",
+      "part": "B",
+      "q": "Which of the following is advised for developing an appropriate research report writing style?",
+      "options": [
+        "Use as many long quotations from literature as possible",
+        "Use heavy academic jargon throughout",
+        "Write simple sentences, avoid jargon, and do NOT use large numbers of quotations",
+        "Skip grammar checking to save time"
+      ],
+      "ans": 2,
+      "exp": "Ch. 13 Slide 7: Write simple sentences, avoid jargon, do NOT use large numbers of quotations from literature, check spelling & grammar, avoid common grammatical errors."
+    },
+    {
+      "id": "q60",
+      "ch": "ch13",
+      "part": "B",
+      "q": "What does Ch. 13 recommend you do at the END and START of writing sessions?",
+      "options": [
+        "Finish when completely exhausted; never reread earlier work",
+        "Finish on a high point with a link to the next session; start new sessions by reviewing the previous session",
+        "Delete earlier drafts so you don't get confused",
+        "Never let friends read your draft"
+      ],
+      "ans": 1,
+      "exp": "Slide 4: Finish on a high point with a link to a new session, start a new session by reviewing the previous one, keep earlier versions/back-ups, and get friends to read your work."
+    },
+    {
+      "id": "q61",
+      "ch": "ch13",
+      "part": "B",
+      "q": "When preparing for an ONLINE oral presentation of a research report, what specific check is emphasized?",
+      "options": [
+        "Checking the seating chart of the auditorium",
+        "Checking that the videoconferencing platform is compatible with your presentation software and both sound and display work",
+        "Printing 100 paper handouts",
+        "Standing in front of a projector screen"
+      ],
+      "ans": 1,
+      "exp": "Slide 8: For online presentations, check platform compatibility with presentation software and verify both sound and display work."
+    },
+    {
+      "id": "q62",
+      "ch": "ch13",
+      "part": "B",
+      "q": "According to Poster Design Features (Slide 11), what font size is typically used for the TITLE and BODY TEXT of an A1/A0 academic poster?",
+      "options": [
+        "Title 24 pt; Body 12 pt",
+        "Title 80 pt; Body 24 pt (with 1.5 line spacing)",
+        "Title 54 pt; Body 20 pt",
+        "Title 36 pt; Body 10 pt"
+      ],
+      "ans": 1,
+      "exp": "Exact poster sizes: Title 80 pt, Authors 54 pt, Subheading 36 pt, Body 24 pt (1.5 line spacing, alternative font), Captions 20 pt."
+    },
+    {
+      "id": "q63",
+      "ch": "ch13",
+      "part": "B",
+      "q": "From what distance should a well-designed academic poster be easily readable?",
+      "options": [
+        "10 centimetres away",
+        "1–2 metres away",
+        "10–15 metres away",
+        "Only with a magnifying glass"
+      ],
+      "ans": 1,
+      "exp": "Slide 11 (Appearance): Minimise text, maximise meaningful graphics, use columns, and ensure it is readable from 1–2 metres away."
+    },
+    {
+      "id": "q64",
+      "ch": "ch13",
+      "part": "B",
+      "q": "Which colour strategy is recommended for an academic research poster?",
+      "options": [
+        "Use 6–8 bright neon colours on a dark black background",
+        "Use 2–3 complementary colours (not garish) on light backgrounds",
+        "Use only dark grey text on dark blue backgrounds",
+        "Duplicate every graphic word-for-word in the body text"
+      ],
+      "ans": 1,
+      "exp": "Slide 11 (Colour/shading): Use 2–3 colours, complementary (not garish), and light backgrounds."
+    }
+  ],
+  "essayConfig": {
+    "title": "Section 2 · Scenario & Essay Trainer",
+    "subtitle": "Mirrors your professor's exact format: <strong>5 Questions × 3 Marks = 15 Marks</strong>. Write 3 clear, direct points per question.",
+    "mockCount": 5,
+    "tip": "Tip: Use short, direct bullet points — 1 clear point = 1 mark!"
+  },
+  "essays": [
+    {
+      "id": "e1",
+      "ch": "ch6",
+      "part": "A",
+      "type": "Scenario (3 Marks)",
+      "scenario": "A manager writes a long, disorganized email to her team announcing a new work schedule. Key dates are missing, two sentences contradict each other, and the harsh tone upsets employees. As a result, staff spend an hour asking follow-up questions and miss the first deadline.",
+      "prompt": "Using Chapter 6, identify THREE criteria of effective business messages that this email failed to meet (and briefly state how to fix each).",
+      "points": [
+        "Clear: Use straightforward language and remove contradictory sentences so employees understand immediately.",
+        "Complete: Include all missing key dates and details so staff do not have to send follow-up emails.",
+        "Saves the reader’s time / Builds goodwill: Organize concisely to prevent wasted reading/action delays and use a respectful, positive tone to build goodwill (also Correct: verify all facts)."
+      ]
+    },
+    {
+      "id": "e2",
+      "ch": "ch6",
+      "part": "A",
+      "type": "Direct Application (3 Marks)",
+      "scenario": "You are a marketing officer proposing a new flexible remote-work policy to senior executives who are worried about productivity.",
+      "prompt": "Apply THREE elements of the PAIBOC framework (choose any 3 letters) to plan this message effectively.",
+      "points": [
+        "P (Purposes): To persuade senior executives to approve the flexible remote-work policy while maintaining goodwill.",
+        "B (Benefits): Highlight reader benefits such as higher employee retention, lower office overhead costs, and measurable productivity gains.",
+        "O (Objections): Anticipate and address executives' main objection (fear of lower productivity) with clear tracking metrics and a pilot trial. (Also valid: A = Senior executives, I = Policy rules/data, C = Current company culture/context)."
+      ]
+    },
+    {
+      "id": "e3",
+      "ch": "ch7",
+      "part": "A",
+      "type": "Scenario (3 Marks)",
+      "scenario": "Noura has 6 hours to write an important policy memo for her director. She skips planning, starts typing immediately, and spends 5.5 hours trying to write and edit every sentence as she goes. She submits it with 5 minutes left, without feedback or proofreading.",
+      "prompt": "Suggest THREE writing-process and time-management strategies from Chapter 7 that Noura should apply next time.",
+      "points": [
+        "Follow the 1/3–1/3–1/3 time rule: Spend at least one-third of her time planning (analyzing audience/PAIBOC & organizing), only one-third writing, and one-third revising/editing/proofreading.",
+        "Edit after the draft is complete: Realize the first draft can be revised instead of stopping to edit every sentence while drafting.",
+        "Use Cycling (get feedback) and proofread carefully: Ask a colleague for feedback, revise based on it, and proofread the final copy by eye for typos."
+      ]
+    },
+    {
+      "id": "e4",
+      "ch": "ch7",
+      "part": "A",
+      "type": "Direct Distinction (3 Marks)",
+      "scenario": "A junior employee says: 'Revising, editing, and proofreading all mean checking my paper for spelling mistakes before I send it.'",
+      "prompt": "Correct this misconception by clearly explaining the difference between Revising, Editing, and Proofreading.",
+      "points": [
+        "Revising: Making big-picture changes to content, organization, and tone so the document better satisfies your purposes and your audience.",
+        "Editing: Making surface-level changes to grammar, mechanics, and sentence structure so the document satisfies standard English.",
+        "Proofreading: Checking the final copy carefully to make sure it is completely free from typographical errors (typos)."
+      ]
+    },
+    {
+      "id": "e5",
+      "ch": "ch8",
+      "part": "A",
+      "type": "Professor's Exact Style Scenario (3 Marks)",
+      "scenario": "A university is preparing a presentation for an important meeting. The slides contain too much text, small font sizes, more than seven points on each slide, and light yellow text on a white background. The audience finds it difficult to follow.",
+      "prompt": "Suggest THREE strategies that the university should apply to improve the presentation slide design.",
+      "points": [
+        "Use a large (big) font size and high contrast between text and background (avoid light text on a light background) so slides are easy to read.",
+        "Use concise bullet-point phrases instead of long blocks of text/sentences.",
+        "Limit each slide to three to five (3–5) main points (and customize with relevant charts, logos, or visuals)."
+      ]
+    },
+    {
+      "id": "e6",
+      "ch": "ch8",
+      "part": "A",
+      "type": "Scenario (3 Marks)",
+      "scenario": "A company launches a new website. Visitors complain that the homepage has a long unskippable animation, huge slow-loading graphics, no overview of what the site offers, and subpages have no way to return to the main page.",
+      "prompt": "Suggest THREE Web page design improvements from Chapter 8 to fix these problems.",
+      "points": [
+        "Add a 'Skip Intro' button for the animated introduction (or keep animation to a minimum) and use small graphics so pages load fast.",
+        "Provide a clear introductory statement and an overview of the page content on the first screen with the most useful information.",
+        "Include a link back to the Home Page on every page and unify the design across all pages."
+      ]
+    },
+    {
+      "id": "e7",
+      "ch": "ch9",
+      "part": "A",
+      "type": "Scenario (3 Marks)",
+      "scenario": "Tariq writes an internal memo to his department colleagues. He opens with 'Dear Team:', indents every paragraph, adds a heading directly above the first paragraph, skips the Subject line, and ends with 'Sincerely,' and his full signature.",
+      "prompt": "Identify THREE memo-formatting mistakes Tariq made and explain how to fix each one.",
+      "points": [
+        "Remove the salutation ('Dear Team:') and complimentary close ('Sincerely,'): Memos omit both; instead, initial in ink next to the 'From:' line.",
+        "Do NOT indent paragraphs and do NOT place a separate heading above the first paragraph.",
+        "Add a clear Subject line: Subject lines are required in memos (while internal headings are optional)."
+      ]
+    },
+    {
+      "id": "e8",
+      "ch": "ch9",
+      "part": "A",
+      "type": "Scenario (3 Marks)",
+      "scenario": "You must write formal business letters to two external contacts: (A) 'Jordan Taylor' at Apex Corp (you don't know Jordan's gender), and (B) the Human Resources department of Nova Inc. (you know neither the person's name nor gender).",
+      "prompt": "Using Chapter 9's courtesy title guidelines, give ONE valid salutation solution for Case A and TWO valid options for Case B.",
+      "points": [
+        "Case A (Name known, gender unknown): Either call Apex Corp and ask the receptionist, OR use the reader's full name in the salutation (e.g., 'Dear Jordan Taylor:').",
+        "Case B — Option 1 (Neither name nor gender known): Use the reader's position/job title (e.g., 'Dear Human Resources Director:') or a general group.",
+        "Case B — Option 2: Omit the salutation completely and use a clear Subject Line in its place."
+      ]
+    },
+    {
+      "id": "e9",
+      "ch": "ch10",
+      "part": "B",
+      "type": "Scenario (3 Marks)",
+      "scenario": "A fast-food chain notices customer wait times doubled in 12 Riyadh branches over the past month. Management hires a research team with a 4-week deadline to investigate the root cause and propose an operational fix.",
+      "prompt": "Identify whether this is Basic or Applied research, and give TWO reasons from Chapter 10 that justify your choice.",
+      "points": [
+        "Classification: This is Applied Research.",
+        "Reason 1 (Purpose): It aims to understand and produce a practical solution to a particular business/management problem (long wait times), not universal academic principles.",
+        "Reason 2 (Context & Impact): It operates under a tight timescale (4 weeks) with objectives negotiated with managers/originators, directly impacting organizational practice."
+      ]
+    },
+    {
+      "id": "e10",
+      "ch": "ch10",
+      "part": "B",
+      "type": "Scenario (3 Marks)",
+      "scenario": "A student plans to secretly record employee conversations in a company breakroom to study workplace stress without telling the employees or asking their permission, then share the recordings with top management.",
+      "prompt": "Identify THREE ethical concerns raised by this research plan based on Chapter 10.",
+      "points": [
+        "Lack of knowledge and consent: Employees are being recorded secretly without informed consent to participate.",
+        "Methods and types of data collected: Covert audio recording of private breakroom conversations violates privacy.",
+        "Implications for participants & how research will be used: Sharing recordings with top management could harm employees' jobs or trust (negative consequences)."
+      ]
+    },
+    {
+      "id": "e11",
+      "ch": "ch11",
+      "part": "B",
+      "type": "Scenario (3 Marks)",
+      "scenario": "A telecom company wants to understand why youth customers are cancelling subscriptions. First, researchers conduct a large structured online survey of 1,500 random respondents using numerical statistics. Second, they run 20 semi-structured interviews with participants to explore the deeper reasons behind the numbers.",
+      "prompt": "Name the EXACT mixed-methods design used, and state TWO differences between the quantitative first phase and qualitative second phase.",
+      "points": [
+        "Design Name: Sequential Explanatory mixed methods design (Quantitative → Qualitative, because interviews explain the survey results).",
+        "Difference 1 (Participants & Sampling): Phase 1 (Quantitative) uses 'respondents' and probability sampling; Phase 2 (Qualitative) uses 'participants/informants' and non-probability sampling.",
+        "Difference 2 (Data & Analysis): Phase 1 uses numerical/standardised data analysed via statistics & diagrams; Phase 2 uses words/non-standardised data analysed via conceptualisation."
+      ]
+    },
+    {
+      "id": "e12",
+      "ch": "ch11",
+      "part": "B",
+      "type": "Application (3 Marks)",
+      "scenario": "A business student drafts three statements: (1) 'Average employee tenure at Firm X is 4.5 years.' (2) 'Higher training hours cause employee error rates to fall.' (3) 'Employees who drink coffee arrive earlier than those who do not.'",
+      "prompt": "Identify the exact hypothesis type for each of the THREE statements.",
+      "points": [
+        "Statement 1 — Descriptive hypothesis: Describes a single variable's state/value (average tenure is 4.5 years).",
+        "Statement 2 — Causal hypothesis: Explicitly states that a change in one variable (training hours) causes a change in another (error rates).",
+        "Statement 3 — Correlational hypothesis: Shows two variables occurring/moving together without proving direct causation."
+      ]
+    },
+    {
+      "id": "e13",
+      "ch": "ch12",
+      "part": "B",
+      "type": "Scenario (3 Marks)",
+      "scenario": "A researcher studies whether a new sales training program increases monthly sales revenue. She tracks whether improved product knowledge explains how training boosts sales, keeps store location constant across groups, and worries that unmeasured local economic changes might distort her conclusions.",
+      "prompt": "Identify THREE specific variable types from this scenario (choose from IV, DV, Mediating, Control, Confounding) and match each to the scenario.",
+      "points": [
+        "Independent Variable (IV) = New sales training program (manipulated/changed) AND Dependent Variable (DV) = Monthly sales revenue (outcome measured).",
+        "Mediating Variable (MV) = Improved product knowledge (transmits the effect between training and sales).",
+        "Control Variable = Store location (observable/measurable and kept constant) — OR Confounding Variable = Unmeasured local economic changes (extraneous, hard to measure, threatens inferences)."
+      ]
+    },
+    {
+      "id": "e14",
+      "ch": "ch12",
+      "part": "B",
+      "type": "Direct Essay (3 Marks)",
+      "scenario": "A startup founder wants to save time by relying entirely on free government reports and published industry statistics (secondary data) instead of surveying customers directly.",
+      "prompt": "Explain ONE major advantage and TWO disadvantages of using secondary data that the founder should consider.",
+      "points": [
+        "Advantage: Fewer resource requirements (saves time and money), unobtrusive, easier ethical review, or enables comparative/longitudinal context.",
+        "Disadvantage 1: The original purpose of the data may not match the startup's specific research need (and definitions/aggregations may be unsuitable).",
+        "Disadvantage 2: The founder has no real control over data quality (and access to detailed data may be difficult or costly, or original purpose may bias presentation)."
+      ]
+    },
+    {
+      "id": "e15",
+      "ch": "ch13",
+      "part": "B",
+      "type": "Scenario (3 Marks)",
+      "scenario": "A student designs an A1 research poster for a business conference. She uses 12-point body text, packs 900 words onto a bright red background with 6 neon colors, and includes no visual charts or clear column layout.",
+      "prompt": "Suggest THREE specific poster design improvements from Chapter 13 to make her poster effective.",
+      "points": [
+        "Increase font sizes & spacing: Use ~80 pt for Title, ~36 pt for Subheadings, and ~24 pt (with 1.5 line spacing) for Body text so it is readable from 1–2 metres away.",
+        "Fix colours & background: Use 2–3 complementary colours (not garish) on a light background instead of bright red with 6 neon colours.",
+        "Improve layout & balance: Minimise text, maximise meaningful graphics/charts (without duplicating text), and organize into clear columns (3 for Portrait or 4 for Landscape)."
+      ]
+    },
+    {
+      "id": "e16",
+      "ch": "ch13",
+      "part": "B",
+      "type": "Direct Comparison (3 Marks)",
+      "scenario": "Your professor asks you to compare how a Traditional Academic Project Report differs from a Traditional Consultancy Report.",
+      "prompt": "State THREE structural differences between an Academic Report and a Consultancy Report (Chapter 13).",
+      "points": [
+        "Opening summary: An Academic report starts with an Abstract, whereas a Consultancy report starts with an Executive Summary.",
+        "Literature & method: An Academic report has separate Literature Review and Method sections, whereas a Consultancy report combines them into Background and Method.",
+        "Ending sections: An Academic report ends with Discussion and Conclusions, whereas a Consultancy report focuses on practical Recommendations."
+      ]
+    }
+  ],
+  "cram": {
+    "title": "Night-Before 1-Page Cram Sheet",
+    "subtitle": "Read this once tonight and once tomorrow morning before walking into the exam hall.",
+    "html": "<div class=\"cram-card full-span omr-alert\">\n    <h3>🚨 Exam-Day OMR Bubble Sheet Checklist (Do NOT Lose Free Marks!)</h3>\n    <ul class=\"clean-list\">\n      <li><strong>Exam Structure:</strong> 35 Marks Total = <strong>40 MCQs (20 marks, 0.5 each)</strong> + <strong>5 Essay/Scenario Questions (15 marks, 3 each)</strong>.</li>\n      <li><strong>Bubble Sheet Only for MCQs:</strong> Shade every MCQ bubble clearly on the automated sheet — answers marked only on the question paper will <strong>NOT</strong> be graded!</li>\n      <li><strong>Shade Your ACADEMIC ID (NOT National ID!):</strong> Double-check every digit 100% because grading relies directly on it.</li>\n      <li><strong>Essay Formula (3 Marks):</strong> Give <strong>3 clear, direct bullet points</strong> matching the exact requirement (like your professor's presentation example).</li>\n    </ul>\n  </div>\n\n  <div class=\"cram-card full-span\">\n    <h3>🔢 Must-Memorize Numbers &amp; Rules</h3>\n    <div class=\"stat-grid\">\n      <div class=\"stat-tile\"><span class=\"stat-val\">1/3 · 1/3 · 1/3</span><span class=\"stat-lbl\">Plan · Write · Revise time split (Ch. 7)</span></div>\n      <div class=\"stat-tile\"><span class=\"stat-val\">3 – 5</span><span class=\"stat-lbl\">Max bullet points per slide (Ch. 8)</span></div>\n      <div class=\"stat-tile\"><span class=\"stat-val\">Max 2</span><span class=\"stat-lbl\">Fonts per paper document (Ch. 8)</span></div>\n      <div class=\"stat-tile\"><span class=\"stat-val\">11 – 12 pt</span><span class=\"stat-lbl\">Business document font size (Ch. 8)</span></div>\n      <div class=\"stat-tile\"><span class=\"stat-val\">1/2 or 2/3</span><span class=\"stat-lbl\">Modified block date/sig right shift (Ch. 9)</span></div>\n      <div class=\"stat-tile\"><span class=\"stat-val\">80/54/36/24/20</span><span class=\"stat-lbl\">Poster pt: Title/Auth/Sub/Body/Cap (Ch. 13)</span></div>\n      <div class=\"stat-tile\"><span class=\"stat-val\">1.5 spacing</span><span class=\"stat-lbl\">Poster body text line spacing (Ch. 13)</span></div>\n      <div class=\"stat-tile\"><span class=\"stat-val\">1–2 m · 2–3 col</span><span class=\"stat-lbl\">Poster read distance &amp; colours (Ch. 13)</span></div>\n    </div>\n  </div>\n\n  <div class=\"cram-card\">\n    <h3>⚡ Classic \"Don't Confuse These!\" Pairs (Part A)</h3>\n    <ul class=\"clean-list\">\n      <li><strong>Verbal vs. Nonverbal:</strong> Emails/letters = <em>Verbal</em> (words). Logos/seating/wait time = <em>Nonverbal</em>.</li>\n      <li><strong>Revising vs. Editing vs. Proofreading:</strong> Revising = purpose &amp; audience; Editing = grammar; Proofreading = typos.</li>\n      <li><strong>Form Letter vs. Boilerplate:</strong> Form letter = prewritten fill-in-the-blank; Boilerplate = recycled sentences/paragraphs/pages.</li>\n      <li><strong>Justified vs. Ragged:</strong> Justified = formal, skilled readers, fewer pages, proportional fonts. Ragged = less formal, short lines, easy 1-page reprint.</li>\n      <li><strong>Block vs. Modified Block:</strong> Block = all left, no indent, subject optional. Modified = date/sig 1/2–2/3 right, indent optional, subject rare.</li>\n      <li><strong>Letter vs. Memo:</strong> Letter = external (has salutation &amp; close). Memo = internal (NO salutation, NO close, NO indent, NO heading on ¶1, subject REQUIRED, initialed by From).</li>\n    </ul>\n  </div>\n\n  <div class=\"cram-card\">\n    <h3>⚡ Classic \"Don't Confuse These!\" Pairs (Part B)</h3>\n    <ul class=\"clean-list\">\n      <li><strong>Methods vs. Methodology:</strong> Methods = techniques to get data; Methodology = theory of how research is done.</li>\n      <li><strong>Basic vs. Applied:</strong> Basic = universal principles, academia, flexible time. Applied = specific business problem, solution, tight time.</li>\n      <li><strong>Quant vs. Qual:</strong> Quant = respondents, probability, statistical, numbers, independent. Qual = participants/informants, non-probability, to theory, words/images, not independent.</li>\n      <li><strong>Exploratory vs. Explanatory Mixed:</strong> Explor<em>atory</em> = Qual → Quant. Explan<em>atory</em> = Quant → Qual.</li>\n      <li><strong>List vs. Category:</strong> List = pick ANY. Category = pick ONLY ONE.</li>\n      <li><strong>Mediating vs. Moderator:</strong> Mediating = transmits effect (middle link). Moderator = changes strength/nature of relationship.</li>\n      <li><strong>Control vs. Confounding:</strong> Control = measurable, kept constant. Confounding = hard to measure, undermines inference.</li>\n      <li><strong>Academic vs. Consultancy:</strong> Academic = Abstract + Lit Review + Discussion + Conclusions (9). Consultancy = Executive Summary + Recommendations (7).</li>\n    </ul>\n  </div>\n\n  <div class=\"cram-card full-span\">\n    <h3>🧩 Rapid Acronyms &amp; Lists to Recall Instantly</h3>\n    <div class=\"card-grid-3\">\n      <div class=\"mini-box accent-a\">\n        <h4>PAIBOC (Ch. 6)</h4>\n        <p style=\"margin:0;font-size:0.88rem;\"><strong>P</strong>urposes · <strong>A</strong>udiences · <strong>I</strong>nformation · <strong>B</strong>enefits · <strong>O</strong>bjections · <strong>C</strong>ontext</p>\n      </div>\n      <div class=\"mini-box accent-a\">\n        <h4>5 Effective Message Criteria (Ch. 6)</h4>\n        <p style=\"margin:0;font-size:0.88rem;\">Clear · Complete · Correct · Saves reader’s time · Builds goodwill</p>\n      </div>\n      <div class=\"mini-box accent-a\">\n        <h4>5 Pre-Writing Techniques (Ch. 7)</h4>\n        <p style=\"margin:0;font-size:0.88rem;\">Brainstorm · Freewrite · Cluster · Talk to Audiences · Storyboard</p>\n      </div>\n      <div class=\"mini-box accent-b\">\n        <h4>4 PLC Stages (Ch. 11)</h4>\n        <p style=\"margin:0;font-size:0.88rem;\">Intro (Awareness) → Growth (Differentiation) → Maturity (Loyalty) → Decline (Harvest/Delete)</p>\n      </div>\n      <div class=\"mini-box accent-b\">\n        <h4>7 Closed Questions (Ch. 12)</h4>\n        <p style=\"margin:0;font-size:0.88rem;\">List · Category · Ranking · Rating · Quantity · Matrix · Scale</p>\n      </div>\n      <div class=\"mini-box accent-b\">\n        <h4>6 Sampling Steps (Ch. 11)</h4>\n        <p style=\"margin:0;font-size:0.88rem;\">Target Pop &amp; Case → Parameters → Sample Frames → # of Cases → Method → Recruiting Protocols</p>\n      </div>\n    </div>\n  </div>"
+  }
+}

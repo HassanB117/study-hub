@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Hub — Course Library</title>
+  <link rel="stylesheet" href="./core/theme.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">HUB</div>
+        <div class="brand-text">
+          <h1>Study Hub</h1>
+          <p class="brand-sub">All your interactive exam guides in one place</p>
+        </div>
+      </div>
+
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="hubSearch"
+          placeholder="Search courses by title, code, term, or topic..."
+          autocomplete="off"
+          aria-label="Search study courses"
+        />
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" id="exportBackupBtn" class="icon-btn" title="Export progress backup (JSON)">⬇ Backup</button>
+        <button type="button" id="importBackupBtn" class="icon-btn" title="Restore progress backup (JSON)">⬆ Restore</button>
+        <input type="file" id="importBackupInput" accept="application/json" class="hidden" />
+        <button type="button" id="hubThemeToggle" class="icon-btn" title="Switch dark/light mode" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="hub-hero">
+      <div>
+        <h2>Your Study Courses</h2>
+        <p>Sorted newest to oldest with term, year, and live readiness progress. Each course opens its own dedicated interactive guide powered by the shared Study Hub engine.</p>
+      </div>
+      <div class="hub-stats">
+        <div class="hub-stat">
+          <div class="hub-stat-num" id="statCourses">0</div>
+          <div class="hub-stat-lbl">Courses</div>
+        </div>
+        <div class="hub-stat">
+          <div class="hub-stat-num" id="statTerms">0</div>
+          <div class="hub-stat-lbl">Terms</div>
+        </div>
+        <div class="hub-stat">
+          <div class="hub-stat-num" id="statReadiness">0%</div>
+          <div class="hub-stat-lbl">Avg Readiness</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hub-toolbar">
+      <div class="hub-filter-pills" id="termFilterPills" role="group" aria-label="Filter by term and year"></div>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <label for="hubSort" class="muted-text" style="font-size:0.84rem;font-weight:600;">Sort:</label>
+        <select id="hubSort" class="select-input" aria-label="Sort courses">
+          <option value="newest">Newest First</option>
+          <option value="oldest">Oldest First</option>
+          <option value="title">Title (A–Z)</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="courseList" class="hub-course-list" aria-label="Study courses list"></section>
+  </main>
+
+  <script type="module" src="./core/hub.js"></script>
+</body>
+</html>

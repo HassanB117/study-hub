@@ -1,0 +1,2261 @@
+{
+  "id": "math101-final",
+  "title": "Math 101 Final Exam Mastery",
+  "code": "MATH 101",
+  "badge": "40/40",
+  "term": "Fall",
+  "year": 2026,
+  "createdAt": "2026-12-24",
+  "subtitle": "IAU Principles of Mathematics for Business Administration · Chapters 4, 5 & 6",
+  "features": {
+    "math": true,
+    "arabic": true,
+    "timerMinutes": 90
+  },
+  "overview": {
+    "tabLabel": "Overview & Formulas",
+    "tabPill": "Blueprint",
+    "hero": {
+      "title": "Your 40/40 Final Exam Blueprint",
+      "subtitle": "100% aligned to your textbook (<em>Math_101.pdf</em>, Chapters 4, 5, and 6) and strictly filtered by your professor's instructions. Zero wasted time on excluded material.",
+      "stats": [
+        {
+          "num": "40 Marks",
+          "label": "Final Exam Total"
+        },
+        {
+          "num": "20 MCQs",
+          "label": "1 mark each (20 pts)"
+        },
+        {
+          "num": "4 Essays",
+          "label": "5 marks each (20 pts)"
+        }
+      ],
+      "excluded": [
+        "❌ NO Graphing",
+        "❌ NO Definitions",
+        "❌ NO Demand Elasticity (Ch 4 pp. 148–149, Q 4/29–4/30)"
+      ],
+      "noteBox": {
+        "title": "📌 تعليمات الدكتورة / الدكتور للفاينل",
+        "rtl": true,
+        "body": "مجموع الدرجات: <strong>٤٠ درجة</strong><br>• ٢٠ سؤال اختياري (كل سؤال بدرجة)<br>• ٤ أسئلة مقالي (كل واحد بخمس درجات)<br>🛑 مافيه رسم ولا تعاريف بالاختبار<br>🛑 جزئية <strong>Demand Elasticity</strong> بتشابتر ٤ محذوفة"
+      }
+    },
+    "sections": [
+      {
+        "blocks": [
+          {
+            "type": "checklist",
+            "title": "✅ Study Mastery Tracker (Saved Automatically)",
+            "subtitle": "Check off each skill only when you can solve it smoothly without looking at the formula sheet.",
+            "groups": [
+              {
+                "id": "ch4",
+                "label": "Chapter 4: Differentiation",
+                "accent": "a",
+                "items": [
+                  {
+                    "id": "c4_1",
+                    "text": "Power, constant, negative & fractional exponents (roots/fractions)"
+                  },
+                  {
+                    "id": "c4_2",
+                    "text": "Product rule & Quotient rule (watch the minus sign!)"
+                  },
+                  {
+                    "id": "c4_3",
+                    "text": "Chain rule, Exponential $e^{f(x)}$, Logarithmic $\\log(f(x))$ & Implicit"
+                  },
+                  {
+                    "id": "c4_4",
+                    "text": "Higher derivatives, Max/Min turning points ($y'=0$, 2nd derivative test)"
+                  },
+                  {
+                    "id": "c4_5",
+                    "text": "Inflection points ($y''=0 \\to$ plug $x$ into $y$)"
+                  },
+                  {
+                    "id": "c4_6",
+                    "text": "Business Apps: $TR, MR, TC, AC, MC, \\pi, \\pi'$, Max Profit, Breakeven & $MPC/MPS$"
+                  }
+                ]
+              },
+              {
+                "id": "ch5",
+                "label": "Chapter 5: Integration",
+                "accent": "b",
+                "items": [
+                  {
+                    "id": "c5_1",
+                    "text": "Constant, Power & Linear power $(ax+b)^n$ rules (+ don't forget $+c$!)"
+                  },
+                  {
+                    "id": "c5_2",
+                    "text": "Substitution $[f(x)]^n f'(x)$, Log form $f'(x)/f(x)$, $e^{ax+b}$, and $1/x$"
+                  },
+                  {
+                    "id": "c5_3",
+                    "text": "Definite integrals $\\int_A^B f(x)dx = F(B)-F(A)$ & area to $x$-axis"
+                  },
+                  {
+                    "id": "c5_4",
+                    "text": "Recover $TR$ & Demand $P(Q)$ from $MR$, and $TC$ from $MC$ using $TC(q_0)$"
+                  },
+                  {
+                    "id": "c5_5",
+                    "text": "Operating hours: first $T$ hrs ($\\int_0^T$) & $k$-th hour ($\\int_{k-1}^k$)"
+                  },
+                  {
+                    "id": "c5_6",
+                    "text": "Producer/Consumer Surplus ($PS, CS$ at $P_D=P_S$) & Consumption from $MPC$"
+                  }
+                ]
+              },
+              {
+                "id": "ch6",
+                "label": "Chapter 6: Financial Math",
+                "accent": "c",
+                "items": [
+                  {
+                    "id": "c6_1",
+                    "text": "Simple interest in years & months (incl. same-day-of-month exact months!)"
+                  },
+                  {
+                    "id": "c6_2",
+                    "text": "Ordinary ($\\div 365/366$) vs Commercial ($\\div 360$) day-count interest"
+                  },
+                  {
+                    "id": "c6_3",
+                    "text": "Counting exact days between dates (incl. leap year Feb = 29!)"
+                  },
+                  {
+                    "id": "c6_4",
+                    "text": "Non-annual rate conversions (semi $\\times 2$, 4-mo $\\times 3$, qtr $\\times 4$, 2-mo $\\times 6$, mo $\\times 12$)"
+                  },
+                  {
+                    "id": "c6_5",
+                    "text": "Sum of several amounts ($I = \\sum P_i r_i t_i$, $S = \\sum P_i + I$)"
+                  },
+                  {
+                    "id": "c6_6",
+                    "text": "Compound interest: Annual, Mismatched rate rule, & Non-annual $m=2,3,4,12$"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "🚨 7 Exam Traps & Textbook Quirks (IAU Book-Specific)",
+        "card": true,
+        "subtitle": "Examining <code>Math_101.pdf</code> page-by-page revealed crucial course-specific conventions and a few textbook typos. Knowing these prevents losing easy marks:",
+        "blocks": [
+          {
+            "type": "grid",
+            "columns": 2,
+            "items": [
+              {
+                "type": "callout",
+                "variant": "danger",
+                "title": "1. Ordinary vs. Commercial Interest IS FLIPPED in this Book! (Ch 6, p. 185)",
+                "body": "• <strong>Ordinary Interest ($I_o$)</strong> = divide by <strong>365</strong> (simple year) or <strong>366</strong> (leap year).<br>• <strong>Commercial Interest ($I_c$)</strong> = always divide by <strong>360</strong>.<br><em>(Do NOT use Google/US definitions where 'ordinary' means 360 — follow your book!)</em>"
+              },
+              {
+                "type": "callout",
+                "variant": "warn",
+                "title": "2. Same Day-of-Month = Exact Months! (Ch 6, p. 183)",
+                "body": "Feb 18 to Aug 18 &rarr; <strong>6 months ($\\frac{6}{12}$)</strong>.<br>Jan 2, 2023 to Oct 2, 2024 &rarr; <strong>21 months ($\\frac{21}{12}$)</strong>.<br>Do NOT count days when deposit &amp; withdrawal share the same day number!"
+              },
+              {
+                "type": "callout",
+                "variant": "warn",
+                "title": "3. Leap Year Feb = 29 Applies to BOTH Ordinary & Commercial! (Ch 6, p. 188)",
+                "body": "Year divisible by 4 (2016, 2020, 2024, 2028) &rarr; Feb has <strong>29 days</strong> when counting $n$ (even for Commercial!), then Ordinary divides by <strong>366</strong> while Commercial still divides by <strong>360</strong>."
+              },
+              {
+                "type": "callout",
+                "variant": "danger",
+                "title": "4. Compound Rate vs. Adding Period Mismatch! (Ch 6, pp. 194–195)",
+                "body": "If it says <em>'6% semi-annually, interest added every year'</em>:<br>Linearly multiply to annual ($6\\% \\times 2 = 12\\%$), then use annual compounding $S = P(1 + 0.12)^t$. Same for quarterly ($\\times 4$)."
+              },
+              {
+                "type": "callout",
+                "variant": "info",
+                "title": "5. 'During the 7th Hour' = $\\int_6^7$, NOT $\\int_0^7$! (Ch 5, p. 171)",
+                "body": "• First 20 hours &rarr; $\\int_0^{20} MC\\,dQ$<br>• During the $k$-th hour &rarr; $\\int_{k-1}^k MC\\,dQ$ (7th hour = $6 \\to 7$; 10th hour = $9 \\to 10$)."
+              },
+              {
+                "type": "callout",
+                "variant": "success",
+                "title": "6. $\\log(f(x))$ Means Natural Log ($\\ln$) in Differentiation! (Ch 4, p. 129)",
+                "body": "Your book writes $\\frac{d}{dx}\\log(f(x)) = \\frac{f'(x)}{f(x)}$. And remember in Ch 5: $\\int \\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + c$."
+              }
+            ]
+          },
+          {
+            "type": "example",
+            "title": "⚠️ Confirmed Typos in Math_101.pdf (So You Don't Doubt Yourself While Studying!)",
+            "blocks": [
+              {
+                "type": "table",
+                "headers": [
+                  "Chapter & Page",
+                  "What the Book Prints",
+                  "True Mathematical Answer"
+                ],
+                "rows": [
+                  [
+                    "Ch 4, p. 127 (Ex. c)",
+                    "Appends $= 864x^5 - 1200x^4 + \\dots$ to $5(4x^5-5x^3-12)^5$",
+                    "That expansion belongs to Ex. (b)! True answer stops at $(4x^5-5x^3-12)^4(500x^4-375x^2)$."
+                  ],
+                  [
+                    "Ch 4, p. 143 (Log TC)",
+                    "Uses $\\ln$ for $MC=0.03$, then base-10 $\\log_{10}$ for $AC=0.06$",
+                    "With $\\ln$ consistently: $AC = \\frac{\\ln(999586)}{100} \\approx 0.138$ SAR."
+                  ],
+                  [
+                    "Ch 4, p. 143–144",
+                    "Prints $\\pi' = -20Q+40$ then solves $-2Q+40=0 \\Rightarrow Q=20$; calls it '2000 units'",
+                    "$\\pi' = -2Q+40 \\Rightarrow Q=20$ (thousands = <strong>20,000 units</strong>)."
+                  ],
+                  [
+                    "Ch 5, p. 159 (Ex. 4)",
+                    "$\\int(4x^3+3x^2-12)\\,dx = x^4 + x^2 - 12x + c$",
+                    "Missing exponent bump: true answer is $x^4 + x^3 - 12x + c$."
+                  ],
+                  [
+                    "Ch 5, p. 169 (Ex. 3)",
+                    "Solves $-30Q + 120 = 0 \\Rightarrow Q = 40$",
+                    "$\\frac{120}{30} = \\mathbf{4}$ units (NOT 40!)."
+                  ],
+                  [
+                    "Ch 5, p. 170 (Ex. 4)",
+                    "Problem says $MR = 250 - 125Q$, solution uses $250 + 125Q$",
+                    "With $250+125Q$, $Q=10$ is right. With literal $250-125Q$, $\\pi'=-15Q^2-100Q$ gives $Q=0$."
+                  ],
+                  [
+                    "Ch 6, p. 184 (Ex. 7)",
+                    "$S = 12000 + 1890 = 2100$ SAR",
+                    "Copy-paste from Ex. 6! True answer: $S = \\mathbf{13,890}$ SAR."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "📋 Master Formula Sheet (All 3 Chapters)",
+        "printable": true,
+        "blocks": [
+          {
+            "type": "grid",
+            "columns": 3,
+            "items": [
+              {
+                "type": "formula-list",
+                "badge": "Chapter 4",
+                "accent": "a",
+                "title": "Differentiation & Business Apps",
+                "rows": [
+                  {
+                    "name": "Constant",
+                    "formula": "$\\frac{d}{dx}(k) = 0$"
+                  },
+                  {
+                    "name": "Power",
+                    "formula": "$\\frac{d}{dx}(kx^n) = knx^{n-1}$"
+                  },
+                  {
+                    "name": "Product",
+                    "formula": "$(f_1 f_2)' = f_1' f_2 + f_1 f_2'$"
+                  },
+                  {
+                    "name": "Quotient",
+                    "formula": "$\\left(\\frac{f_1}{f_2}\\right)' = \\frac{f_1' f_2 - f_1 f_2'}{(f_2)^2}$"
+                  },
+                  {
+                    "name": "Chain Rule",
+                    "formula": "$\\frac{d}{dx}[f(x)]^n = n[f(x)]^{n-1}f'(x)$"
+                  },
+                  {
+                    "name": "Exponential",
+                    "formula": "$\\frac{d}{dx}(e^{f(x)}) = e^{f(x)} \\cdot f'(x)$"
+                  },
+                  {
+                    "name": "Logarithmic",
+                    "formula": "$\\frac{d}{dx}\\log(f(x)) = \\frac{f'(x)}{f(x)}$"
+                  },
+                  {
+                    "name": "Max / Min Test",
+                    "formula": "$y'=0$; $y''<0 \\Rightarrow \\text{Max}$, $y''>0 \\Rightarrow \\text{Min}$"
+                  },
+                  {
+                    "name": "Inflection Point",
+                    "formula": "Solve $y''=0$, plug $x$ into $y$"
+                  },
+                  {
+                    "name": "Revenue & Cost",
+                    "formula": "$TR = Q \\cdot P(Q)$, $TC = Q\\cdot VC + k$, $AC = \\frac{TC}{Q}$"
+                  },
+                  {
+                    "name": "Marginals & Profit",
+                    "formula": "$MR=TR'$, $MC=TC'$, $\\pi = TR - TC$, $\\pi' = MR - MC$"
+                  },
+                  {
+                    "name": "Max Profit / Breakeven",
+                    "formula": "Max $\\pi$: $\\pi'=0, \\pi''<0$ · Breakeven: $TR = TC$"
+                  },
+                  {
+                    "name": "Consumption & Saving",
+                    "formula": "$MPC = \\frac{dC}{dY}$, $MPS = 1 - MPC$"
+                  }
+                ]
+              },
+              {
+                "type": "formula-list",
+                "badge": "Chapter 5",
+                "accent": "b",
+                "title": "Integration & Business Apps",
+                "rows": [
+                  {
+                    "name": "Constant",
+                    "formula": "$\\int k\\,dx = kx + c$"
+                  },
+                  {
+                    "name": "Power ($n\\neq -1$)",
+                    "formula": "$\\int x^n\\,dx = \\frac{1}{n+1}x^{n+1} + c$"
+                  },
+                  {
+                    "name": "Linear Power",
+                    "formula": "$\\int (ax+b)^n\\,dx = \\frac{1}{a(n+1)}(ax+b)^{n+1} + c$"
+                  },
+                  {
+                    "name": "Bracket × Deriv.",
+                    "formula": "$\\int [f(x)]^n f'(x)\\,dx = \\frac{1}{n+1}[f(x)]^{n+1} + c$"
+                  },
+                  {
+                    "name": "Log Form",
+                    "formula": "$\\int \\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + c$"
+                  },
+                  {
+                    "name": "Exponential",
+                    "formula": "$\\int e^{ax+b}\\,dx = \\frac{1}{a}e^{ax+b} + c$"
+                  },
+                  {
+                    "name": "Reciprocal",
+                    "formula": "$\\int \\frac{1}{x}\\,dx = \\ln|x| + c$"
+                  },
+                  {
+                    "name": "Definite Integral",
+                    "formula": "$\\int_A^B f(x)\\,dx = F(B) - F(A)$"
+                  },
+                  {
+                    "name": "Area to $x$-axis",
+                    "formula": "Solve $y=0$ for roots $A,B$, then $\\int_A^B y\\,dx$"
+                  },
+                  {
+                    "name": "Total Revenue",
+                    "formula": "$TR = \\int MR\\,dQ$ ($c=0$), $P(Q)=\\frac{TR}{Q}$"
+                  },
+                  {
+                    "name": "Total Cost",
+                    "formula": "$TC = \\int MC\\,dQ$ (use $TC(q_0)=C_0$ to find $c$)"
+                  },
+                  {
+                    "name": "Operating Hours",
+                    "formula": "First $T$ hrs: $\\int_0^T MC\\,dQ$ · $k$-th hr: $\\int_{k-1}^k MC\\,dQ$"
+                  },
+                  {
+                    "name": "Surpluses",
+                    "formula": "$P_D=P_S \\Rightarrow (Q_0,P_0)$; $PS = Q_0P_0 - \\int_0^{Q_0}P_S\\,dQ$; $CS = \\int_0^{Q_0}P_D\\,dQ - Q_0P_0$"
+                  },
+                  {
+                    "name": "Consumption",
+                    "formula": "$C(Y) = \\int MPC\\,dY$ (find $c$ from $C(0)$)"
+                  }
+                ]
+              },
+              {
+                "type": "formula-list",
+                "badge": "Chapter 6",
+                "accent": "c",
+                "title": "Financial Mathematics",
+                "rows": [
+                  {
+                    "name": "Simple Interest",
+                    "formula": "$I = P \\cdot r \\cdot t$"
+                  },
+                  {
+                    "name": "Total Amount (Simple)",
+                    "formula": "$S = P + I = P(1 + rt)$"
+                  },
+                  {
+                    "name": "Time in Months",
+                    "formula": "$t = \\frac{\\text{months}}{12}$"
+                  },
+                  {
+                    "name": "Ordinary Interest",
+                    "formula": "Simple yr: $\\frac{n}{365}$ · Leap yr: $\\frac{n}{366}$"
+                  },
+                  {
+                    "name": "Commercial Interest",
+                    "formula": "Always $\\frac{n}{360}$"
+                  },
+                  {
+                    "name": "Rate → Annual",
+                    "formula": "Semi $\\times 2$ · 4-mo $\\times 3$ · Qtr $\\times 4$ · 2-mo $\\times 6$ · Mo $\\times 12$"
+                  },
+                  {
+                    "name": "Several Amounts",
+                    "formula": "$I = \\sum P_i r_i t_i$, $S = \\sum P_i + I$"
+                  },
+                  {
+                    "name": "Compound (Annual)",
+                    "formula": "$S = P(1 + r)^t$, $I = S - P$"
+                  },
+                  {
+                    "name": "Compound Mismatch",
+                    "formula": "Non-annual rate added yearly → multiply $r$ to annual, use $(1+r)^t$"
+                  },
+                  {
+                    "name": "Compound (Non-Annual)",
+                    "formula": "$S = P\\left(1 + \\frac{r}{m}\\right)^{t \\cdot m}$, $I = S - P$"
+                  },
+                  {
+                    "name": "Compounding $m$",
+                    "formula": "6-mo: $2$ · 4-mo: $3$ · 3-mo: $4$ · Monthly: $12$"
+                  },
+                  {
+                    "name": "Scale Factor (p. 193)",
+                    "formula": "$SF = \\frac{V_n}{V_o} = 1+r$ (inc) or $1-r$ (dec)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "ch4",
+      "number": 4,
+      "accent": "a",
+      "shortTitle": "Differentiation & Business Apps",
+      "title": "Chapter 4: Differentiation & Business Applications",
+      "subtitle": "The 9 differentiation rules, turning points, inflection points, revenue, cost, profit, breakeven, and consumption.",
+      "excluded": "Excluded: Demand Elasticity (pp. 148–149, Q 4/29–4/30) · No Graphs · No Definitions",
+      "meta": "Book pp. 121–148 · 3 sections",
+      "sections": [
+        {
+          "title": "1. The 9 Differentiation Rules (Book pp. 121–129) + Implicit Note",
+          "badge": "Core Rules",
+          "blocks": [
+            {
+              "type": "text",
+              "body": "Master rewriting roots and fractions as powers FIRST: $\\sqrt{x} = x^{1/2}$, $\\sqrt[n]{x^m} = x^{m/n}$, $\\frac{1}{x^n} = x^{-n}$, $\\frac{1}{\\sqrt{x^3}} = x^{-3/2}$."
+            },
+            {
+              "type": "grid",
+              "columns": 2,
+              "items": [
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Power, Multiple & Polynomial",
+                  "body": "• $(k)' = 0$ &nbsp;|&nbsp; $(x)' = 1$ &nbsp;|&nbsp; $(kx^n)' = k n x^{n-1}$<br><em>Ex: $y = \\frac{6}{\\sqrt{x^3}} = 6x^{-3/2} \\implies y' = -9x^{-5/2} = -\\frac{9}{\\sqrt{x^5}}$</em>"
+                },
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Product Rule",
+                  "body": "$(f_1 \\cdot f_2)' = f_1' \\cdot f_2 + f_1 \\cdot f_2'$<br><em>Ex: $y = xe^x \\implies y' = (1)e^x + x(e^x) = e^x(1+x)$</em>"
+                },
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Quotient Rule (Watch the minus sign!)",
+                  "body": "$\\left(\\frac{f_1}{f_2}\\right)' = \\frac{f_1' \\cdot f_2 - f_1 \\cdot f_2'}{(f_2)^2}$<br><em>Ex: $y = \\frac{x-2}{3x+5} \\implies y' = \\frac{1(3x+5) - (x-2)(3)}{(3x+5)^2} = \\frac{11}{(3x+5)^2}$</em>"
+                },
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Chain Rule (Power outside × derivative inside)",
+                  "body": "$\\frac{d}{dx}[f(x)]^n = n[f(x)]^{n-1} \\cdot f'(x)$<br><em>Ex: $y = \\frac{6}{(2x^2+x-3)^2} \\implies y' = \\frac{-12(4x+1)}{(2x^2+x-3)^3}$</em>"
+                },
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Exponential Rule",
+                  "body": "$\\frac{d}{dx}(e^{f(x)}) = e^{f(x)} \\cdot f'(x)$<br><em>Ex: $y = e^{6x^4 - 12x^2 - x} \\implies y' = e^{6x^4 - 12x^2 - x}(24x^3 - 24x - 1)$</em>"
+                },
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Logarithmic Rule (Book writes log for ln)",
+                  "body": "$\\frac{d}{dx}\\log(f(x)) = \\frac{f'(x)}{f(x)}$<br><em>Shortcut: $\\log\\left(\\frac{1}{u}\\right) = -\\log(u) \\implies \\frac{d}{dx}\\log\\left(\\frac{1}{2x+5}\\right) = -\\frac{2}{2x+5}$</em>"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Q 4/8-1 Bonus",
+              "accent": "a",
+              "title": "Implicit Differentiation — $2x^2 + y^2 = 10xy$",
+              "intro": "Appears in Exercise <strong>Q 4/8(1)</strong> on Book p. 151. Differentiate every term with respect to $x$, multiplying by $y'$ whenever you differentiate $y$:",
+              "steps": [
+                "Differentiate both sides: $4x + 2y \\cdot y' = 10(1\\cdot y + x\\cdot y') = 10y + 10x y'$.",
+                "Move all $y'$ terms to one side: $2y y' - 10x y' = 10y - 4x$.",
+                "Factor $y'$: $y'(2y - 10x) = 10y - 4x$.",
+                "Divide: $\\displaystyle y' = \\frac{10y - 4x}{2y - 10x} = \\frac{5y - 2x}{y - 5x}$."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "2. Higher Derivatives, Max/Min Turning Points & Inflection Points (pp. 130–137)",
+          "badge": "Exam Favorite",
+          "blocks": [
+            {
+              "type": "compare",
+              "columns": 2,
+              "cards": [
+                {
+                  "title": "Max / Min Algebraic Recipe (NO Graphing!)",
+                  "accent": "a",
+                  "items": [
+                    "Find $y' = \\frac{dy}{dx}$ and solve $y' = 0$ for critical $x$-values.",
+                    "Find $y''$ and plug in each $x$: $y''(x) < 0 \\implies$ <strong>Maximum</strong>; $y''(x) > 0 \\implies$ <strong>Minimum</strong>.",
+                    "Plug $x$ into the <strong>original</strong> $y = f(x)$ to find the max/min value."
+                  ]
+                },
+                {
+                  "title": "Inflection Point Recipe",
+                  "accent": "b",
+                  "items": [
+                    "Find $y'$, then find $y''$.",
+                    "Set $y'' = 0$ and solve for $x$.",
+                    "Verify $y''' \\neq 0$ (automatic for any cubic $ax^3+bx^2+cx+d$).",
+                    "Plug $x$ into the <strong>original</strong> $y = f(x)$ to write $(x, y)$."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Book p. 134",
+              "accent": "a",
+              "title": "Cubic Turning Points — $y = 2x^3 + 3x^2 - 36x - 80$",
+              "steps": [
+                "$y' = 6x^2 + 6x - 36 = 0 \\implies 6(x - 2)(x + 3) = 0 \\implies x = 2,\\; x = -3$.",
+                "$y'' = 12x + 6$.",
+                "At $x = 2$: $y''(2) = 30 > 0 \\implies$ <strong>Minimum</strong> at $x = 2$, $y(2) = -124$.",
+                "At $x = -3$: $y''(-3) = -30 < 0 \\implies$ <strong>Maximum</strong> at $x = -3$, $y(-3) = 1$.",
+                "<em>Bonus Inflection Point:</em> $y'' = 12x + 6 = 0 \\implies x = -0.5$, $y(-0.5) = -61.5$."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Book p. 137",
+              "accent": "a",
+              "title": "Inflection Point — $y = 4x^3 - 36x^2 + 7x + 30$",
+              "steps": [
+                "$y' = 12x^2 - 72x + 7$, then $y'' = 24x - 72$.",
+                "Set $y'' = 0 \\implies 24x = 72 \\implies x = 3$.",
+                "Plug into original $y$: $y(3) = 4(27) - 36(9) + 7(3) + 30 = -165$.",
+                "Inflection point: <strong>$(3, -165)$</strong>."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "3. Business Applications: Revenue, Cost, Profit, Breakeven & Consumption (pp. 137–148)",
+          "badge": "5-Mark Essay",
+          "badgeAccent": "success",
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "success",
+              "title": "High-Probability 5-Mark Essay Pattern",
+              "body": "Questions like Q 4/14, Q 4/15, Q 4/22, Q 4/23 give you $TR$ and $TC$ (or demand $P(Q)$ and $TC$) and ask for: (a) $MR, MC, \\pi, \\pi'$, (b) $Q$ to maximize $TR$ and $\\pi$, (c) $Q$ to minimize $TC$, (d) Breakeven $Q$."
+            },
+            {
+              "type": "example",
+              "badge": "Book Q 4/14",
+              "accent": "a",
+              "title": "Full 5-Mark Essay Style — $TR = -10Q^2 + 40Q$, $TC = 6Q^2 - 8Q + 32$",
+              "steps": [
+                "<strong>Find $MR, MC, \\pi, \\pi'$:</strong> $MR = -20Q + 40$; $MC = 12Q - 8$; $\\pi = TR - TC = -16Q^2 + 48Q - 32$; $\\pi' = -32Q + 48$.",
+                "<strong>Maximize $TR$:</strong> Set $MR = 0 \\implies Q = 2$ ($TR'' = -20 < 0$, max $TR = 40$).",
+                "<strong>Maximize Profit $\\pi$:</strong> Set $\\pi' = 0 \\implies Q = 1.5$ ($\\pi'' = -32 < 0$, max profit $\\pi(1.5) = 4$ SAR).",
+                "<strong>Minimize $TC$:</strong> Set $MC = 0 \\implies Q = \\frac{2}{3}$ ($TC'' = 12 > 0$).",
+                "<strong>Breakeven ($\\pi = 0$):</strong> $-16Q^2 + 48Q - 32 = 0 \\implies (Q - 1)(Q - 2) = 0 \\implies Q = 1$ and $Q = 2$."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Book p. 142",
+              "accent": "a",
+              "title": "Exponential Variable Cost — $VC = e^{Q-4}$, Fixed Cost $k = 700$",
+              "intro": "Find Average Cost $AC$ and Marginal Cost $MC$ at $Q = 10$.",
+              "steps": [
+                "$TC = Q \\cdot VC + k = Q e^{Q-4} + 700$.",
+                "$AC = \\frac{TC}{Q} = e^{Q-4} + \\frac{700}{Q}$. At $Q = 10$: $AC = e^6 + 70 \\approx 473.429$ SAR.",
+                "Use Product Rule for $MC = TC'$: $MC = e^{Q-4}(1 + Q)$.",
+                "At $Q = 10$: $MC = 11 e^6 \\approx 4437.72$ SAR."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Book p. 147",
+              "accent": "a",
+              "title": "Consumption & Saving — $C(Y) = 30 + 0.4Y + 0.03Y^3$",
+              "steps": [
+                "$MPC = \\frac{dC}{dY} = 0.4 + 0.09Y^2$.",
+                "At $Y = 1$: $MPC = 0.49$.",
+                "$MPS = 1 - MPC = 1 - 0.49 = 0.51$.",
+                "<strong>Interpretation:</strong> For each additional 1 SAR of income (at $Y=1$), 49% is consumed and 51% is saved."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "accent": "b",
+      "shortTitle": "Integration & Business Apps",
+      "title": "Chapter 5: Integration & Business Applications",
+      "subtitle": "All 7 indefinite integration rules, definite integrals, area to x-axis, and 6 business applications.",
+      "meta": "Book pp. 158–175 · 3 sections",
+      "sections": [
+        {
+          "title": "1. The 7 Indefinite Integration Rules (Book pp. 158–163)",
+          "badge": "Core Rules",
+          "blocks": [
+            {
+              "type": "trap",
+              "title": "Never Forget + c!",
+              "body": "Always add <strong>$+ c$</strong> on indefinite integrals, and rewrite radicals and denominators into negative/fractional exponents first."
+            },
+            {
+              "type": "grid",
+              "columns": 2,
+              "items": [
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Rule 1 & 2 — Constant & Power (n ≠ -1)",
+                  "body": "$\\int k\\,dx = kx + c$ &nbsp;|&nbsp; $\\int x^n\\,dx = \\frac{1}{n+1}x^{n+1} + c$<br><em>Ex: $\\int \\frac{1}{x^2}\\,dx = -\\frac{1}{x} + c$</em>"
+                },
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Rule 3 — Linear Function to a Power (ax+b)^n",
+                  "body": "$\\int (ax+b)^n\\,dx = \\frac{1}{a(n+1)}(ax+b)^{n+1} + c$<br><em>Ex: $\\int \\sqrt{8x-2}\\,dx = \\frac{1}{12}\\sqrt{(8x-2)^3}+c$</em>"
+                },
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Rule 4 — Bracket × Exact Derivative",
+                  "body": "$\\int [f(x)]^n f'(x)\\,dx = \\frac{1}{n+1}[f(x)]^{n+1} + c$<br><em>Ex: $\\int (7x^2-2)^3(14x)\\,dx = \\frac{1}{4}(7x^2-2)^4 + c$</em>"
+                },
+                {
+                  "type": "callout",
+                  "variant": "formula",
+                  "title": "Rule 5 & 7 — Log Form & Reciprocal",
+                  "body": "$\\int \\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + c$ &nbsp;|&nbsp; $\\int \\frac{k}{x}\\,dx = k\\ln|x| + c$<br><em>Ex: $\\int \\frac{32x}{16x^2-9}\\,dx = \\ln|16x^2-9| + c$</em>"
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "formula",
+              "title": "Rule 6 — Exponential Function",
+              "body": "$\\int e^x\\,dx = e^x + c$ &nbsp;|&nbsp; $\\int e^{ax+b}\\,dx = \\frac{1}{a}e^{ax+b} + c$ &nbsp; <em>(Ex: $\\int e^{10x-40}\\,dx = \\frac{1}{10}e^{10x-40} + c$)</em>"
+            }
+          ]
+        },
+        {
+          "title": "2. Definite Integration & Area Between Curve and x-Axis (pp. 163–167)",
+          "badge": "Definite",
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "formula",
+              "body": "$\\displaystyle \\int_A^B f(x)\\,dx = \\Big[F(x)\\Big]_A^B = F(B) - F(A)$ &nbsp; <em>(No $+c$! Plug upper bound $B$ minus lower bound $A$.)</em>",
+              "items": [
+                "If bounds are <strong>not given</strong> ('area between the curve and the $x$-axis'): set $y = 0$, solve for roots $A$ and $B$ ($A < B$), then compute $\\int_A^B y\\,dx$.",
+                "<strong>Book Sign Convention (p. 167):</strong> If the definite integral is negative, the book keeps the negative value and notes: <em>'A negative sign reflects that the curve lies below the $x$-axis.'</em>"
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Book p. 166",
+              "accent": "b",
+              "title": "Area between $y = -6x^2 + 12x$ and the $x$-axis",
+              "steps": [
+                "Find intercepts: $-6x^2 + 12x = 0 \\implies -6x(x - 2) = 0 \\implies x = 0,\\; x = 2$.",
+                "Integrate: $\\int_0^2 (-6x^2 + 12x)\\,dx = \\left[-2x^3 + 6x^2\\right]_0^2 = (-16 + 24) - 0 = \\mathbf{8}$."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "3. All 6 Business Applications of Integration (Book pp. 168–175)",
+          "badge": "5-Mark Essay",
+          "badgeAccent": "success",
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "success",
+              "title": "🔥 High-Yield Essay Tip",
+              "body": "Two of the best 5-mark essay problems in Chapter 5 appear in the end-of-chapter exercises (Book pp. 173 &amp; 175): <strong>Producer's &amp; Consumer's Surplus (Q 5/3)</strong> and <strong>Consumption from MPC (Q 5/14)</strong>!"
+            },
+            {
+              "type": "example",
+              "badge": "App 1 · p. 168",
+              "accent": "b",
+              "title": "Total Revenue $TR$ & Demand $P(Q)$ from $MR = 600 - 12Q$",
+              "steps": [
+                "$TR = \\int (600 - 12Q)\\,dQ = 600Q - 6Q^2 + c$.",
+                "Since $TR(0) = 0 \\implies c = 0$, so $TR = 600Q - 6Q^2$.",
+                "Demand function: $P(Q) = \\frac{TR}{Q} = \\mathbf{600 - 6Q}$."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "App 2 · p. 168",
+              "accent": "b",
+              "title": "Total Cost $TC$ from $MC = 0.18Q^2 - 0.6Q + 22$ with $TC(10) = 2000$",
+              "steps": [
+                "$TC = \\int (0.18Q^2 - 0.6Q + 22)\\,dQ = 0.06Q^3 - 0.3Q^2 + 22Q + c$.",
+                "Plug $Q = 10$, $TC = 2000$: $2000 = 60 - 30 + 220 + c = 250 + c \\implies c = 1750$ SAR.",
+                "Final function: $\\mathbf{TC = 0.06Q^3 - 0.3Q^2 + 22Q + 1750}$."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "App 3 · p. 170",
+              "accent": "b",
+              "title": "Operating Hours — $MC = 0.2Q^3 + 0.12Q^2 + 2Q + 10$ (First 20 hrs & 7th hr)",
+              "steps": [
+                "Antiderivative: $F(Q) = 0.05Q^4 + 0.04Q^3 + Q^2 + 10Q$.",
+                "<strong>First 20 hours:</strong> $\\int_0^{20} MC\\,dQ = F(20) - F(0) = 8000 + 320 + 400 + 200 = \\mathbf{8,920\\text{ SAR}}$.",
+                "<strong>During the 7th hour ($\\int_6^7$):</strong> $F(7) - F(6) = 252.77 - 169.44 = \\mathbf{83.33\\text{ SAR}}$."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "App 4 · Q 5/3",
+              "accent": "b",
+              "title": "Producer's & Consumer's Surplus — $P_D = 35 - Q^2$, $P_S = 3 + Q^2$",
+              "steps": [
+                "<strong>Equilibrium ($P_D = P_S$):</strong> $35 - Q^2 = 3 + Q^2 \\implies 2Q^2 = 32 \\implies Q_0 = 4$.",
+                "<strong>Equilibrium Price:</strong> $P_0 = 3 + 16 = 19$, so $Q_0 P_0 = 76$.",
+                "<strong>Producer's Surplus:</strong> $PS = 76 - \\int_0^4 (3 + Q^2)\\,dQ = 76 - \\frac{100}{3} = \\mathbf{\\frac{128}{3} \\approx 42.667}$.",
+                "<strong>Consumer's Surplus:</strong> $CS = \\int_0^4 (35 - Q^2)\\,dQ - 76 = \\frac{356}{3} - 76 = \\mathbf{\\frac{128}{3} \\approx 42.667}$."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "App 5 · Q 5/14",
+              "accent": "b",
+              "title": "Consumption from $MPC = 0.5 + \\frac{2}{Y^{0.5}}$ ($C=20$ when $Y=0$, find $C$ at $Y=16$)",
+              "steps": [
+                "Rewrite $MPC = 0.5 + 2Y^{-0.5}$ and integrate: $C(Y) = 0.5Y + 4\\sqrt{Y} + c$.",
+                "Use $C(0) = 20 \\implies c = 20$.",
+                "Evaluate at $Y = 16$: $C(16) = 8 + 16 + 20 = \\mathbf{44}$."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "App 6 · Q 5/6",
+              "accent": "b",
+              "title": "Profit Maximization from $MR$ & $MC$ — $MC = 14Q^2 - 40Q + 20$, $MR = -20Q + 240$",
+              "steps": [
+                "$TR = \\int (-20Q + 240)\\,dQ = -10Q^2 + 240Q$ ($c=0$).",
+                "$\\pi' = MR - MC = -14Q^2 + 20Q + 220 = 0 \\implies 7Q^2 - 10Q - 110 = 0 \\implies Q \\approx 4.742$.",
+                "2nd Derivative Check: $\\pi'' = -28Q + 20 \\approx -112.8 < 0 \\implies$ Maximum!"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "accent": "c",
+      "shortTitle": "Financial Mathematics",
+      "title": "Chapter 6: Financial Mathematics",
+      "subtitle": "Simple interest, exact day-count, rate conversions, compound interest (annual, mismatch, and non-annual), plus interactive solver.",
+      "excluded": "Scope: Simple Interest + Compound Interest (NO PV / Annuities / Discount)",
+      "meta": "Book pp. 177–206 · 3 sections + Calculator",
+      "sections": [
+        {
+          "title": "1. 5-Second Formula Decision Flowchart",
+          "badge": "Strategy",
+          "blocks": [
+            {
+              "type": "flow",
+              "steps": [
+                {
+                  "title": "Step 1: Simple or Compound?",
+                  "body": "Look for <strong>'simple interest'</strong> vs <strong>'compound interest'</strong> (or 'interest is added every ...')."
+                },
+                {
+                  "title": "Step 2: Simple — Fix Rate First!",
+                  "body": "Convert non-annual rate to annual $r$: Semi ($\\times 2$), 4-mo ($\\times 3$), Qtr ($\\times 4$), 2-mo ($\\times 6$), Mo ($\\times 12$)."
+                },
+                {
+                  "title": "Step 3: Simple — Fix Time t",
+                  "body": "Years: $t$ · Months / same day of month: $\\frac{\\text{mo}}{12}$ · Days: <strong>Commercial</strong> $\\frac{n}{360}$ · <strong>Ordinary</strong> $\\frac{n}{365}$ (simple) or $\\frac{n}{366}$ (leap)."
+                },
+                {
+                  "title": "Step 4: Compound — Check Adding Period!",
+                  "body": "<strong>Added yearly + non-annual rate:</strong> multiply $r$ to annual, $S=P(1+r)^t$.<br><strong>Annual rate + added $m$ times/yr:</strong> $S=P(1+\\frac{r}{m})^{tm}$."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "2. Month Days Reference & Date Counting Formula (Book pp. 186–188)",
+          "badge": "Reference",
+          "blocks": [
+            {
+              "type": "stat-grid",
+              "items": [
+                {
+                  "label": "Jan (1)",
+                  "value": "31"
+                },
+                {
+                  "label": "Feb (2)",
+                  "value": "28 / 29*",
+                  "highlight": true
+                },
+                {
+                  "label": "Mar (3)",
+                  "value": "31"
+                },
+                {
+                  "label": "Apr (4)",
+                  "value": "30"
+                },
+                {
+                  "label": "May (5)",
+                  "value": "31"
+                },
+                {
+                  "label": "Jun (6)",
+                  "value": "30"
+                },
+                {
+                  "label": "Jul (7)",
+                  "value": "31"
+                },
+                {
+                  "label": "Aug (8)",
+                  "value": "31"
+                },
+                {
+                  "label": "Sep (9)",
+                  "value": "30"
+                },
+                {
+                  "label": "Oct (10)",
+                  "value": "31"
+                },
+                {
+                  "label": "Nov (11)",
+                  "value": "30"
+                },
+                {
+                  "label": "Dec (12)",
+                  "value": "31"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "body": "<strong>*Leap Year Test:</strong> Year $\\div 4$ has no remainder (2016, 2020, 2024, 2028 &rarr; Feb = 29, Ordinary divisor = 366).<br><strong>Day Count Formula:</strong> $n = (\\text{days in start month} - \\text{start day}) + (\\text{full months between}) + (\\text{end day})$."
+            },
+            {
+              "type": "grid",
+              "columns": 2,
+              "items": [
+                {
+                  "type": "example",
+                  "badge": "Ex 10 · p. 187",
+                  "accent": "c",
+                  "title": "Leap Year Ordinary: 10,000 SAR, 14%, Jan 16, 2016 → Sep 12, 2016",
+                  "steps": [
+                    "2016 is a leap year ($2016 \\div 4 = 504$) &rarr; Feb = 29, divisor = 366.",
+                    "$n = (31-16) + 29 + 31 + 30 + 31 + 30 + 31 + 31 + 12 = 240$ days.",
+                    "$I_o = 10000 \\times 0.14 \\times \\frac{240}{366} = \\mathbf{918.033\\text{ SAR}}$, $S = \\mathbf{10,918.033\\text{ SAR}}$."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "badge": "Ex 22 & 25",
+                  "accent": "c",
+                  "title": "Compound Mismatch vs. Non-Annual Compounding",
+                  "body": "<p style='margin-top:0;'><strong>Mismatch (Ex 22, p. 194):</strong> 8,000 SAR at 5% semi-annually, <em>added every year</em>, 3 yrs &rarr; $r = 10\\%$, $S = 8000(1.10)^3 = \\mathbf{10,648\\text{ SAR}}$, $I = 2,648$ SAR.</p><p style='margin-bottom:0;'><strong>Non-Annual (Ex 25, p. 196):</strong> 3,500 SAR at 12% annually, <em>added every 3 months</em> ($m=4$), 4 yrs &rarr; $\\frac{r}{m}=3\\%$, $tm=16$, $S = 3500(1.03)^{16} = \\mathbf{5,616.473\\text{ SAR}}$.</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "3. Interactive Financial Math Checker",
+          "badge": "Interactive Tool",
+          "badgeAccent": "success",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "math101-financial-calc"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mcqConfig": {
+    "title": "⚡ Rapid-Fire MCQ Practice Bank (36 Questions)",
+    "subtitle": "12 questions per chapter covering every rule, trap, and book exercise pattern with instant step-by-step solutions.",
+    "pointsPerQuestion": 1,
+    "quickMockCount": 0,
+    "shuffleOptions": true
+  },
+  "mcqs": [
+    {
+      "id": "d4_1",
+      "ch": "ch4",
+      "tag": "Power & Roots",
+      "q": "If $y = \\frac{6}{\\sqrt{x^3}}$, what is $\\frac{dy}{dx}$?",
+      "options": [
+        "$-\\frac{9}{\\sqrt{x^5}}$",
+        "$\\frac{9}{\\sqrt{x^5}}$",
+        "$-\\frac{9}{\\sqrt{x}}$",
+        "$-\\frac{4}{\\sqrt{x^5}}$"
+      ],
+      "ans": 0,
+      "exp": "Rewrite $y = 6x^{-3/2}$. Differentiate: $y' = 6(-\\frac{3}{2})x^{-5/2} = -9x^{-5/2} = -\\frac{9}{\\sqrt{x^5}}$."
+    },
+    {
+      "id": "d4_2",
+      "ch": "ch4",
+      "tag": "Quotient Rule",
+      "q": "If $y = \\frac{x - 2}{3x + 5}$, find $\\frac{dy}{dx}$.",
+      "options": [
+        "$\\frac{11}{(3x+5)^2}$",
+        "$\\frac{-1}{(3x+5)^2}$",
+        "$\\frac{11}{3x+5}$",
+        "$\\frac{6x-1}{(3x+5)^2}$"
+      ],
+      "ans": 0,
+      "exp": "Quotient rule: $y' = \\frac{1(3x+5) - (x-2)(3)}{(3x+5)^2} = \\frac{3x+5-3x+6}{(3x+5)^2} = \\frac{11}{(3x+5)^2}$."
+    },
+    {
+      "id": "d4_3",
+      "ch": "ch4",
+      "tag": "Chain Rule",
+      "q": "If $TC = (4Q^3 + 15Q^2 - 10)^3$, what is the marginal cost $MC$?",
+      "options": [
+        "$3(4Q^3+15Q^2-10)^2(12Q^2+30Q)$",
+        "$3(4Q^3+15Q^2-10)^2$",
+        "$(12Q^2+30Q)^3$",
+        "$3(12Q^2+30Q)^2$"
+      ],
+      "ans": 0,
+      "exp": "Chain rule: bring down 3, reduce power to 2, multiply by derivative of inside $(12Q^2+30Q)$."
+    },
+    {
+      "id": "d4_4",
+      "ch": "ch4",
+      "tag": "Exponential",
+      "q": "Find $\\frac{dy}{dx}$ for $y = x e^x$.",
+      "options": [
+        "$e^x(1 + x)$",
+        "$e^x$",
+        "$x e^x$",
+        "$e^x(x - 1)$"
+      ],
+      "ans": 0,
+      "exp": "Product rule: $(1)e^x + x(e^x) = e^x(1+x)$. (Book p. 128 & Q 4/8-2)"
+    },
+    {
+      "id": "d4_5",
+      "ch": "ch4",
+      "tag": "Logarithmic",
+      "q": "Find $\\frac{dy}{dx}$ for $y = \\log\\left(\\frac{1}{2x + 5}\\right)$ (using book convention $\\log = \\ln$).",
+      "options": [
+        "$-\\frac{2}{2x+5}$",
+        "$\\frac{2}{2x+5}$",
+        "$\\frac{1}{2x+5}$",
+        "$-\\frac{1}{2x+5}$"
+      ],
+      "ans": 0,
+      "exp": "$y = -\\log(2x+5)$, so $y' = -\\frac{2}{2x+5}$. (Book Q 4/8-3)"
+    },
+    {
+      "id": "d4_6",
+      "ch": "ch4",
+      "tag": "Higher Derivatives",
+      "q": "For $y = 4x^3 - 14x^2 + 5x - 10$, what is the third derivative $\\frac{d^3y}{dx^3}$?",
+      "options": [
+        "$24$",
+        "$24x - 28$",
+        "$12x^2 - 28x + 5$",
+        "$0$"
+      ],
+      "ans": 0,
+      "exp": "$y' = 12x^2 - 28x + 5 \\to y'' = 24x - 28 \\to y''' = 24$. (Book p. 130)"
+    },
+    {
+      "id": "d4_7",
+      "ch": "ch4",
+      "tag": "Turning Points",
+      "q": "For $y = 1 + 6x - x^2$, the turning point is a:",
+      "options": [
+        "Maximum at $x = 3$",
+        "Minimum at $x = 3$",
+        "Maximum at $x = -3$",
+        "Minimum at $x = 6$"
+      ],
+      "ans": 0,
+      "exp": "$y' = 6 - 2x = 0 \\implies x = 3$. $y'' = -2 < 0 \\implies$ Maximum at $x = 3$."
+    },
+    {
+      "id": "d4_8",
+      "ch": "ch4",
+      "tag": "Inflection Point",
+      "q": "Find the inflection point of $y = x^3 - 3x^2 + 30x - 4$.",
+      "options": [
+        "$(1, 24)$",
+        "$(1, 28)$",
+        "$(3, 86)$",
+        "$(-1, -38)$"
+      ],
+      "ans": 0,
+      "exp": "$y' = 3x^2-6x+30$, $y'' = 6x - 6 = 0 \\implies x = 1$. Plug into $y$: $y(1) = 1 - 3 + 30 - 4 = 24$. Point $(1, 24)$."
+    },
+    {
+      "id": "d4_9",
+      "ch": "ch4",
+      "tag": "TR & MR",
+      "q": "If the unit selling price is $P(Q) = -Q + 50$, what is the Marginal Revenue $MR$ at $Q = 10$?",
+      "options": [
+        "$30$",
+        "$40$",
+        "$400$",
+        "$20$"
+      ],
+      "ans": 0,
+      "exp": "$TR = Q(-Q+50) = -Q^2 + 50Q$. $MR = TR' = -2Q + 50$. At $Q=10$: $MR = -20+50 = 30$."
+    },
+    {
+      "id": "d4_10",
+      "ch": "ch4",
+      "tag": "Profit Max",
+      "q": "If $\\pi(Q) = 300Q - 25Q^2 + 4000$, what quantity $Q$ maximizes profit and what is the maximum profit?",
+      "options": [
+        "$Q = 6$, $\\pi = 4900$",
+        "$Q = 12$, $\\pi = 4000$",
+        "$Q = 6$, $\\pi = 900$",
+        "$Q = 5$, $\\pi = 4875$"
+      ],
+      "ans": 0,
+      "exp": "$\\pi' = 300 - 50Q = 0 \\implies Q = 6$. $\\pi'' = -50 < 0$ (max). $\\pi(6) = 1800 - 900 + 4000 = 4900$."
+    },
+    {
+      "id": "d4_11",
+      "ch": "ch4",
+      "tag": "TC & MC",
+      "q": "If variable cost per unit is $VC = 6Q + 10$ and fixed cost is $k = 2400$, what is $MC$ at $Q = 700$?",
+      "options": [
+        "$8410$",
+        "$4210$",
+        "$10810$",
+        "$4200$"
+      ],
+      "ans": 0,
+      "exp": "$TC = Q(6Q+10)+2400 = 6Q^2+10Q+2400$. $MC = 12Q+10$. At $Q=700$: $12(700)+10 = 8410$. (Book Q 4/19)"
+    },
+    {
+      "id": "d4_12",
+      "ch": "ch4",
+      "tag": "MPC & MPS",
+      "q": "Given $C(Y) = 30 + 0.4Y + 0.03Y^3$, find $MPS$ when $Y = 1$.",
+      "options": [
+        "$0.51$",
+        "$0.49$",
+        "$0.43$",
+        "$0.57$"
+      ],
+      "ans": 0,
+      "exp": "$MPC = 0.4 + 0.09Y^2$. At $Y=1$, $MPC = 0.49$. Thus $MPS = 1 - 0.49 = 0.51$."
+    },
+    {
+      "id": "d5_1",
+      "ch": "ch5",
+      "tag": "Power Rule",
+      "q": "Evaluate $\\int (4x^3 + 3x^2 - 12)\\,dx$.",
+      "options": [
+        "$x^4 + x^3 - 12x + c$",
+        "$x^4 + x^2 - 12x + c$",
+        "$12x^2 + 6x + c$",
+        "$4x^4 + 3x^3 - 12x + c$"
+      ],
+      "ans": 0,
+      "exp": "$\\frac{4}{4}x^4 + \\frac{3}{3}x^3 - 12x + c = x^4 + x^3 - 12x + c$. (Note: fixes the book's p. 159 typo!)"
+    },
+    {
+      "id": "d5_2",
+      "ch": "ch5",
+      "tag": "Negative Power",
+      "q": "Evaluate $\\int \\frac{1}{x^2}\\,dx$.",
+      "options": [
+        "$-\\frac{1}{x} + c$",
+        "$\\ln|x^2| + c$",
+        "$\\frac{1}{x} + c$",
+        "$-\\frac{2}{x^3} + c$"
+      ],
+      "ans": 0,
+      "exp": "$\\int x^{-2}\\,dx = \\frac{x^{-1}}{-1} + c = -\\frac{1}{x} + c$. (Use $\\ln$ ONLY for $x^{-1} = \\frac{1}{x}$!)"
+    },
+    {
+      "id": "d5_3",
+      "ch": "ch5",
+      "tag": "Linear Power",
+      "q": "Evaluate $\\int (8x + 10)^4\\,dx$.",
+      "options": [
+        "$\\frac{1}{40}(8x+10)^5 + c$",
+        "$\\frac{1}{5}(8x+10)^5 + c$",
+        "$\\frac{1}{32}(8x+10)^5 + c$",
+        "$40(8x+10)^5 + c$"
+      ],
+      "ans": 0,
+      "exp": "Linear power rule $\\frac{1}{a(n+1)}(ax+b)^{n+1}+c = \\frac{1}{8\\cdot 5}(8x+10)^5+c = \\frac{1}{40}(8x+10)^5+c$."
+    },
+    {
+      "id": "d5_4",
+      "ch": "ch5",
+      "tag": "Linear Fraction",
+      "q": "Evaluate $\\int \\frac{1}{(4 - 7x)^3}\\,dx$.",
+      "options": [
+        "$\\frac{1}{14(4-7x)^2} + c$",
+        "$-\\frac{1}{14(4-7x)^2} + c$",
+        "$\\frac{1}{21(4-7x)^2} + c$",
+        "$-\\frac{1}{2(4-7x)^2} + c$"
+      ],
+      "ans": 0,
+      "exp": "$\\int (4-7x)^{-3}dx = \\frac{1}{(-7)(-2)}(4-7x)^{-2}+c = \\frac{1}{14(4-7x)^2}+c$."
+    },
+    {
+      "id": "d5_5",
+      "ch": "ch5",
+      "tag": "Substitution",
+      "q": "Evaluate $\\int (5x^2 - 100)^3 (10x)\\,dx$.",
+      "options": [
+        "$\\frac{1}{4}(5x^2-100)^4 + c$",
+        "$\\frac{1}{40}(5x^2-100)^4 + c$",
+        "$\\frac{1}{3}(5x^2-100)^4 + c$",
+        "$4(5x^2-100)^4 + c$"
+      ],
+      "ans": 0,
+      "exp": "Since $(5x^2-100)' = 10x$ is right outside, Rule 4 gives $\\frac{1}{4}(5x^2-100)^4 + c$. (Book Q 5/1-10)"
+    },
+    {
+      "id": "d5_6",
+      "ch": "ch5",
+      "tag": "Log Form",
+      "q": "Evaluate $\\int \\frac{20x}{10x^2 - 500}\\,dx$.",
+      "options": [
+        "$\\ln|10x^2 - 500| + c$",
+        "$20\\ln|10x^2 - 500| + c$",
+        "$\\frac{1}{20}\\ln|10x^2 - 500| + c$",
+        "$\\ln|20x| + c$"
+      ],
+      "ans": 0,
+      "exp": "Numerator $20x$ is the exact derivative of denominator $10x^2 - 500$, so $\\ln|10x^2 - 500| + c$. (Book Q 5/1-12)"
+    },
+    {
+      "id": "d5_7",
+      "ch": "ch5",
+      "tag": "Exponential",
+      "q": "Evaluate $\\int e^{10x - 40}\\,dx$.",
+      "options": [
+        "$\\frac{1}{10}e^{10x-40} + c$",
+        "$10e^{10x-40} + c$",
+        "$e^{10x-40} + c$",
+        "$-\\frac{1}{40}e^{10x-40} + c$"
+      ],
+      "ans": 0,
+      "exp": "$\\int e^{ax+b}dx = \\frac{1}{a}e^{ax+b} + c = \\frac{1}{10}e^{10x-40} + c$. (Book Q 5/1-14)"
+    },
+    {
+      "id": "d5_8",
+      "ch": "ch5",
+      "tag": "Definite Integral",
+      "q": "Evaluate $\\int_2^5 (3x + 5)\\,dx$.",
+      "options": [
+        "$46.5$",
+        "$62.5$",
+        "$31.5$",
+        "$78.5$"
+      ],
+      "ans": 0,
+      "exp": "$\\left[\\frac{3}{2}x^2 + 5x\\right]_2^5 = (37.5 + 25) - (6 + 10) = 62.5 - 16 = 46.5$."
+    },
+    {
+      "id": "d5_9",
+      "ch": "ch5",
+      "tag": "MR to Demand",
+      "q": "If $MR = 600 - 12Q$, what is the demand function $P(Q)$?",
+      "options": [
+        "$600 - 6Q$",
+        "$600Q - 6Q^2$",
+        "$600 - 12Q$",
+        "$600 - 24Q$"
+      ],
+      "ans": 0,
+      "exp": "$TR = \\int (600-12Q)dQ = 600Q - 6Q^2$ ($c=0$). Then $P(Q) = \\frac{TR}{Q} = 600 - 6Q$."
+    },
+    {
+      "id": "d5_10",
+      "ch": "ch5",
+      "tag": "MC to TC",
+      "q": "If $MC = 0.36Q^2 - 1.2Q + 44$ and $TC(20) = 4000$, find the fixed cost $c$.",
+      "options": [
+        "$2400$",
+        "$1600$",
+        "$3120$",
+        "$2880$"
+      ],
+      "ans": 0,
+      "exp": "$TC = 0.12Q^3 - 0.6Q^2 + 44Q + c$. At $Q=20$: $0.12(8000)-0.6(400)+880+c = 960-240+880+c = 1600+c = 4000 \\implies c = 2400$. (Book Q 5/10)"
+    },
+    {
+      "id": "d5_11",
+      "ch": "ch5",
+      "tag": "Operating Hours",
+      "q": "To find the total production cost during the <strong>tenth hour</strong> from $MC(Q)$, which integral do you compute?",
+      "options": [
+        "$\\int_9^{10} MC\\,dQ$",
+        "$\\int_0^{10} MC\\,dQ$",
+        "$\\int_{10}^{11} MC\\,dQ$",
+        "$MC(10)$"
+      ],
+      "ans": 0,
+      "exp": "The $k$-th hour runs from $k-1$ to $k$. So the 10th hour is $\\int_9^{10} MC\\,dQ$. (Book Q 5/8)"
+    },
+    {
+      "id": "d5_12",
+      "ch": "ch5",
+      "tag": "MPC to C(Y)",
+      "q": "If $MPC = 0.5 + \\frac{2}{Y^{0.5}}$ and $C(0) = 20$, find consumption $C$ when $Y = 16$.",
+      "options": [
+        "$44$",
+        "$36$",
+        "$28$",
+        "$32$"
+      ],
+      "ans": 0,
+      "exp": "$C(Y) = 0.5Y + 4Y^{0.5} + 20$. At $Y=16$: $0.5(16) + 4(4) + 20 = 8 + 16 + 20 = 44$. (Book Q 5/14)"
+    },
+    {
+      "id": "d6_1",
+      "ch": "ch6",
+      "tag": "Simple Years",
+      "q": "Find the total amount $S$ of $100,000$ SAR invested at $8\\%$ simple interest annually for $5.5$ years.",
+      "options": [
+        "$144,000$ SAR",
+        "$44,000$ SAR",
+        "$140,000$ SAR",
+        "$152,697$ SAR"
+      ],
+      "ans": 0,
+      "exp": "$S = P(1+rt) = 100000(1 + 0.08 \\times 5.5) = 100000(1.44) = 144,000$ SAR."
+    },
+    {
+      "id": "d6_2",
+      "ch": "ch6",
+      "tag": "Same-Day Months",
+      "q": "4,000 SAR is invested at $10\\%$ simple interest annually from Feb 18, 2023 to Aug 18, 2023. Find $I$.",
+      "options": [
+        "$200$ SAR",
+        "$198.356$ SAR",
+        "$201.111$ SAR",
+        "$400$ SAR"
+      ],
+      "ans": 0,
+      "exp": "Same day of month (18th to 18th) $\\implies t = 6$ exact months! $I = 4000 \\times 0.10 \\times \\frac{6}{12} = 200$ SAR. (Book Q 6/14)"
+    },
+    {
+      "id": "d6_3",
+      "ch": "ch6",
+      "tag": "Commercial Days",
+      "q": "Find the <strong>commercial</strong> simple interest on $10,000$ SAR at $10\\%$ annually for $270$ days.",
+      "options": [
+        "$750$ SAR",
+        "$739.726$ SAR",
+        "$737.705$ SAR",
+        "$900$ SAR"
+      ],
+      "ans": 0,
+      "exp": "Commercial interest divides by $360$: $I_c = 10000 \\times 0.10 \\times \\frac{270}{360} = 750$ SAR. (Book Q 6/2-3)"
+    },
+    {
+      "id": "d6_4",
+      "ch": "ch6",
+      "tag": "Ordinary Simple Yr",
+      "q": "Find the <strong>ordinary</strong> simple interest (simple year) on $6,000$ SAR at $8\\%$ annually for $146$ days.",
+      "options": [
+        "$192$ SAR",
+        "$194.667$ SAR",
+        "$191.475$ SAR",
+        "$240$ SAR"
+      ],
+      "ans": 0,
+      "exp": "Book convention: Ordinary (simple year) divides by $365$. $I_o = 6000 \\times 0.08 \\times \\frac{146}{365} = 480 \\times 0.4 = 192$ SAR. (Book Q 6/3-1)"
+    },
+    {
+      "id": "d6_5",
+      "ch": "ch6",
+      "tag": "Ordinary Leap Yr",
+      "q": "Find the <strong>ordinary</strong> simple interest (leap year) on $2,000$ SAR at $5\\%$ annually for $183$ days.",
+      "options": [
+        "$50$ SAR",
+        "$50.137$ SAR",
+        "$50.833$ SAR",
+        "$100$ SAR"
+      ],
+      "ans": 0,
+      "exp": "Ordinary (leap year) divides by $366$: $I_o = 2000 \\times 0.05 \\times \\frac{183}{366} = 100 \\times 0.5 = 50$ SAR. (Book Q 6/3-3)"
+    },
+    {
+      "id": "d6_6",
+      "ch": "ch6",
+      "tag": "Date Counting",
+      "q": "How many exact days are there from Jan 16, 2023 to Sep 12, 2023?",
+      "options": [
+        "$239$ days",
+        "$240$ days",
+        "$238$ days",
+        "$241$ days"
+      ],
+      "ans": 0,
+      "exp": "2023 is NOT a leap year (Feb = 28). $n = (31-16)+28+31+30+31+30+31+31+12 = 239$ days. (Book Q 6/18 — watch out: Ex 10 used leap year 2016 = 240 days!)"
+    },
+    {
+      "id": "d6_7",
+      "ch": "ch6",
+      "tag": "Rate Conversion",
+      "q": "A bank offers simple interest at $1.5\\%$ <strong>every two months</strong>. What is the equivalent annual rate?",
+      "options": [
+        "$9\\%$",
+        "$6\\%$",
+        "$3\\%$",
+        "$18\\%$"
+      ],
+      "ans": 0,
+      "exp": "There are $12/2 = 6$ two-month periods in a year: $1.5\\% \\times 6 = 9\\%$. (Book Q 6/5-3)"
+    },
+    {
+      "id": "d6_8",
+      "ch": "ch6",
+      "tag": "Rate + Months",
+      "q": "Find the total amount of $16,000$ SAR invested at $4\\%$ simple interest every 4 months for $16$ months.",
+      "options": [
+        "$18,560$ SAR",
+        "$16,853.333$ SAR",
+        "$17,920$ SAR",
+        "$19,200$ SAR"
+      ],
+      "ans": 0,
+      "exp": "Annual rate $r = 4\\% \\times 3 = 12\\%$. $I = 16000 \\times 0.12 \\times \\frac{16}{12} = 2560$. $S = 16000 + 2560 = 18,560$ SAR. (Book Q 6/5-2)"
+    },
+    {
+      "id": "d6_9",
+      "ch": "ch6",
+      "tag": "Compound Annual",
+      "q": "Find the total amount $S$ of $5,000$ SAR at $10\\%$ compound interest annually (added yearly) for $5$ years.",
+      "options": [
+        "$8,052.55$ SAR",
+        "$7,500$ SAR",
+        "$8,144.473$ SAR",
+        "$3,052.55$ SAR"
+      ],
+      "ans": 0,
+      "exp": "$S = 5000(1+0.10)^5 = 5000(1.61051) = 8,052.55$ SAR. (Book Ex. 21)"
+    },
+    {
+      "id": "d6_10",
+      "ch": "ch6",
+      "tag": "Compound Mismatch",
+      "q": "10,000 SAR is invested at compound interest of <strong>$6\\%$ semi-annually</strong>, and <strong>interest is added every year</strong>, for $3$ years. Find $S$.",
+      "options": [
+        "$14,049.28$ SAR",
+        "$14,185.191$ SAR",
+        "$11,910.16$ SAR",
+        "$13,600$ SAR"
+      ],
+      "ans": 0,
+      "exp": "Book mismatch rule (pp. 194–195): convert rate to annual ($6\\% \\times 2 = 12\\%$), compound yearly: $S = 10000(1.12)^3 = 14,049.28$ SAR. (Book Q 6/30)"
+    },
+    {
+      "id": "d6_11",
+      "ch": "ch6",
+      "tag": "Compound Quarterly",
+      "q": "3,500 SAR is deposited at $12\\%$ compound interest annually, added every 3 months, for $4$ years. What are $\\frac{r}{m}$ and $t \\times m$?",
+      "options": [
+        "$3\\%$ and $16$",
+        "$4\\%$ and $12$",
+        "$3\\%$ and $12$",
+        "$12\\%$ and $16$"
+      ],
+      "ans": 0,
+      "exp": "Every 3 months $\\implies m = 4$. Rate per period $= 12\\%/4 = 3\\%$, periods $= 4 \\times 4 = 16$."
+    },
+    {
+      "id": "d6_12",
+      "ch": "ch6",
+      "tag": "Compound Monthly",
+      "q": "2,200 SAR is invested at $12\\%$ compound interest annually, added every month, for $6$ years. Find $S$ (to 3 d.p.).",
+      "options": [
+        "$4,503.618$ SAR",
+        "$4,342.410$ SAR",
+        "$3,784.000$ SAR",
+        "$2,303.618$ SAR"
+      ],
+      "ans": 0,
+      "exp": "$m=12 \\implies r/m = 1\\% = 0.01$, $tm = 72$. $S = 2200(1.01)^{72} = 4,503.618$ SAR. (Book Q 6/34)"
+    }
+  ],
+  "exercises": [
+    {
+      "ch": "ch4",
+      "ref": "Q (4/9-1) · Book p. 151",
+      "title": "Find Max/Min turning points of $y = 4x^3 + 6x^2 - 72x - 160$",
+      "steps": [
+        "$y' = 12x^2 + 12x - 72 = 12(x^2 + x - 6) = 12(x - 2)(x + 3) = 0 \\implies x = 2,\\; x = -3$.",
+        "$y'' = 24x + 12$.",
+        "At $x = 2$: $y''(2) = 60 > 0 \\implies$ <strong>Minimum</strong> ($y(2) = -248$).",
+        "At $x = -3$: $y''(-3) = -60 < 0 \\implies$ <strong>Maximum</strong> ($y(-3) = 2$)."
+      ]
+    },
+    {
+      "ch": "ch4",
+      "ref": "Q (4/10-2) · Book p. 151",
+      "title": "Determine the inflection point of $y = 8x^3 - 72x^2 + 14x + 60$",
+      "steps": [
+        "$y' = 24x^2 - 144x + 14$.",
+        "$y'' = 48x - 144 = 0 \\implies x = 3$. ($y''' = 48 \\neq 0$)",
+        "Plug $x = 3$ into $y$: $y(3) = 8(27) - 72(9) + 14(3) + 60 = 216 - 648 + 42 + 60 = -330$.",
+        "Inflection point: <strong>$(3, -330)$</strong>."
+      ]
+    },
+    {
+      "ch": "ch4",
+      "ref": "Q (4/15) · Book p. 152",
+      "title": "Mecca Company: $TR = 40Q - 14Q^2$, $TC = Q^2 - 15Q + 50$. Find $MR, MC, \\pi, \\pi'$, max $TR$, max $\\pi$, min $TC$, breakeven.",
+      "steps": [
+        "$MR = 40 - 28Q$, $MC = 2Q - 15$, $\\pi = -15Q^2 + 55Q - 50$, $\\pi' = -30Q + 55$.",
+        "Max $TR$: $40 - 28Q = 0 \\implies Q = \\frac{10}{7} \\approx 1.429$ ($TR'' = -28 < 0$).",
+        "Max $\\pi$: $-30Q + 55 = 0 \\implies Q = \\frac{11}{6} \\approx 1.833$ ($\\pi'' = -30 < 0$, $\\pi = \\frac{5}{12} \\approx 0.417$).",
+        "Min $TC$: $2Q - 15 = 0 \\implies Q = 7.5$ ($TC'' = 2 > 0$).",
+        "Breakeven ($\\pi = 0$): $-5(3Q^2 - 11Q + 10) = -5(3Q - 5)(Q - 2) = 0 \\implies Q = \\frac{5}{3}$ and $Q = 2$."
+      ]
+    },
+    {
+      "ch": "ch4",
+      "ref": "Q (4/20) · Book p. 153",
+      "title": "$VC = e^{Q-8}$, fixed cost $k = 1400$. Find $AC$ and $MC$ at $Q = 20$.",
+      "steps": [
+        "$TC = Q e^{Q-8} + 1400$.",
+        "$AC = \\frac{TC}{Q} = e^{Q-8} + \\frac{1400}{Q}$. At $Q=20$: $AC = e^{12} + 70 \\approx 162,824.79$ SAR.",
+        "$MC = TC' = e^{Q-8} + Q e^{Q-8} = e^{Q-8}(1 + Q)$. At $Q=20$: $MC = 21 e^{12} \\approx 3,417,850.62$ SAR."
+      ]
+    },
+    {
+      "ch": "ch4",
+      "ref": "Q (4/25) · Book p. 155",
+      "title": "Profit function $\\pi = 100Q - 50Q^2 - 42$. Find $Q$ for max profit and expected profit.",
+      "steps": [
+        "$\\pi' = 100 - 100Q = 0 \\implies Q = 1$.",
+        "$\\pi'' = -100 < 0 \\implies$ Maximum profit at $Q = 1$.",
+        "Expected profit: $\\pi(1) = 100(1) - 50(1)^2 - 42 = \\mathbf{8\\text{ SAR}}$."
+      ]
+    },
+    {
+      "ch": "ch4",
+      "ref": "Q (4/27) · Book p. 155",
+      "title": "$C(Y) = 60 + 0.8Y - 0.06Y^2$. Find $MPC$ and $MPS$ at $Y=1$ and interpret.",
+      "steps": [
+        "$MPC = 0.8 - 0.12Y$. At $Y=1$: $MPC = 0.8 - 0.12 = \\mathbf{0.68}$.",
+        "$MPS = 1 - 0.68 = \\mathbf{0.32}$.",
+        "Interpretation: At $Y=1$, 68% of each additional riyal of income is spent on consumption and 32% is saved."
+      ]
+    },
+    {
+      "ch": "ch5",
+      "ref": "Q (5/1 Highlights) · Book p. 172",
+      "title": "Selected Indefinite & Definite Integrals: (5) $\\int\\sqrt{5x-4}\\,dx$, (6) $\\int\\frac{1}{(12x-15)^2}\\,dx$, (13) $\\int\\frac{2}{15+2x}\\,dx$, (19) $\\int_0^3 (15x^3-12x^2+5)\\,dx$",
+      "steps": [
+        "(5) $\\int (5x-4)^{1/2}dx = \\frac{1}{5 \\cdot (3/2)}(5x-4)^{3/2}+c = \\frac{2}{15}\\sqrt{(5x-4)^3}+c$.",
+        "(6) $\\int (12x-15)^{-2}dx = \\frac{1}{12(-1)}(12x-15)^{-1}+c = -\\frac{1}{12(12x-15)}+c$.",
+        "(13) Derivative of $(15+2x)$ is $2$ &rarr; $\\ln|15+2x|+c$.",
+        "(19) $\\left[\\frac{15}{4}x^4 - 4x^3 + 5x\\right]_0^3 = \\frac{15(81)}{4} - 4(27) + 15 = 303.75 - 108 + 15 = \\mathbf{210.75}$ (or $\\frac{843}{4}$)."
+      ]
+    },
+    {
+      "ch": "ch5",
+      "ref": "Q (5/3) · Book p. 173",
+      "title": "Pure competition: $P_D = 35 - Q^2$, $P_S = 3 + Q^2$. Find Producer's Surplus ($PS$) and Consumer's Surplus ($CS$).",
+      "steps": [
+        "Equilibrium: $35 - Q^2 = 3 + Q^2 \\implies 2Q^2 = 32 \\implies Q_0 = 4$, $P_0 = 19$, $Q_0 P_0 = 76$.",
+        "$PS = 76 - \\int_0^4 (3+Q^2)dQ = 76 - \\left[3Q + \\frac{Q^3}{3}\\right]_0^4 = 76 - \\frac{100}{3} = \\mathbf{\\frac{128}{3} \\approx 42.667}$.",
+        "$CS = \\int_0^4 (35-Q^2)dQ - 76 = \\left[35Q - \\frac{Q^3}{3}\\right]_0^4 - 76 = \\frac{356}{3} - 76 = \\mathbf{\\frac{128}{3} \\approx 42.667}$."
+      ]
+    },
+    {
+      "ch": "ch5",
+      "ref": "Q (5/7) · Book p. 174",
+      "title": "Riyadh Food Industries: $MC = 0.9Q^3 + 0.36Q^2 + 16Q + 15$. Find total cost in first 20 hours and during the 7th hour.",
+      "steps": [
+        "Antiderivative: $F(Q) = 0.225Q^4 + 0.12Q^3 + 8Q^2 + 15Q$.",
+        "First 20 hrs: $F(20) - F(0) = 0.225(160000) + 0.12(8000) + 8(400) + 15(20) = 36000 + 960 + 3200 + 300 = \\mathbf{40,460\\text{ SAR}}$.",
+        "7th hr ($\\int_6^7$): $F(7) - F(6) = 1078.385 - 695.52 = \\mathbf{382.865\\text{ SAR}}$."
+      ]
+    },
+    {
+      "ch": "ch5",
+      "ref": "Q (5/13) · Book p. 175",
+      "title": "Mecca Food Industries: $MC = 0.4Q^3 + 0.24Q^2 + 4Q + 20$. Find total cost in first 20 hours and during the 7th hour.",
+      "steps": [
+        "Antiderivative: $F(Q) = 0.1Q^4 + 0.08Q^3 + 2Q^2 + 20Q$.",
+        "First 20 hrs: $F(20) = 0.1(160000) + 0.08(8000) + 2(400) + 20(20) = 16000 + 640 + 800 + 400 = \\mathbf{17,840\\text{ SAR}}$.",
+        "7th hr ($\\int_6^7$): $F(7) - F(6) = 505.54 - 338.88 = \\mathbf{166.66\\text{ SAR}}$."
+      ]
+    },
+    {
+      "ch": "ch5",
+      "ref": "Q (5/14) · Book p. 175",
+      "title": "$MPC = 0.5 + \\frac{2}{Y^{0.5}}$. If $C = 20$ when $Y = 0$, find consumption when $Y = 16$.",
+      "steps": [
+        "$C(Y) = \\int (0.5 + 2Y^{-0.5})dY = 0.5Y + 4Y^{0.5} + c$.",
+        "$C(0) = 20 \\implies c = 20$.",
+        "$C(16) = 0.5(16) + 4\\sqrt{16} + 20 = 8 + 16 + 20 = \\mathbf{44}$."
+      ]
+    },
+    {
+      "ch": "ch6",
+      "ref": "Q (6/15) · Book p. 202",
+      "title": "10,000 SAR at $10\\%$ simple interest annually from Jan 2, 2023 to Oct 2, 2024. Find $I$ and $S$.",
+      "steps": [
+        "Same day of month (2nd to 2nd) &rarr; exact months: Jan 2023 to Jan 2024 = 12 mo, plus Jan to Oct = 9 mo &rarr; $t = 21$ months.",
+        "$I = 10000 \\times 0.10 \\times \\frac{21}{12} = \\mathbf{1,750\\text{ SAR}}$.",
+        "$S = 10000 + 1750 = \\mathbf{11,750\\text{ SAR}}$."
+      ]
+    },
+    {
+      "ch": "ch6",
+      "ref": "Q (6/17) & Q (6/18) · Book p. 203",
+      "title": "Ordinary Interest (Simple Year 2023): Q 6/17 ($5000$, $8\\%$, Mar 9 &rarr; Nov 21) & Q 6/18 ($15000$, $12\\%$, Jan 16 &rarr; Sep 12)",
+      "steps": [
+        "<strong>Q 6/17:</strong> $n = (31-9)+30+31+30+31+31+30+31+21 = 257$ days. 2023 is simple ($\\div 365$). $I_o = 5000 \\times 0.08 \\times \\frac{257}{365} = \\mathbf{281.644\\text{ SAR}}$, $S = \\mathbf{5,281.644\\text{ SAR}}$.",
+        "<strong>Q 6/18:</strong> 2023 Feb = 28. $n = (31-16)+28+31+30+31+30+31+31+12 = 239$ days. $I_o = 15000 \\times 0.12 \\times \\frac{239}{365} = \\mathbf{1,178.630\\text{ SAR}}$, $S = \\mathbf{16,178.630\\text{ SAR}}$."
+      ]
+    },
+    {
+      "ch": "ch6",
+      "ref": "Q (6/20) · Book p. 203",
+      "title": "Commercial Interest: 8,000 SAR at $11\\%$ annually, Feb 11, 2023 &rarr; Oct 13, 2023. Find $I_c$ and $S$.",
+      "steps": [
+        "2023 is simple year &rarr; Feb has 28 days: $(28-11) = 17$.",
+        "$n = 17 + 31 + 30 + 31 + 30 + 31 + 31 + 30 + 13 = 244$ days.",
+        "$I_c = 8000 \\times 0.11 \\times \\frac{244}{360} = \\mathbf{596.444\\text{ SAR}}$, $S = \\mathbf{8,596.444\\text{ SAR}}$."
+      ]
+    },
+    {
+      "ch": "ch6",
+      "ref": "Q (6/27) · Book p. 205",
+      "title": "Multiple Deposits: $2\\%$ semi-annually [1000 SAR / 200d, 1200 SAR / 250d, 1500 SAR / 310d]. Find total commercial $I_c$ and $S$.",
+      "steps": [
+        "Convert rate: $r = 2\\% \\times 2 = 4\\%$ annually.",
+        "$I_1 = 1000(0.04)\\frac{200}{360} = 22.222$, $I_2 = 1200(0.04)\\frac{250}{360} = 33.333$, $I_3 = 1500(0.04)\\frac{310}{360} = 51.667$.",
+        "Total $I_c = \\mathbf{107.222\\text{ SAR}}$. Total $S = (1000+1200+1500)+107.222 = \\mathbf{3,807.222\\text{ SAR}}$."
+      ]
+    },
+    {
+      "ch": "ch6",
+      "ref": "Q (6/31) · Book p. 205",
+      "title": "Compound Mismatch: 4,000 SAR at $4\\%$ quarterly, interest added every year, $5.5$ years. Find $S$ and $I$.",
+      "steps": [
+        "Added every year + quarterly rate &rarr; convert to annual: $r = 4\\% \\times 4 = 16\\%$.",
+        "$S = 4000(1 + 0.16)^{5.5} = \\mathbf{9,048.549\\text{ SAR}}$.",
+        "$I = 9048.549 - 4000 = \\mathbf{5,048.549\\text{ SAR}}$."
+      ]
+    },
+    {
+      "ch": "ch6",
+      "ref": "Q (6/33) & Q (6/35) · Book p. 206",
+      "title": "Non-Annual Compounding: Q 6/33 ($5500$, $10\\%$ ann, every 3 mo, 5 yrs) & Q 6/35 ($5800$, $10\\%$ ann, every 4 mo, 5 yrs)",
+      "steps": [
+        "<strong>Q 6/33:</strong> $m=4$, $r/m = 2.5\\%$, $tm=20$. $S = 5500(1.025)^{20} = \\mathbf{9,012.390\\text{ SAR}}$, $I = \\mathbf{3,512.390\\text{ SAR}}$.",
+        "<strong>Q 6/35:</strong> $m=3$, $r/m = \\frac{10\\%}{3}$, $tm=15$. $S = 5800(1 + \\frac{0.10}{3})^{15} = \\mathbf{9,484.940\\text{ SAR}}$, $I = \\mathbf{3,684.940\\text{ SAR}}$."
+      ]
+    }
+  ],
+  "mockExams": [
+    {
+      "id": "A",
+      "title": "Mock Final Exam A",
+      "totalMarks": 40,
+      "mcqMarksEach": 1,
+      "timerMinutes": 90,
+      "part1Title": "Part 1: 20 Multiple Choice Questions (20 Marks — 1 Mark Each)",
+      "part1Subtitle": "7 questions from Chapter 4, 6 from Chapter 5, 7 from Chapter 6. Zero graphs, zero definitions, zero demand elasticity.",
+      "part2Title": "Part 2: 4 Essay / Free-Response Questions (20 Marks — 5 Marks Each)",
+      "part2Subtitle": "Solve each question on paper first showing every step, then expand the model solution and check off each earned mark.",
+      "mcqs": [
+        {
+          "ch": "ch4",
+          "q": "Find $\\frac{dy}{dx}$ for $y = 4\\sqrt{x^3} - \\frac{3}{x^2} + 9$.",
+          "options": [
+            "$6\\sqrt{x} + \\frac{6}{x^3}$",
+            "$6\\sqrt{x} - \\frac{6}{x^3}$",
+            "$6x^{1/2} + \\frac{6}{x^3} + 9$",
+            "$\\frac{4}{3}\\sqrt{x} + \\frac{6}{x^3}$"
+          ],
+          "ans": 0,
+          "exp": "$y = 4x^{3/2} - 3x^{-2} + 9 \\implies y' = 6x^{1/2} + 6x^{-3} = 6\\sqrt{x} + \\frac{6}{x^3}$."
+        },
+        {
+          "ch": "ch4",
+          "q": "If $y = (10x^2 + 2x)(5x - 1)$, find $\\frac{dy}{dx}$.",
+          "options": [
+            "$150x^2 - 2$",
+            "$150x^2 + 2$",
+            "$100x^2 - 2$",
+            "$150x^2 - 20x - 2$"
+          ],
+          "ans": 0,
+          "exp": "Product rule: $(20x+2)(5x-1) + (10x^2+2x)(5) = (100x^2-10x-2)+(50x^2+10x) = 150x^2 - 2$."
+        },
+        {
+          "ch": "ch4",
+          "q": "Find $\\frac{dy}{dx}$ for $y = e^{x^2 + 3x + 6}$.",
+          "options": [
+            "$(2x+3)e^{x^2+3x+6}$",
+            "$e^{2x+3}$",
+            "$(x^2+3x+6)e^{2x+3}$",
+            "$2x e^{x^2+3x+6}$"
+          ],
+          "ans": 0,
+          "exp": "$\\frac{d}{dx}e^{f(x)} = e^{f(x)} f'(x) = (2x+3)e^{x^2+3x+6}$."
+        },
+        {
+          "ch": "ch4",
+          "q": "Find $\\frac{dy}{dx}$ for $y = \\log(10x^3 - 3x^2 + 12)$.",
+          "options": [
+            "$\\frac{30x^2 - 6x}{10x^3 - 3x^2 + 12}$",
+            "$\\frac{1}{10x^3 - 3x^2 + 12}$",
+            "$\\frac{30x^2 - 6x}{10x^3 - 3x^2}$",
+            "$30x^2 - 6x$"
+          ],
+          "ans": 0,
+          "exp": "$\\frac{d}{dx}\\log(f(x)) = \\frac{f'(x)}{f(x)} = \\frac{30x^2-6x}{10x^3-3x^2+12}$."
+        },
+        {
+          "ch": "ch4",
+          "q": "What is the inflection point of $y = \\frac{1}{2}x^3 + 6x^2 + 5x - 12$?",
+          "options": [
+            "$(-4, 32)$",
+            "$(4, 136)$",
+            "$(-4, -32)$",
+            "$(-2, 2)$"
+          ],
+          "ans": 0,
+          "exp": "$y' = \\frac{3}{2}x^2+12x+5$, $y'' = 3x+12 = 0 \\implies x=-4$. $y(-4) = -32 + 96 - 20 - 12 = 32$."
+        },
+        {
+          "ch": "ch4",
+          "q": "If $TR = 1000Q - 2Q^2$, what is Marginal Revenue at $Q = 200$?",
+          "options": [
+            "$200$",
+            "$600$",
+            "$400$",
+            "$1200$"
+          ],
+          "ans": 0,
+          "exp": "$MR = 1000 - 4Q$. At $Q=200$: $MR = 1000 - 800 = 200$. (Book Q 4/17)"
+        },
+        {
+          "ch": "ch4",
+          "q": "Given $C(Y) = 9 + 0.7Y - 0.05Y^2 - 0.04Y^3$, find $MPS$ at $Y = 1$.",
+          "options": [
+            "$0.52$",
+            "$0.48$",
+            "$0.39$",
+            "$0.61$"
+          ],
+          "ans": 0,
+          "exp": "$MPC = 0.7 - 0.1Y - 0.12Y^2$. At $Y=1$: $MPC = 0.48$, so $MPS = 1 - 0.48 = 0.52$."
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int 6(15 - 2x)^3\\,dx$.",
+          "options": [
+            "$-\\frac{3}{4}(15-2x)^4 + c$",
+            "$\\frac{3}{4}(15-2x)^4 + c$",
+            "$-\\frac{3}{2}(15-2x)^4 + c$",
+            "$\\frac{3}{2}(15-2x)^4 + c$"
+          ],
+          "ans": 0,
+          "exp": "$6 \\cdot \\frac{1}{(-2)(4)}(15-2x)^4 + c = -\\frac{6}{8}(15-2x)^4 + c = -\\frac{3}{4}(15-2x)^4 + c$."
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int (2x^3 - 3x + 5)^4 (6x^2 - 3)\\,dx$.",
+          "options": [
+            "$\\frac{1}{5}(2x^3-3x+5)^5 + c$",
+            "$\\frac{1}{4}(2x^3-3x+5)^5 + c$",
+            "$5(2x^3-3x+5)^5 + c$",
+            "$\\frac{1}{5}(6x^2-3)^5 + c$"
+          ],
+          "ans": 0,
+          "exp": "Derivative of inside is $6x^2-3$, so $\\frac{1}{5}(2x^3-3x+5)^5 + c$."
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int \\left(\\frac{5}{x} + e^{3x-6}\\right)\\,dx$.",
+          "options": [
+            "$5\\ln|x| + \\frac{1}{3}e^{3x-6} + c$",
+            "$5\\ln|x| + 3e^{3x-6} + c$",
+            "$-\\frac{5}{x^2} + \\frac{1}{3}e^{3x-6} + c$",
+            "$\\ln|5x| + e^{3x-6} + c$"
+          ],
+          "ans": 0,
+          "exp": "$\\int \\frac{5}{x}dx = 5\\ln|x|$ and $\\int e^{3x-6}dx = \\frac{1}{3}e^{3x-6}$."
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int_0^2 (6x^3 - 2x^2 + 10)\\,dx$.",
+          "options": [
+            "$\\frac{116}{3}$",
+            "$\\frac{132}{3}$",
+            "$\\frac{100}{3}$",
+            "$44$"
+          ],
+          "ans": 0,
+          "exp": "$\\left[\\frac{3}{2}x^4 - \\frac{2}{3}x^3 + 10x\\right]_0^2 = 24 - \\frac{16}{3} + 20 = 44 - \\frac{16}{3} = \\frac{116}{3}$."
+        },
+        {
+          "ch": "ch5",
+          "q": "Find the area between $y = -3x^2 + 6x$ and the $x$-axis.",
+          "options": [
+            "$4$",
+            "$8$",
+            "$2$",
+            "$6$"
+          ],
+          "ans": 0,
+          "exp": "Roots: $-3x(x-2)=0 \\implies x=0, 2$. $\\int_0^2 (-3x^2+6x)dx = [-x^3+3x^2]_0^2 = -8+12 = 4$."
+        },
+        {
+          "ch": "ch5",
+          "q": "If $MR = 1200 - 24Q$, what is total revenue $TR$ at $Q = 10$?",
+          "options": [
+            "$10,800$",
+            "$12,000$",
+            "$9,600$",
+            "$11,400$"
+          ],
+          "ans": 0,
+          "exp": "$TR = 1200Q - 12Q^2$. At $Q=10$: $12000 - 1200 = 10,800$."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find the simple interest on $25,000$ SAR at $8\\%$ annually for $9$ months.",
+          "options": [
+            "$1,500$ SAR",
+            "$2,000$ SAR",
+            "$1,800$ SAR",
+            "$1,333.333$ SAR"
+          ],
+          "ans": 0,
+          "exp": "$I = 25000 \\times 0.08 \\times \\frac{9}{12} = 1,500$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "A deposit of $12,000$ SAR at $9\\%$ simple interest annually runs from Jan 2, 2023 to Oct 2, 2024. Find total amount $S$.",
+          "options": [
+            "$13,890$ SAR",
+            "$12,900$ SAR",
+            "$13,620$ SAR",
+            "$14,160$ SAR"
+          ],
+          "ans": 0,
+          "exp": "Same day (2nd) $\\implies 21$ months. $I = 12000(0.09)\\frac{21}{12} = 1890$. $S = 12000+1890 = 13,890$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find the <strong>ordinary</strong> simple interest (simple year) on $9,000$ SAR at $10\\%$ annually for $219$ days.",
+          "options": [
+            "$540$ SAR",
+            "$547.5$ SAR",
+            "$538.525$ SAR",
+            "$600$ SAR"
+          ],
+          "ans": 0,
+          "exp": "Ordinary simple year $\\div 365$: $I_o = 9000 \\times 0.10 \\times \\frac{219}{365} = 900 \\times 0.6 = 540$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find the <strong>commercial</strong> simple interest on $6,000$ SAR at $1.5\\%$ every two months for $250$ days.",
+          "options": [
+            "$375$ SAR",
+            "$369.863$ SAR",
+            "$187.5$ SAR",
+            "$450$ SAR"
+          ],
+          "ans": 0,
+          "exp": "Annual rate $= 1.5\\% \\times 6 = 9\\%$. $I_c = 6000 \\times 0.09 \\times \\frac{250}{360} = 375$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find $S$ for $8,000$ SAR at $5\\%$ compound interest semi-annually, <strong>added every year</strong>, for $3$ years.",
+          "options": [
+            "$10,648$ SAR",
+            "$10,720.765$ SAR",
+            "$9,261$ SAR",
+            "$10,400$ SAR"
+          ],
+          "ans": 0,
+          "exp": "Rate mismatch rule: $r = 5\\% \\times 2 = 10\\%$ annual, added yearly. $S = 8000(1.10)^3 = 10,648$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find compound interest $I$ on $2,000$ SAR at $8\\%$ annually, added every 6 months, for $3$ years.",
+          "options": [
+            "$530.638$ SAR",
+            "$2,530.638$ SAR",
+            "$519.424$ SAR",
+            "$480.000$ SAR"
+          ],
+          "ans": 0,
+          "exp": "$m=2 \\implies r/m = 4\\%$, $tm=6$. $S = 2000(1.04)^6 = 2530.638 \\implies I = 530.638$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find $S$ for $4,800$ SAR at $9\\%$ compound interest annually, added every 4 months, for $6$ years.",
+          "options": [
+            "$8,171.679$ SAR",
+            "$8,050.080$ SAR",
+            "$3,371.679$ SAR",
+            "$8,214.122$ SAR"
+          ],
+          "ans": 0,
+          "exp": "$m=3 \\implies r/m = 3\\%$, $tm=18$. $S = 4800(1.03)^{18} = 8,171.679$ SAR."
+        }
+      ],
+      "essays": [
+        {
+          "title": "Essay 1 (Ch 4 — 5 Marks): Profit Maximization & Breakeven Analysis",
+          "prompt": "A company's demand function is $P(Q) = 180 - 3Q$ and its total cost function is $TC = Q^2 + 20Q + 700$.<br>Find: (a) $TR$, $MR$, $MC$, $\\pi$, and $\\pi'$; (b) quantity $Q$ that maximizes $TR$; (c) quantity $Q$ that maximizes profit (verify with 2nd derivative) and the maximum profit; (d) breakeven quantities.",
+          "solution": [
+            "<strong>(a)</strong> $TR = Q(180-3Q) = 180Q - 3Q^2$; $MR = 180 - 6Q$; $MC = 2Q + 20$; $\\pi = TR - TC = -4Q^2 + 160Q - 700$; $\\pi' = -8Q + 160$.",
+            "<strong>(b) Max $TR$:</strong> Set $MR = 0 \\implies 180 - 6Q = 0 \\implies Q = 30$ ($TR'' = -6 < 0$, max $TR = 2,700$ SAR).",
+            "<strong>(c) Max Profit:</strong> Set $\\pi' = 0 \\implies -8Q + 160 = 0 \\implies Q = 20$. Check $\\pi'' = -8 < 0$ (Maximum!). Expected profit: $\\pi(20) = -4(400) + 160(20) - 700 = \\mathbf{900\\text{ SAR}}$.",
+            "<strong>(d) Breakeven ($\\pi = 0$):</strong> $-4Q^2 + 160Q - 700 = 0 \\xrightarrow{\\div(-4)} Q^2 - 40Q + 175 = 0 \\implies (Q - 5)(Q - 35) = 0 \\implies \\mathbf{Q = 5}$ and $\\mathbf{Q = 35}$ units."
+          ],
+          "rubric": [
+            "Correct $TR = 180Q - 3Q^2$, $MR$, and $MC$ (1 mark)",
+            "Correct $\\pi = -4Q^2 + 160Q - 700$ and $\\pi' = -8Q + 160$ (1 mark)",
+            "Correct max $TR$ at $Q = 30$ (1 mark)",
+            "Correct max profit $Q = 20$, $\\pi'' = -8 < 0$, and $\\pi(20) = 900$ SAR (1 mark)",
+            "Correct breakeven points $Q = 5$ and $Q = 35$ (1 mark)"
+          ]
+        },
+        {
+          "title": "Essay 2 (Ch 5 — 5 Marks): Producer's & Consumer's Surplus (Pure Competition)",
+          "prompt": "Given demand function $P_D = 50 - 2Q^2$ and supply function $P_S = 2 + Q^2$, assuming pure competition ($P_D = P_S$), find:<br>(a) Equilibrium quantity $Q_0$ and price $P_0$; (b) Producer's Surplus $PS = Q_0 P_0 - \\int_0^{Q_0} P_S(Q)\\,dQ$; (c) Consumer's Surplus $CS = \\int_0^{Q_0} P_D(Q)\\,dQ - Q_0 P_0$.",
+          "solution": [
+            "<strong>(a) Equilibrium:</strong> $50 - 2Q^2 = 2 + Q^2 \\implies 3Q^2 = 48 \\implies Q^2 = 16 \\implies \\mathbf{Q_0 = 4}$. Then $\\mathbf{P_0 = 2 + 16 = 18}$, so $Q_0 P_0 = 4 \\times 18 = 72$.",
+            "<strong>(b) Producer's Surplus:</strong> $\\int_0^4 (2+Q^2)dQ = \\left[2Q + \\frac{Q^3}{3}\\right]_0^4 = 8 + \\frac{64}{3} = \\frac{88}{3}$. Thus $PS = 72 - \\frac{88}{3} = \\mathbf{\\frac{128}{3} \\approx 42.667}$.",
+            "<strong>(c) Consumer's Surplus:</strong> $\\int_0^4 (50-2Q^2)dQ = \\left[50Q - \\frac{2Q^3}{3}\\right]_0^4 = 200 - \\frac{128}{3} = \\frac{472}{3}$. Thus $CS = \\frac{472}{3} - 72 = \\mathbf{\\frac{256}{3} \\approx 85.333}$."
+          ],
+          "rubric": [
+            "Correct equilibrium $Q_0 = 4$ and $P_0 = 18$ ($Q_0 P_0 = 72$) (1 mark)",
+            "Correct antiderivative and evaluation $\\int_0^4 P_S\\,dQ = \\frac{88}{3}$ (1 mark)",
+            "Correct Producer's Surplus $PS = \\frac{128}{3} \\approx 42.667$ (1 mark)",
+            "Correct antiderivative and evaluation $\\int_0^4 P_D\\,dQ = \\frac{472}{3}$ (1 mark)",
+            "Correct Consumer's Surplus $CS = \\frac{256}{3} \\approx 85.333$ (1 mark)"
+          ]
+        },
+        {
+          "title": "Essay 3 (Ch 6 — 5 Marks): Leap Year Date Counting — Ordinary vs. Commercial Interest",
+          "prompt": "A person invested $12,000$ SAR at $9\\%$ simple interest annually from <strong>January 10, 2024</strong> to <strong>September 18, 2024</strong>.<br>(a) Determine whether 2024 is a leap year and count the exact number of days $n$.<br>(b) Find the <strong>Ordinary interest ($I_o$)</strong> and total amount $S_o$.<br>(c) Find the <strong>Commercial interest ($I_c$)</strong> and total amount $S_c$. (Round to 3 decimal places.)",
+          "solution": [
+            "<strong>(a) Leap Year &amp; Days:</strong> $2024 \\div 4 = 506$ (no remainder) &rarr; <strong>Leap Year</strong> (Feb = 29 days).<br>$n = (31-10) + 29 + 31 + 30 + 31 + 30 + 31 + 31 + 18 = 21 + 29 + 31 + 30 + 31 + 30 + 31 + 31 + 18 = \\mathbf{252\\text{ days}}$.",
+            "<strong>(b) Ordinary Interest ($\\div 366$):</strong> $I_o = 12000 \\times 0.09 \\times \\frac{252}{366} = \\mathbf{743.607\\text{ SAR}}$; $S_o = \\mathbf{12,743.607\\text{ SAR}}$.",
+            "<strong>(c) Commercial Interest ($\\div 360$):</strong> $I_c = 12000 \\times 0.09 \\times \\frac{252}{360} = \\mathbf{756.000\\text{ SAR}}$; $S_c = \\mathbf{12,756.000\\text{ SAR}}$."
+          ],
+          "rubric": [
+            "Identified 2024 as leap year (Feb = 29 days) (1 mark)",
+            "Correct day count $n = 252$ days (1 mark)",
+            "Correct Ordinary interest $I_o = 743.607$ SAR using $\\div 366$ (1 mark)",
+            "Correct Commercial interest $I_c = 756$ SAR using $\\div 360$ (1 mark)",
+            "Correct total amounts $S_o = 12,743.607$ SAR and $S_c = 12,756$ SAR (1 mark)"
+          ]
+        },
+        {
+          "title": "Essay 4 (Ch 6 — 5 Marks): Compound Interest — Rate Mismatch vs. Non-Annual Compounding",
+          "prompt": "An investor evaluates two compound interest offers for $10,000$ SAR:<br><strong>Offer A:</strong> $4\\%$ semi-annually, with <em>interest added every year</em>, for $4$ years.<br><strong>Offer B:</strong> $12\\%$ annually, with <em>interest added every 3 months</em>, for $3$ years.<br>Find the total amount $S$ and compound interest $I$ for both offers (3 d.p.), and state which earns more interest.",
+          "solution": [
+            "<strong>Offer A (Mismatch Rule):</strong> Convert rate to annual: $r = 4\\% \\times 2 = 8\\%$. Added yearly ($m=1$, $t=4$).<br>$S_A = 10000(1+0.08)^4 = \\mathbf{13,604.890\\text{ SAR}}$; $I_A = \\mathbf{3,604.890\\text{ SAR}}$.",
+            "<strong>Offer B (Quarterly $m=4$):</strong> $\\frac{r}{m} = \\frac{12\\%}{4} = 3\\%$, $tm = 3 \\times 4 = 12$.<br>$S_B = 10000(1+0.03)^{12} = \\mathbf{14,257.609\\text{ SAR}}$; $I_B = \\mathbf{4,257.609\\text{ SAR}}$.",
+            "<strong>Conclusion:</strong> Offer B earns more interest by $652.719$ SAR."
+          ],
+          "rubric": [
+            "Converted Offer A rate to $r = 8\\%$ annual (1 mark)",
+            "Correct Offer A $S_A = 13,604.890$ SAR &amp; $I_A = 3,604.890$ SAR (1 mark)",
+            "Identified Offer B $m = 4$, $r/m = 3\\%$, $tm = 12$ (1 mark)",
+            "Correct Offer B $S_B = 14,257.609$ SAR &amp; $I_B = 4,257.609$ SAR (1 mark)",
+            "Correct comparison concluding Offer B earns more (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Mock Final Exam B",
+      "totalMarks": 40,
+      "mcqMarksEach": 1,
+      "timerMinutes": 90,
+      "part1Title": "Part 1: 20 Multiple Choice Questions (20 Marks — 1 Mark Each)",
+      "part1Subtitle": "7 questions from Chapter 4, 6 from Chapter 5, 7 from Chapter 6. Zero graphs, zero definitions, zero demand elasticity.",
+      "part2Title": "Part 2: 4 Essay / Free-Response Questions (20 Marks — 5 Marks Each)",
+      "part2Subtitle": "Solve each question on paper first showing every step, then expand the model solution and check off each earned mark.",
+      "mcqs": [
+        {
+          "ch": "ch4",
+          "q": "Find $\\frac{dy}{dx}$ for $y = \\frac{2x}{x + 3}$.",
+          "options": [
+            "$\\frac{6}{(x+3)^2}$",
+            "$\\frac{4x+6}{(x+3)^2}$",
+            "$\\frac{-6}{(x+3)^2}$",
+            "$\\frac{2}{(x+3)^2}$"
+          ],
+          "ans": 0,
+          "exp": "$y' = \\frac{2(x+3) - 2x(1)}{(x+3)^2} = \\frac{6}{(x+3)^2}$."
+        },
+        {
+          "ch": "ch4",
+          "q": "Find $\\frac{dy}{dx}$ for $y = \\frac{10}{(5x^2 - 4)^2}$.",
+          "options": [
+            "$\\frac{-200x}{(5x^2-4)^3}$",
+            "$\\frac{-20}{(5x^2-4)^3}$",
+            "$\\frac{200x}{(5x^2-4)^3}$",
+            "$\\frac{-100x}{(5x^2-4)^3}$"
+          ],
+          "ans": 0,
+          "exp": "$y = 10(5x^2-4)^{-2} \\implies y' = -20(5x^2-4)^{-3}(10x) = \\frac{-200x}{(5x^2-4)^3}$. (Book Q 4/7)"
+        },
+        {
+          "ch": "ch4",
+          "q": "Find $\\frac{dy}{dx}$ for $y = 3e^{10x}$.",
+          "options": [
+            "$30e^{10x}$",
+            "$3e^{10x}$",
+            "$10e^{10x}$",
+            "$30x e^{10x}$"
+          ],
+          "ans": 0,
+          "exp": "$y' = 3 \\cdot 10 e^{10x} = 30e^{10x}$."
+        },
+        {
+          "ch": "ch4",
+          "q": "If $2x^2 + y^2 = 10xy$, what is $\\frac{dy}{dx}$?",
+          "options": [
+            "$\\frac{5y - 2x}{y - 5x}$",
+            "$\\frac{2x - 5y}{y - 5x}$",
+            "$\\frac{10y + 4x}{2y + 10x}$",
+            "$\\frac{4x}{10 - 2y}$"
+          ],
+          "ans": 0,
+          "exp": "$4x + 2yy' = 10y + 10xy' \\implies y'(2y-10x) = 10y-4x \\implies y' = \\frac{5y-2x}{y-5x}$. (Book Q 4/8-1)"
+        },
+        {
+          "ch": "ch4",
+          "q": "For $y = x^2 - 8x - 1$, the turning point is a:",
+          "options": [
+            "Minimum at $(4, -17)$",
+            "Maximum at $(4, -17)$",
+            "Minimum at $(-4, 47)$",
+            "Maximum at $(4, 17)$"
+          ],
+          "ans": 0,
+          "exp": "$y' = 2x-8=0 \\implies x=4$. $y'' = 2 > 0$ (Min). $y(4) = 16-32-1 = -17$."
+        },
+        {
+          "ch": "ch4",
+          "q": "If $P = 200 - 4Q$ and $TC = 50 + 98Q$, find the quantity $Q$ that maximizes profit.",
+          "options": [
+            "$12.75$",
+            "$25$",
+            "$12.25$",
+            "$15$"
+          ],
+          "ans": 0,
+          "exp": "$\\pi = 200Q - 4Q^2 - 50 - 98Q = 102Q - 4Q^2 - 50$. $\\pi' = 102 - 8Q = 0 \\implies Q = 12.75$. (Book p. 145)"
+        },
+        {
+          "ch": "ch4",
+          "q": "If $C(Y) = 60 + 0.8Y - 0.06Y^2$, what is $MPC$ at $Y = 1$?",
+          "options": [
+            "$0.68$",
+            "$0.32$",
+            "$0.74$",
+            "$0.80$"
+          ],
+          "ans": 0,
+          "exp": "$MPC = 0.8 - 0.12Y$. At $Y=1$: $MPC = 0.8 - 0.12 = 0.68$."
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int (20x^4 - 30x^2 + 10x - 15)\\,dx$.",
+          "options": [
+            "$4x^5 - 10x^3 + 5x^2 - 15x + c$",
+            "$4x^5 - 15x^3 + 5x^2 - 15x + c$",
+            "$80x^3 - 60x + 10 + c$",
+            "$5x^5 - 10x^3 + 5x^2 - 15x + c$"
+          ],
+          "ans": 0,
+          "exp": "$\\frac{20}{5}x^5 - \\frac{30}{3}x^3 + \\frac{10}{2}x^2 - 15x + c = 4x^5 - 10x^3 + 5x^2 - 15x + c$. (Book Q 5/1-2)"
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int \\sqrt[5]{3 - x}\\,dx$.",
+          "options": [
+            "$-\\frac{5}{6}\\sqrt[5]{(3-x)^6} + c$",
+            "$\\frac{5}{6}\\sqrt[5]{(3-x)^6} + c$",
+            "$-\\frac{6}{5}\\sqrt[5]{(3-x)^6} + c$",
+            "$-\\frac{1}{6}(3-x)^6 + c$"
+          ],
+          "ans": 0,
+          "exp": "$\\int (3-x)^{1/5}dx = \\frac{1}{(-1)(6/5)}(3-x)^{6/5}+c = -\\frac{5}{6}\\sqrt[5]{(3-x)^6}+c$."
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int \\frac{32x}{16x^2 - 9}\\,dx$.",
+          "options": [
+            "$\\ln|16x^2 - 9| + c$",
+            "$2\\ln|16x^2 - 9| + c$",
+            "$\\frac{1}{2}\\ln|16x^2 - 9| + c$",
+            "$32\\ln|16x^2-9| + c$"
+          ],
+          "ans": 0,
+          "exp": "Numerator $32x = (16x^2-9)'$, so $\\ln|16x^2 - 9| + c$."
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int_0^7 (9x + 10)\\,dx$.",
+          "options": [
+            "$290.5$",
+            "$220.5$",
+            "$511$",
+            "$155.5$"
+          ],
+          "ans": 0,
+          "exp": "$\\left[\\frac{9}{2}x^2 + 10x\\right]_0^7 = 4.5(49) + 70 = 220.5 + 70 = 290.5$. (Book Q 5/1-20)"
+        },
+        {
+          "ch": "ch5",
+          "q": "Evaluate $\\int_0^5 e^x\\,dx$.",
+          "options": [
+            "$e^5 - 1$",
+            "$e^5$",
+            "$5e^5$",
+            "$e^5 + 1$"
+          ],
+          "ans": 0,
+          "exp": "$[e^x]_0^5 = e^5 - e^0 = e^5 - 1$. (Don't forget $e^0 = 1$, NOT $0$! Book Q 5/1-18)"
+        },
+        {
+          "ch": "ch5",
+          "q": "If $MC = 0.15Q^2 - 0.8Q + 52$ and $TC(10) = 100$, find fixed cost $c$.",
+          "options": [
+            "$-430$",
+            "$530$",
+            "$430$",
+            "$-330$"
+          ],
+          "ans": 0,
+          "exp": "$TC = 0.05Q^3 - 0.4Q^2 + 52Q + c$. At $Q=10$: $50 - 40 + 520 + c = 530 + c = 100 \\implies c = -430$. (Book Q 5/5)"
+        },
+        {
+          "ch": "ch6",
+          "q": "Find the total amount of $8,500$ SAR at $12\\%$ simple interest annually for $6$ years.",
+          "options": [
+            "$14,620$ SAR",
+            "$6,120$ SAR",
+            "$14,000$ SAR",
+            "$16,777.515$ SAR"
+          ],
+          "ans": 0,
+          "exp": "$I = 8500(0.12)(6) = 6120$, $S = 8500 + 6120 = 14,620$ SAR. (Book Q 6/1-2)"
+        },
+        {
+          "ch": "ch6",
+          "q": "Find simple interest on $9,000$ SAR at $6\\%$ annually for $4.5$ months.",
+          "options": [
+            "$202.5$ SAR",
+            "$243$ SAR",
+            "$2,430$ SAR",
+            "$180$ SAR"
+          ],
+          "ans": 0,
+          "exp": "$I = 9000 \\times 0.06 \\times \\frac{4.5}{12} = 202.5$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find the <strong>commercial</strong> interest on $15,000$ SAR at $5\\%$ annually from Jan 7, 2017 to Aug 25, 2017 ($n = 230$ days).",
+          "options": [
+            "$479.167$ SAR",
+            "$472.603$ SAR",
+            "$471.311$ SAR",
+            "$500.000$ SAR"
+          ],
+          "ans": 0,
+          "exp": "$I_c = 15000 \\times 0.05 \\times \\frac{230}{360} = 479.167$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find the total amount of $6,000$ SAR at $2\\%$ simple interest <strong>monthly</strong> for $5.5$ years.",
+          "options": [
+            "$13,920$ SAR",
+            "$7,920$ SAR",
+            "$6,660$ SAR",
+            "$12,600$ SAR"
+          ],
+          "ans": 0,
+          "exp": "Annual $r = 2\\% \\times 12 = 24\\%$. $S = 6000(1 + 0.24 \\times 5.5) = 6000(2.32) = 13,920$ SAR. (Book Q 6/24)"
+        },
+        {
+          "ch": "ch6",
+          "q": "Find the compound interest $I$ on $3,000$ SAR at $2\\%$ quarterly, <strong>added every year</strong>, for $5.5$ years.",
+          "options": [
+            "$1,580.912$ SAR",
+            "$4,580.912$ SAR",
+            "$1,320.000$ SAR",
+            "$1,637.934$ SAR"
+          ],
+          "ans": 0,
+          "exp": "Mismatch rule: $r = 2\\% \\times 4 = 8\\%$ annual. $S = 3000(1.08)^{5.5} = 4580.912 \\implies I = 1,580.912$ SAR."
+        },
+        {
+          "ch": "ch6",
+          "q": "Find total amount $S$ of $3,000$ SAR at $5\\%$ compound interest annually, added every 6 months, for $4$ years.",
+          "options": [
+            "$3,655.209$ SAR",
+            "$3,646.519$ SAR",
+            "$655.209$ SAR",
+            "$3,600.000$ SAR"
+          ],
+          "ans": 0,
+          "exp": "$m=2 \\implies r/m = 2.5\\%$, $tm=8$. $S = 3000(1.025)^8 = 3,655.209$ SAR. (Book Q 6/32)"
+        },
+        {
+          "ch": "ch6",
+          "q": "Find compound interest $I$ on $5,000$ SAR at $12\\%$ annually, added every month, for $2.5$ years.",
+          "options": [
+            "$1,739.245$ SAR",
+            "$6,739.245$ SAR",
+            "$1,500.000$ SAR",
+            "$1,638.012$ SAR"
+          ],
+          "ans": 0,
+          "exp": "$m=12 \\implies r/m = 1\\%$, $tm = 2.5 \\times 12 = 30$. $S = 5000(1.01)^{30} = 6739.245 \\implies I = 1,739.245$ SAR. (Book Q 6/8-3)"
+        }
+      ],
+      "essays": [
+        {
+          "title": "Essay 1 (Ch 4 — 5 Marks): Turning Points (Max/Min) & Inflection Point of a Cubic",
+          "prompt": "Consider the function $y = 2x^3 - 3x^2 - 36x + 15$.<br>(a) Find $y'$ and $y''$.<br>(b) Find all turning points, classify each as maximum or minimum using the 2nd derivative test, and find their $y$-values.<br>(c) Find the coordinates $(x, y)$ of the inflection point.",
+          "solution": [
+            "<strong>(a)</strong> $y' = 6x^2 - 6x - 36$; $y'' = 12x - 6$.",
+            "<strong>(b) Turning Points:</strong> $6(x^2 - x - 6) = 6(x - 3)(x + 2) = 0 \\implies x = 3$ and $x = -2$.<br>• At $x = 3$: $y''(3) = 30 > 0 \\implies$ <strong>Minimum</strong>; $y(3) = 54 - 27 - 108 + 15 = -66 \\implies (3, -66)$.<br>• At $x = -2$: $y''(-2) = -30 < 0 \\implies$ <strong>Maximum</strong>; $y(-2) = -16 - 12 + 72 + 15 = 59 \\implies (-2, 59)$.",
+            "<strong>(c) Inflection Point:</strong> $y'' = 12x - 6 = 0 \\implies x = 0.5$. $y(0.5) = 2(0.125) - 3(0.25) - 36(0.5) + 15 = 0.25 - 0.75 - 18 + 15 = -3.5 \\implies \\mathbf{(0.5, -3.5)}$."
+          ],
+          "rubric": [
+            "Correct $y' = 6x^2 - 6x - 36$ and $y'' = 12x - 6$ (1 mark)",
+            "Correct critical values $x = 3$ and $x = -2$ (1 mark)",
+            "Correct Minimum classification &amp; value $(3, -66)$ (1 mark)",
+            "Correct Maximum classification &amp; value $(-2, 59)$ (1 mark)",
+            "Correct Inflection point $(0.5, -3.5)$ (1 mark)"
+          ]
+        },
+        {
+          "title": "Essay 2 (Ch 5 — 5 Marks): Operating Hours Definite Integral of Marginal Cost",
+          "prompt": "A factory's marginal cost as a function of operating hours $Q$ is given by:<br>$$MC = 0.8Q^3 + 0.3Q^2 + 6Q + 12$$<br>(a) Find the total cost incurred during the <strong>first 10 hours</strong> of operation.<br>(b) Find the total cost incurred during the <strong>5th hour</strong> of operation.",
+          "solution": [
+            "<strong>Antiderivative:</strong> $F(Q) = \\int (0.8Q^3 + 0.3Q^2 + 6Q + 12)\\,dQ = 0.2Q^4 + 0.1Q^3 + 3Q^2 + 12Q$.",
+            "<strong>(a) First 10 hours ($\\int_0^{10}$):</strong> $F(10) - F(0) = 0.2(10000) + 0.1(1000) + 3(100) + 12(10) = 2000 + 100 + 300 + 120 = \\mathbf{2,520\\text{ SAR}}$.",
+            "<strong>(b) 5th hour ($\\int_4^5$):</strong><br>$F(5) = 0.2(625) + 0.1(125) + 3(25) + 12(5) = 125 + 12.5 + 75 + 60 = 272.5$.<br>$F(4) = 0.2(256) + 0.1(64) + 3(16) + 12(4) = 51.2 + 6.4 + 48 + 48 = 153.6$.<br>Cost during 5th hour $= 272.5 - 153.6 = \\mathbf{118.9\\text{ SAR}}$."
+          ],
+          "rubric": [
+            "Correct antiderivative $F(Q) = 0.2Q^4 + 0.1Q^3 + 3Q^2 + 12Q$ (1 mark)",
+            "Correct setup $\\int_0^{10} MC\\,dQ$ and value $2,520$ SAR (1 mark)",
+            "Correct limits for 5th hour: $\\int_4^5 MC\\,dQ$ (1 mark)",
+            "Correct evaluation $F(5) = 272.5$ and $F(4) = 153.6$ (1 mark)",
+            "Correct final subtraction $118.9$ SAR (1 mark)"
+          ]
+        },
+        {
+          "title": "Essay 3 (Ch 6 — 5 Marks): Sum of Several Deposits (Rate Conversion + Commercial Interest)",
+          "prompt": "A person deposited three amounts in a bank paying simple interest at <strong>$3\\%$ semi-annually</strong>:<br>• $2,000$ SAR for $180$ days<br>• $3,000$ SAR for $240$ days<br>• $4,000$ SAR for $300$ days<br>Find the total <strong>commercial interest</strong> $I_c$ and the total amount $S$ at the end of the period.",
+          "solution": [
+            "<strong>Convert Rate to Annual:</strong> $r = 3\\% \\times 2 = 6\\%$ annually.",
+            "<strong>Individual Commercial Interests ($\\div 360$):</strong><br>• $I_1 = 2000 \\times 0.06 \\times \\frac{180}{360} = 60$ SAR<br>• $I_2 = 3000 \\times 0.06 \\times \\frac{240}{360} = 120$ SAR<br>• $I_3 = 4000 \\times 0.06 \\times \\frac{300}{360} = 200$ SAR",
+            "<strong>Total Interest:</strong> $I_c = 60 + 120 + 200 = \\mathbf{380\\text{ SAR}}$.",
+            "<strong>Total Principal &amp; Amount:</strong> $\\sum P = 2000 + 3000 + 4000 = 9,000$ SAR; $S = 9000 + 380 = \\mathbf{9,380\\text{ SAR}}$."
+          ],
+          "rubric": [
+            "Converted rate $3\\%$ semi-annual $\\to 6\\%$ annual (1 mark)",
+            "Correct $I_1 = 60$ and $I_2 = 120$ using $\\div 360$ (1 mark)",
+            "Correct $I_3 = 200$ using $\\div 360$ (1 mark)",
+            "Correct total commercial interest $I_c = 380$ SAR (1 mark)",
+            "Correct total amount $S = 9,380$ SAR (1 mark)"
+          ]
+        },
+        {
+          "title": "Essay 4 (Ch 6 — 5 Marks): Non-Annual (Every 4 Months) & Fractional-Year Mismatch Compound Interest",
+          "prompt": "Calculate the total amount $S$ and compound interest $I$ (to 3 d.p.) for both cases:<br>(a) $6,000$ SAR borrowed at $9\\%$ annually, <em>interest added every 4 months</em>, for $5$ years.<br>(b) $5,000$ SAR deposited at $3\\%$ quarterly, <em>interest added every year</em>, for $4.5$ years.",
+          "solution": [
+            "<strong>(a) Every 4 months ($m = 3$):</strong> $\\frac{r}{m} = \\frac{9\\%}{3} = 3\\%$, $tm = 5 \\times 3 = 15$.<br>$S = 6000(1+0.03)^{15} = \\mathbf{9,347.804\\text{ SAR}}$; $I = 9347.804 - 6000 = \\mathbf{3,347.804\\text{ SAR}}$.",
+            "<strong>(b) Mismatch Rule (added yearly):</strong> Convert rate: $r = 3\\% \\times 4 = 12\\%$ annually, $t = 4.5$.<br>$S = 5000(1+0.12)^{4.5} = \\mathbf{8,326.282\\text{ SAR}}$; $I = 8326.282 - 5000 = \\mathbf{3,326.282\\text{ SAR}}$."
+          ],
+          "rubric": [
+            "Part (a): Correct $m = 3$, $r/m = 3\\%$, $tm = 15$ (1 mark)",
+            "Part (a): Correct $S = 9,347.804$ SAR &amp; $I = 3,347.804$ SAR (1 mark)",
+            "Part (b): Converted $3\\%$ quarterly $\\to 12\\%$ annual (1 mark)",
+            "Part (b): Correct $S = 8,326.282$ SAR (1 mark)",
+            "Part (b): Correct $I = 3,326.282$ SAR (1 mark)"
+          ]
+        }
+      ]
+    }
+  ]
+}

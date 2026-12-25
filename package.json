@@ -1,0 +1,10 @@
+{
+  "name": "study-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static Study Hub with shared engine, ready-to-use content blocks, and separate HTML page per course.",
+  "scripts": {
+    "validate": "node .agents/skills/add-course/scripts/validate-hub.mjs"
+  }
+}

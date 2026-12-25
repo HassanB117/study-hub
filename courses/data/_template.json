@@ -1,0 +1,162 @@
+{
+  "id": "course-slug-term-year",
+  "title": "Course Name — Exam Mastery Guide",
+  "code": "COURSE 101",
+  "badge": "101",
+  "term": "Fall",
+  "year": 2026,
+  "createdAt": "2026-12-25",
+  "subtitle": "Chapters 1–4 · Midterm / Final Guide",
+  "features": {
+    "math": false,
+    "arabic": false,
+    "timerMinutes": 90
+  },
+  "parts": [
+    { "id": "A", "label": "Part A · Foundations", "accent": "a" }
+  ],
+  "overview": {
+    "tabLabel": "Overview",
+    "tabPill": "Blueprint",
+    "hero": {
+      "title": "Exam Blueprint",
+      "subtitle": "Summary of what is covered and how the exam is graded.",
+      "stats": [
+        { "num": "40 Marks", "label": "Exam Total" },
+        { "num": "20 MCQs", "label": "Section 1" }
+      ],
+      "excluded": ["❌ Example Excluded Topic"]
+    },
+    "sections": [
+      {
+        "title": "✅ Mastery Checklist",
+        "blocks": [
+          {
+            "type": "checklist",
+            "title": "Topic Readiness Tracker",
+            "groups": [
+              {
+                "id": "ch1",
+                "label": "Chapter 1",
+                "accent": "a",
+                "items": [
+                  { "id": "c1_1", "text": "Core definition and key distinction" }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "part": "A",
+      "accent": "a",
+      "shortTitle": "Introductory Topic",
+      "title": "Chapter 1: Introductory Topic",
+      "subtitle": "One-sentence summary of what this chapter covers.",
+      "meta": "1 section",
+      "sections": [
+        {
+          "title": "1. Core Concept",
+          "badge": "Core Concept",
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Definition",
+              "body": "Clear, concise definition directly aligned to the slides."
+            },
+            {
+              "type": "compare",
+              "columns": 2,
+              "cards": [
+                { "title": "Option A", "accent": "a", "items": ["Key feature 1", "Key feature 2"] },
+                { "title": "Option B", "accent": "b", "items": ["Key feature 1", "Key feature 2"] }
+              ]
+            },
+            {
+              "type": "trap",
+              "body": "Common misconception or exam trick to watch out for."
+            },
+            {
+              "type": "table",
+              "headers": ["Dimension", "Concept A", "Concept B"],
+              "rows": [
+                ["Purpose", "Value A", "Value B"]
+              ]
+            },
+            {
+              "type": "pills",
+              "title": "Key Checklist Items",
+              "items": ["1. Item One", "2. Item Two", "3. Item Three"]
+            },
+            {
+              "type": "example",
+              "badge": "Worked Example",
+              "accent": "a",
+              "title": "Step-by-step sample problem",
+              "steps": ["Step 1...", "Step 2..."]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc1",
+      "ch": "ch1",
+      "tag": "Definition",
+      "front": "Question on the front of the card?",
+      "back": "Direct answer on the back.",
+      "tip": "Optional quick exam tip."
+    }
+  ],
+  "mcqConfig": {
+    "title": "MCQ Practice Bank",
+    "subtitle": "Instant feedback and step-by-step explanations.",
+    "pointsPerQuestion": 1,
+    "quickMockCount": 0,
+    "shuffleOptions": true
+  },
+  "mcqs": [
+    {
+      "id": "q1",
+      "ch": "ch1",
+      "tag": "Core",
+      "q": "Sample multiple-choice question?",
+      "options": ["Correct answer", "Distractor 1", "Distractor 2", "Distractor 3"],
+      "ans": 0,
+      "exp": "Why the correct answer is right."
+    }
+  ],
+  "essays": [
+    {
+      "id": "e1",
+      "ch": "ch1",
+      "type": "Scenario",
+      "scenario": "Brief realistic exam scenario.",
+      "prompt": "Explain three actions to take.",
+      "points": [
+        "First full-mark point.",
+        "Second full-mark point.",
+        "Third full-mark point."
+      ]
+    }
+  ],
+  "cram": {
+    "title": "Night-Before 1-Page Cram Sheet",
+    "cards": [
+      {
+        "title": "⚡ Top Must-Know Facts",
+        "blocks": [
+          { "type": "callout", "variant": "info", "items": ["Key fact 1", "Key fact 2"] }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "courses": [
+    {
+      "id": "bus-comm-final",
+      "title": "Business Communication & Research Methods",
+      "code": "BUS COMM",
+      "term": "Fall",
+      "year": 2026,
+      "createdAt": "2026-12-25",
+      "file": "./courses/bus-comm-final.html",
+      "accent": "a",
+      "examLabel": "Final · 35 Marks",
+      "subtitle": "Chapters 6–13 · 40 MCQs (20 pts) + 5 Essays (15 pts)",
+      "tags": [
+        "Business Comm",
+        "Research Methods",
+        "Ch 6–13"
+      ],
+      "modes": [
+        "Notes",
+        "56 Flashcards",
+        "64 MCQs + 40-Q Mock",
+        "16 Essays",
+        "Cram"
+      ],
+      "counts": {
+        "chapters": 8,
+        "flashcards": 56,
+        "mcqs": 64
+      }
+    },
+    {
+      "id": "math101-final",
+      "title": "Math 101 Final Exam Mastery",
+      "code": "MATH 101",
+      "term": "Fall",
+      "year": 2026,
+      "createdAt": "2026-12-24",
+      "file": "./courses/math101-final.html",
+      "accent": "b",
+      "examLabel": "Final · 40 Marks",
+      "subtitle": "IAU Principles of Mathematics for Business Administration · Chapters 4, 5 & 6",
+      "tags": [
+        "Differentiation",
+        "Integration",
+        "Financial Math",
+        "KaTeX"
+      ],
+      "modes": [
+        "Overview & Formulas",
+        "Notes + Calc",
+        "36 Drills + 17 Exercises",
+        "2 Timed Mock Exams"
+      ],
+      "counts": {
+        "checklist": 18,
+        "chapters": 3,
+        "mcqs": 36
+      }
+    }
+  ]
+}

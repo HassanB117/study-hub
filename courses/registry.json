@@ -48,13 +48,16 @@
       ],
       "modes": [
         "Overview & Formulas",
-        "Notes + Calc",
+        "Step-by-Step Notes + Calc",
+        "30 Flashcards",
         "36 Drills + 17 Exercises",
-        "2 Timed Mock Exams"
+        "2 Timed Mock Exams",
+        "Sunday Cram"
       ],
       "counts": {
         "checklist": 18,
         "chapters": 3,
+        "flashcards": 30,
         "mcqs": 36
       }
     }

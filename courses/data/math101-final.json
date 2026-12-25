@@ -45,6 +45,60 @@
     },
     "sections": [
       {
+        "title": "🧭 Big Picture: How Chapters 4, 5 & 6 Fit Together",
+        "card": true,
+        "subtitle": "Forget the dry textbook wording — here is the entire exam in plain English so you immediately know <strong>which chapter and tool</strong> a question is asking for:",
+        "blocks": [
+          {
+            "type": "compare",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "📘 Ch 4: Differentiation (Going Forward)",
+                "accent": "a",
+                "body": "<strong>Plain meaning:</strong> How fast something changes (slope / cost of 1 extra unit).",
+                "items": [
+                  "<strong>Total → Marginal:</strong> $TR \\to MR$, $TC \\to MC$, $C \\to MPC$",
+                  "<strong>Peaks & Valleys:</strong> Set $y' = 0$ to find Max or Min",
+                  "<strong>Smile / Frown Test:</strong> $y'' < 0$ = ☹️ Max, $y'' > 0$ = 😊 Min"
+                ]
+              },
+              {
+                "title": "📗 Ch 5: Integration (Exact Reverse!)",
+                "accent": "b",
+                "body": "<strong>Plain meaning:</strong> Undoing a derivative to rebuild a Total, or finding area between two points.",
+                "items": [
+                  "<strong>Marginal → Total:</strong> $MR \\to TR$, $MC \\to TC$, $MPC \\to C$",
+                  "<strong>Definite $\\int_A^B$:</strong> Plug TOP bound minus BOTTOM bound",
+                  "<strong>Surpluses:</strong> Set $P_D = P_S$, then compare area to $Q_0 P_0$"
+                ]
+              },
+              {
+                "title": "📙 Ch 6: Financial Math (No Calculus!)",
+                "accent": "c",
+                "body": "<strong>Plain meaning:</strong> Pure money & interest calculations — just watch the time & rate wording.",
+                "items": [
+                  "<strong>Simple Interest:</strong> $I = P\\cdot r\\cdot t$ (always convert $r$ to annual!)",
+                  "<strong>IAU Book Flip:</strong> Commercial $\\div 360$ · Ordinary $\\div 365/366$",
+                  "<strong>Compound Interest:</strong> $S = P(1+r)^t$ or $P(1+\\frac{r}{m})^{tm}$"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "success",
+            "title": "🗓️ Your 48-Hour Game Plan for Sunday's Exam (Use the ✏️ Board Button!)",
+            "items": [
+              "<strong>Step 1 (Understand, don't memorize):</strong> Open <strong>Study Notes</strong> and read Ch 4 → Ch 5 → Ch 6 slowly. Click <strong>✏️ Board</strong> in the top bar so you can work every example side-by-side before opening the solution.",
+              "<strong>Step 2 (Speed-lock the rules):</strong> Flip through all <strong>30 Flashcards</strong> until you can spot which rule to use in under 3 seconds.",
+              "<strong>Step 3 (Drill & Fix):</strong> Finish the <strong>36 Practice MCQs</strong> and click <em>Missed Questions Only</em> until zero remain.",
+              "<strong>Step 4 (Simulate Sunday):</strong> Take <strong>Mock Final Exam A</strong> with the 90-min timer (Saturday), review any mistakes, then crush <strong>Mock Final Exam B</strong> before bed. Skim the <strong>Sunday Cram Sheet</strong> on exam morning!"
+            ]
+          }
+        ]
+      },
+      {
         "blocks": [
           {
             "type": "checklist",
@@ -449,17 +503,118 @@
       "accent": "a",
       "shortTitle": "Differentiation & Business Apps",
       "title": "Chapter 4: Differentiation & Business Applications",
-      "subtitle": "The 9 differentiation rules, turning points, inflection points, revenue, cost, profit, breakeven, and consumption.",
+      "subtitle": "Plain-English guide to rewriting roots/fractions, picking the right differentiation rule instantly, Max/Min without graphing, and solving every 5-mark business essay.",
       "excluded": "Excluded: Demand Elasticity (pp. 148–149, Q 4/29–4/30) · No Graphs · No Definitions",
-      "meta": "Book pp. 121–148 · 3 sections",
+      "meta": "Book pp. 121–148 · 4 step-by-step lessons",
       "sections": [
         {
-          "title": "1. The 9 Differentiation Rules (Book pp. 121–129) + Implicit Note",
+          "title": "0. Before You Differentiate: What a Derivative Is + 4 Algebra Rewrites",
+          "badge": "Start Here",
+          "badgeAccent": "success",
+          "blocks": [
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "💡 What IS a Derivative ($y'$ or $\\frac{dy}{dx}$) in Plain English?",
+              "body": "A derivative is simply the <strong>rate of change</strong> (how much $y$ jumps when $x$ increases by 1). In business, anytime you see the word <strong>Marginal</strong> ($MR, MC, MPC$), it literally just means <em>take the derivative!</em>"
+            },
+            {
+              "type": "trap",
+              "title": "Why Most Students Get Stuck Before Starting:",
+              "body": "The Power Rule ONLY works on clean powers like $kx^n$. Whenever you see a <strong>square root</strong> or an <strong>$x$ in the bottom of a fraction</strong>, ALWAYS rewrite it as a clean power FIRST — don't try to differentiate roots directly!"
+            },
+            {
+              "type": "table",
+              "headers": [
+                "What You See in the Question",
+                "Rewrite Trick (Plain English)",
+                "Clean Power Form Ready to Differentiate"
+              ],
+              "rows": [
+                [
+                  "$\\sqrt{x}$",
+                  "Square root = power $\\frac{1}{2}$",
+                  "$x^{1/2}$"
+                ],
+                [
+                  "$\\sqrt[n]{x^m}$ (e.g. $\\sqrt{x^3}$, $\\sqrt[5]{x^2}$)",
+                  "<strong>Inside power on TOP</strong>, root number on BOTTOM",
+                  "$\\sqrt{x^3} = x^{3/2}$ · $\\sqrt[5]{x^2} = x^{2/5}$"
+                ],
+                [
+                  "$\\frac{5}{x^3}$",
+                  "Move $x$ upstairs and <strong>flip the power's sign</strong> to minus",
+                  "$5x^{-3}$ (Notice: the $5$ stays on top!)"
+                ],
+                [
+                  "$\\frac{6}{\\sqrt{x^3}}$",
+                  "Do BOTH: turn root into $x^{3/2}$, then move upstairs with a minus",
+                  "$6x^{-3/2}$"
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Slow-Motion Walkthrough",
+              "accent": "a",
+              "title": "Watch the Rewrite Trick in Action: Differentiate $y = \\frac{6}{\\sqrt{x^3}}$",
+              "steps": [
+                "<strong>Rewrite the root:</strong> $\\sqrt{x^3}$ means $x^{3/2}$, so $y = \\frac{6}{x^{3/2}}$.",
+                "<strong>Move $x$ upstairs:</strong> flip the exponent sign to negative → $y = 6x^{-3/2}$.",
+                "<strong>Apply Power Rule (multiply front by power, subtract 1 from power):</strong><br>• Front number: $6 \\times \\left(-\\frac{3}{2}\\right) = -9$.<br>• New power: $-\\frac{3}{2} - 1 = -\\frac{3}{2} - \\frac{2}{2} = -\\frac{5}{2}$.<br>So $y' = -9x^{-5/2}$.",
+                "<strong>Rewrite nicely (if MCQ uses roots):</strong> Negative power sends $x$ back downstairs → $y' = -\\frac{9}{x^{5/2}} = \\mathbf{-\\frac{9}{\\sqrt{x^5}}}$."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "1. Which Differentiation Rule Do I Pick? (All Rules in Plain English)",
           "badge": "Core Rules",
           "blocks": [
             {
-              "type": "text",
-              "body": "Master rewriting roots and fractions as powers FIRST: $\\sqrt{x} = x^{1/2}$, $\\sqrt[n]{x^m} = x^{m/n}$, $\\frac{1}{x^n} = x^{-n}$, $\\frac{1}{\\sqrt{x^3}} = x^{-3/2}$."
+              "type": "table",
+              "headers": [
+                "When the Question Looks Like...",
+                "Pick This Rule",
+                "Plain-English Action"
+              ],
+              "rows": [
+                [
+                  "Plain number like $9$ or $-12$",
+                  "<strong>Constant Rule</strong>",
+                  "Turns into <strong>$0$</strong> (disappears!)"
+                ],
+                [
+                  "Terms added/subtracted: $4x^3 - 5x + 7$",
+                  "<strong>Power Rule</strong>",
+                  "Bring power down & multiply, then subtract $1$ from power: $(kx^n)' = knx^{n-1}$"
+                ],
+                [
+                  "Two $x$-expressions <strong>multiplied</strong>: $(10x^2+2x)(5x-1)$ or $xe^x$",
+                  "<strong>Product Rule</strong>",
+                  "<strong>(First)' × Second + First × (Second)'</strong>"
+                ],
+                [
+                  "One $x$-expression <strong>divided</strong> by another: $\\frac{x-2}{3x+5}$",
+                  "<strong>Quotient Rule</strong>",
+                  "$\\frac{\\text{(Top)}'\\cdot\\text{Bot} \\;\\mathbf{-}\\; \\text{Top}\\cdot\\text{(Bot)}'}{\\text{(Bot)}^2}$ — <em>watch the MINUS!</em>"
+                ],
+                [
+                  "A whole bracket raised to a power: $(4x^3 + 15x^2 - 10)^3$",
+                  "<strong>Chain Rule</strong>",
+                  "Differentiate the <strong>outside power</strong> (keep inside untouched), then <strong>× derivative of inside</strong>"
+                ],
+                [
+                  "$e$ raised to a power: $e^{x^2 + 3x}$",
+                  "<strong>Exponential Rule</strong>",
+                  "<strong>Copy-paste $e^{\\text{same}}$</strong>, then <strong>× derivative of the exponent</strong>"
+                ],
+                [
+                  "$\\log(\\text{something})$ (Book means $\\ln$!)",
+                  "<strong>Logarithmic Rule</strong>",
+                  "Fraction: <strong>Derivative of inside on TOP, original inside on BOTTOM</strong> → $\\frac{f'(x)}{f(x)}$"
+                ]
+              ]
             },
             {
               "type": "grid",
@@ -468,159 +623,260 @@
                 {
                   "type": "callout",
                   "variant": "formula",
-                  "title": "Power, Multiple & Polynomial",
-                  "body": "• $(k)' = 0$ &nbsp;|&nbsp; $(x)' = 1$ &nbsp;|&nbsp; $(kx^n)' = k n x^{n-1}$<br><em>Ex: $y = \\frac{6}{\\sqrt{x^3}} = 6x^{-3/2} \\implies y' = -9x^{-5/2} = -\\frac{9}{\\sqrt{x^5}}$</em>"
+                  "title": "Product Rule — Step Pattern",
+                  "body": "$(f_1 \\cdot f_2)' = f_1' f_2 + f_1 f_2'$<br><strong>How to never mess up:</strong> Write 4 little pieces on scratch paper first: $f_1$, $f_1'$, $f_2$, $f_2'$. Then criss-cross and <strong>ADD</strong>."
                 },
                 {
                   "type": "callout",
                   "variant": "formula",
-                  "title": "Product Rule",
-                  "body": "$(f_1 \\cdot f_2)' = f_1' \\cdot f_2 + f_1 \\cdot f_2'$<br><em>Ex: $y = xe^x \\implies y' = (1)e^x + x(e^x) = e^x(1+x)$</em>"
+                  "title": "Quotient Rule — Step Pattern",
+                  "body": "$\\left(\\frac{\\text{Top}}{\\text{Bot}}\\right)' = \\frac{\\text{Top}'\\cdot\\text{Bot} - \\text{Top}\\cdot\\text{Bot}'}{(\\text{Bot})^2}$<br><strong>Order matters!</strong> ALWAYS start with <strong>Top' × Bot</strong> first because there is a minus sign in the middle."
                 },
                 {
                   "type": "callout",
                   "variant": "formula",
-                  "title": "Quotient Rule (Watch the minus sign!)",
-                  "body": "$\\left(\\frac{f_1}{f_2}\\right)' = \\frac{f_1' \\cdot f_2 - f_1 \\cdot f_2'}{(f_2)^2}$<br><em>Ex: $y = \\frac{x-2}{3x+5} \\implies y' = \\frac{1(3x+5) - (x-2)(3)}{(3x+5)^2} = \\frac{11}{(3x+5)^2}$</em>"
+                  "title": "Chain Rule — \"Peel the Onion\"",
+                  "body": "$\\frac{d}{dx}[\\text{inside}]^n = n[\\text{inside}]^{n-1} \\cdot (\\text{inside})'$<br><strong>Think of two layers:</strong> Layer 1 = drop $n$ in front & make power $n-1$ (don't touch the inside!). Layer 2 = multiply by derivative of the inside."
                 },
                 {
                   "type": "callout",
                   "variant": "formula",
-                  "title": "Chain Rule (Power outside × derivative inside)",
-                  "body": "$\\frac{d}{dx}[f(x)]^n = n[f(x)]^{n-1} \\cdot f'(x)$<br><em>Ex: $y = \\frac{6}{(2x^2+x-3)^2} \\implies y' = \\frac{-12(4x+1)}{(2x^2+x-3)^3}$</em>"
-                },
-                {
-                  "type": "callout",
-                  "variant": "formula",
-                  "title": "Exponential Rule",
-                  "body": "$\\frac{d}{dx}(e^{f(x)}) = e^{f(x)} \\cdot f'(x)$<br><em>Ex: $y = e^{6x^4 - 12x^2 - x} \\implies y' = e^{6x^4 - 12x^2 - x}(24x^3 - 24x - 1)$</em>"
-                },
-                {
-                  "type": "callout",
-                  "variant": "formula",
-                  "title": "Logarithmic Rule (Book writes log for ln)",
-                  "body": "$\\frac{d}{dx}\\log(f(x)) = \\frac{f'(x)}{f(x)}$<br><em>Shortcut: $\\log\\left(\\frac{1}{u}\\right) = -\\log(u) \\implies \\frac{d}{dx}\\log\\left(\\frac{1}{2x+5}\\right) = -\\frac{2}{2x+5}$</em>"
+                  "title": "Exponential & Log Shortcuts",
+                  "body": "• $(e^{f(x)})' = e^{f(x)} \\cdot f'(x)$ — <em>the exponent NEVER drops by 1!</em><br>• $(\\log(f(x)))' = \\frac{f'(x)}{f(x)}$<br>• <strong>Pro Shortcut:</strong> $\\log\\left(\\frac{1}{u}\\right) = -\\log(u) \\implies \\text{deriv} = -\\frac{u'}{u}$ (no Quotient Rule needed!)"
                 }
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Quotient Rule",
+              "accent": "a",
+              "title": "Step-by-Step: Differentiate $y = \\frac{x - 2}{3x + 5}$",
+              "steps": [
+                "<strong>Label Top & Bottom:</strong> $\\text{Top} = x - 2$ (so $\\text{Top}' = 1$). $\\text{Bot} = 3x + 5$ (so $\\text{Bot}' = 3$).",
+                "<strong>Plug into $\\frac{\\text{Top}'\\cdot\\text{Bot} - \\text{Top}\\cdot\\text{Bot}'}{\\text{Bot}^2}$:</strong> $\\displaystyle y' = \\frac{(1)(3x + 5) - (x - 2)(3)}{(3x + 5)^2}$.",
+                "<strong>Expand numerator CAREFULLY with the minus sign:</strong> $(3x + 5) - (3x - 6) = 3x + 5 - 3x + 6 = 11$.",
+                "<strong>Final answer:</strong> $\\displaystyle y' = \\mathbf{\\frac{11}{(3x + 5)^2}}$ <em>(never bother expanding the denominator!).</em>"
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Chain Rule + Fraction",
+              "accent": "a",
+              "title": "Step-by-Step: Differentiate $y = \\frac{6}{(2x^2 + x - 3)^2}$",
+              "intro": "Instead of messy Quotient Rule, move the bracket upstairs with a negative power and use Chain Rule!",
+              "steps": [
+                "<strong>Rewrite upstairs:</strong> $y = 6(2x^2 + x - 3)^{-2}$.",
+                "<strong>Outside layer:</strong> multiply $6 \\times (-2) = -12$, subtract 1 from $-2$ to get $-3$ (leave inside untouched): $-12(2x^2 + x - 3)^{-3}$.",
+                "<strong>Inside layer:</strong> derivative of $(2x^2 + x - 3)$ is $(4x + 1)$.",
+                "<strong>Multiply together & move negative power back down:</strong> $\\displaystyle y' = -12(2x^2 + x - 3)^{-3}(4x + 1) = \\mathbf{\\frac{-12(4x + 1)}{(2x^2 + x - 3)^3}}$."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Product + e^x",
+              "accent": "a",
+              "title": "Step-by-Step: Differentiate $y = x e^x$ (Book p. 128 & Q 4/8-2)",
+              "steps": [
+                "<strong>Spot the shape:</strong> $x$ is multiplied by $e^x$ → two $x$-pieces multiplied → <strong>Product Rule</strong>!",
+                "<strong>4 pieces:</strong> $f_1 = x \\Rightarrow f_1' = 1$; $f_2 = e^x \\Rightarrow f_2' = e^x$.",
+                "<strong>Plug in $f_1'f_2 + f_1f_2'$:</strong> $y' = (1)(e^x) + (x)(e^x) = e^x + xe^x$.",
+                "<strong>Factor out $e^x$:</strong> $y' = \\mathbf{e^x(1 + x)}$."
               ]
             },
             {
               "type": "example",
               "badge": "Q 4/8-1 Bonus",
               "accent": "a",
-              "title": "Implicit Differentiation — $2x^2 + y^2 = 10xy$",
-              "intro": "Appears in Exercise <strong>Q 4/8(1)</strong> on Book p. 151. Differentiate every term with respect to $x$, multiplying by $y'$ whenever you differentiate $y$:",
+              "title": "Implicit Differentiation Made Easy — $2x^2 + y^2 = 10xy$",
+              "intro": "When $y$ is tangled inside the equation instead of isolated as $y = \\dots$, differentiate EVERY term normally — just follow ONE rule: <strong>every time you differentiate a $y$, tack on $\\cdot y'$!</strong>",
               "steps": [
-                "Differentiate both sides: $4x + 2y \\cdot y' = 10(1\\cdot y + x\\cdot y') = 10y + 10x y'$.",
-                "Move all $y'$ terms to one side: $2y y' - 10x y' = 10y - 4x$.",
-                "Factor $y'$: $y'(2y - 10x) = 10y - 4x$.",
-                "Divide: $\\displaystyle y' = \\frac{10y - 4x}{2y - 10x} = \\frac{5y - 2x}{y - 5x}$."
+                "<strong>Left side:</strong> $(2x^2)' = 4x$. For $y^2$, power rule gives $2y$, then tack on $y'$ → $2y\\cdot y'$. Left side = $4x + 2yy'$.",
+                "<strong>Right side ($10xy$ is a Product of $10x$ and $y$!):</strong> $(10x)'(y) + (10x)(y)' = 10y + 10x\\cdot y'$.",
+                "<strong>Group all $y'$ terms on the left, normal terms on the right:</strong> $2yy' - 10xy' = 10y - 4x$.",
+                "<strong>Factor out $y'$ and divide:</strong> $y'(2y - 10x) = 10y - 4x \\implies y' = \\frac{10y - 4x}{2y - 10x} = \\mathbf{\\frac{5y - 2x}{y - 5x}}$ (divided top & bottom by 2)."
               ]
             }
           ]
         },
         {
-          "title": "2. Higher Derivatives, Max/Min Turning Points & Inflection Points (pp. 130–137)",
+          "title": "2. Max/Min Turning Points & Inflection Points — The Smile / Frown Trick",
           "badge": "Exam Favorite",
           "blocks": [
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "💡 Why Does Setting $y' = 0$ Find Max & Min? (Zero Memorization Needed!)",
+              "body": "Picture walking over a hill and down into a valley. Going uphill, slope $y' > 0$. Going downhill, slope $y' < 0$. At the <strong>exact top of a hill (Maximum)</strong> or <strong>exact bottom of a valley (Minimum)</strong>, the ground is completely flat — so <strong>slope $y' = 0$!</strong>"
+            },
             {
               "type": "compare",
               "columns": 2,
               "cards": [
                 {
-                  "title": "Max / Min Algebraic Recipe (NO Graphing!)",
+                  "title": "☹️ vs 😊 The Smile / Frown Test (2nd Derivative)",
                   "accent": "a",
+                  "body": "Once you solve $y' = 0$ to find critical $x$-values, plug each $x$ into $y''$:",
                   "items": [
-                    "Find $y' = \\frac{dy}{dx}$ and solve $y' = 0$ for critical $x$-values.",
-                    "Find $y''$ and plug in each $x$: $y''(x) < 0 \\implies$ <strong>Maximum</strong>; $y''(x) > 0 \\implies$ <strong>Minimum</strong>.",
-                    "Plug $x$ into the <strong>original</strong> $y = f(x)$ to find the max/min value."
+                    "<strong>$y''(x) < 0$ (Negative = Sad Frown ☹️):</strong> Curve arches downward like a hill peak → <strong>MAXIMUM!</strong>",
+                    "<strong>$y''(x) > 0$ (Positive = Happy Smile 😊):</strong> Curve opens upward like a bowl valley → <strong>MINIMUM!</strong>",
+                    "<strong>Step 3:</strong> Plug that $x$ back into the <strong>ORIGINAL $y$</strong> to get the Max/Min value!"
                   ]
                 },
                 {
-                  "title": "Inflection Point Recipe",
+                  "title": "🔄 Inflection Point (Where Smile Turns to Frown)",
                   "accent": "b",
+                  "body": "The exact tipping point where curvature flips from smiling to frowning:",
                   "items": [
-                    "Find $y'$, then find $y''$.",
-                    "Set $y'' = 0$ and solve for $x$.",
-                    "Verify $y''' \\neq 0$ (automatic for any cubic $ax^3+bx^2+cx+d$).",
-                    "Plug $x$ into the <strong>original</strong> $y = f(x)$ to write $(x, y)$."
+                    "<strong>Step 1:</strong> Find $y'$, then differentiate again to get $y''$.",
+                    "<strong>Step 2:</strong> Set <strong>$y'' = 0$</strong> and solve for $x$.",
+                    "<strong>Step 3:</strong> Plug that $x$ into the <strong>ORIGINAL $y$</strong> to get $y$.",
+                    "<strong>Step 4:</strong> Write the final coordinates as <strong>$(x, y)$</strong>."
                   ]
                 }
               ]
             },
             {
+              "type": "trap",
+              "title": "The #1 Turning Point Mistake:",
+              "body": "After finding $x$, students accidentally plug $x$ into $y'$ or $y''$ to find the $y$-value! <strong>ALWAYS plug $x$ into the ORIGINAL equation $y = f(x)$</strong> to get the height / profit / inflection coordinate."
+            },
+            {
               "type": "example",
               "badge": "Book p. 134",
               "accent": "a",
-              "title": "Cubic Turning Points — $y = 2x^3 + 3x^2 - 36x - 80$",
+              "title": "Slow-Motion Cubic Turning Points — $y = 2x^3 + 3x^2 - 36x - 80$",
               "steps": [
-                "$y' = 6x^2 + 6x - 36 = 0 \\implies 6(x - 2)(x + 3) = 0 \\implies x = 2,\\; x = -3$.",
-                "$y'' = 12x + 6$.",
-                "At $x = 2$: $y''(2) = 30 > 0 \\implies$ <strong>Minimum</strong> at $x = 2$, $y(2) = -124$.",
-                "At $x = -3$: $y''(-3) = -30 < 0 \\implies$ <strong>Maximum</strong> at $x = -3$, $y(-3) = 1$.",
-                "<em>Bonus Inflection Point:</em> $y'' = 12x + 6 = 0 \\implies x = -0.5$, $y(-0.5) = -61.5$."
+                "<strong>Find $y'$ and set $= 0$:</strong> $y' = 6x^2 + 6x - 36 = 0$.",
+                "<strong>Make numbers tiny first!</strong> Divide every term by $6$: $x^2 + x - 6 = 0$.",
+                "<strong>Factor (two numbers that multiply to $-6$ and add to $+1$):</strong> $+3$ and $-2$! So $(x - 2)(x + 3) = 0 \\implies \\mathbf{x = 2}$ and $\\mathbf{x = -3}$.",
+                "<strong>Find $y''$ for the Smile/Frown test:</strong> $y'' = 12x + 6$.",
+                "<strong>Test $x = 2$:</strong> $y''(2) = 12(2) + 6 = +30 > 0$ (😊 Smile!) → <strong>Minimum</strong>. Plug $x=2$ into original $y$: $y(2) = 2(8) + 3(4) - 36(2) - 80 = 16 + 12 - 72 - 80 = \\mathbf{-124}$.",
+                "<strong>Test $x = -3$:</strong> $y''(-3) = 12(-3) + 6 = -30 < 0$ (☹️ Frown!) → <strong>Maximum</strong>. Plug $x=-3$ into original $y$: $y(-3) = 2(-27) + 3(9) - 36(-3) - 80 = -54 + 27 + 108 - 80 = \\mathbf{1}$.",
+                "<strong>Bonus Inflection Point:</strong> Set $y'' = 0 \\implies 12x + 6 = 0 \\implies x = -0.5$. Original $y(-0.5) = -61.5 \\implies (-0.5, -61.5)$."
               ]
             },
             {
               "type": "example",
               "badge": "Book p. 137",
               "accent": "a",
-              "title": "Inflection Point — $y = 4x^3 - 36x^2 + 7x + 30$",
+              "title": "Step-by-Step Inflection Point — $y = 4x^3 - 36x^2 + 7x + 30$",
               "steps": [
-                "$y' = 12x^2 - 72x + 7$, then $y'' = 24x - 72$.",
-                "Set $y'' = 0 \\implies 24x = 72 \\implies x = 3$.",
-                "Plug into original $y$: $y(3) = 4(27) - 36(9) + 7(3) + 30 = -165$.",
-                "Inflection point: <strong>$(3, -165)$</strong>."
+                "<strong>1st derivative:</strong> $y' = 12x^2 - 72x + 7$.",
+                "<strong>2nd derivative:</strong> $y'' = 24x - 72$.",
+                "<strong>Set $y'' = 0$:</strong> $24x - 72 = 0 \\implies 24x = 72 \\implies x = 3$. (Check $y''' = 24 \\neq 0$ ✓)",
+                "<strong>Plug $x = 3$ into ORIGINAL $y$:</strong> $y(3) = 4(3^3) - 36(3^2) + 7(3) + 30 = 108 - 324 + 21 + 30 = -165$.",
+                "<strong>Answer:</strong> Inflection point is <strong>$(3, -165)$</strong>."
               ]
             }
           ]
         },
         {
-          "title": "3. Business Applications: Revenue, Cost, Profit, Breakeven & Consumption (pp. 137–148)",
+          "title": "3. Business Applications: The 5-Mark Essay Playbook (Revenue, Cost, Profit & MPC)",
           "badge": "5-Mark Essay",
           "badgeAccent": "success",
           "blocks": [
             {
-              "type": "callout",
-              "variant": "success",
-              "title": "High-Probability 5-Mark Essay Pattern",
-              "body": "Questions like Q 4/14, Q 4/15, Q 4/22, Q 4/23 give you $TR$ and $TC$ (or demand $P(Q)$ and $TC$) and ask for: (a) $MR, MC, \\pi, \\pi'$, (b) $Q$ to maximize $TR$ and $\\pi$, (c) $Q$ to minimize $TC$, (d) Breakeven $Q$."
+              "type": "table",
+              "headers": [
+                "Symbol",
+                "Plain-English Meaning",
+                "Formula to Know"
+              ],
+              "rows": [
+                [
+                  "$TR$",
+                  "Total Revenue (all money coming in from sales)",
+                  "If given price $P(Q)$: <strong>$TR = Q \\cdot P(Q)$</strong>"
+                ],
+                [
+                  "$MR$",
+                  "Marginal Revenue (extra revenue from selling 1 more unit)",
+                  "$MR = TR'$ (derivative of $TR$)"
+                ],
+                [
+                  "$TC$ & $AC$",
+                  "Total Cost & Average Cost per unit",
+                  "If given unit variable cost $VC$ & fixed cost $k$: <strong>$TC = Q \\cdot VC + k$</strong> · $AC = \\frac{TC}{Q}$"
+                ],
+                [
+                  "$MC$",
+                  "Marginal Cost (extra cost of making 1 more unit)",
+                  "$MC = TC'$ (derivative of $TC$)"
+                ],
+                [
+                  "$\\pi$ & $\\pi'$",
+                  "Total Profit & Marginal Profit",
+                  "<strong>$\\pi = TR - (TC)$</strong> · $\\pi' = MR - MC$"
+                ],
+                [
+                  "$MPC$ & $MPS$",
+                  "Fraction of next 1 SAR of income spent vs. saved",
+                  "$MPC = C'(Y)$ · <strong>$MPS = 1 - MPC$</strong> (always add up to $1$!)"
+                ]
+              ]
+            },
+            {
+              "type": "flow",
+              "title": "The 4 Questions Almost Every Ch 4 Essay Asks (In Order!)",
+              "steps": [
+                {
+                  "title": "1. Maximize Revenue $TR$",
+                  "body": "Set <strong>$MR = 0$</strong>, solve for $Q$. Verify $TR'' < 0$ (☹️ Max)."
+                },
+                {
+                  "title": "2. Maximize Profit $\\pi$",
+                  "body": "Set <strong>$\\pi' = 0$</strong> (same as $MR = MC$), solve for $Q$. Verify $\\pi'' < 0$ (☹️ Max), then plug $Q$ into $\\pi$."
+                },
+                {
+                  "title": "3. Minimize Cost $TC$",
+                  "body": "Set <strong>$MC = 0$</strong>, solve for $Q$. Verify $TC'' > 0$ (😊 Min)."
+                },
+                {
+                  "title": "4. Breakeven Quantity",
+                  "body": "Zero profit! Set <strong>$\\pi = 0$</strong> (same as $TR = TC$) and solve the quadratic for $Q$."
+                }
+              ]
+            },
+            {
+              "type": "trap",
+              "title": "Always Wrap TC in Parentheses!",
+              "body": "When computing $\\pi = TR - TC$, write $TR - (\\text{all of } TC)$ so the minus sign flips EVERY sign inside $TC$! Forgetting parentheses flips $+32$ or $-8Q$ and breaks every later step."
             },
             {
               "type": "example",
-              "badge": "Book Q 4/14",
+              "badge": "Full 5-Mark Essay · Q 4/14",
               "accent": "a",
-              "title": "Full 5-Mark Essay Style — $TR = -10Q^2 + 40Q$, $TC = 6Q^2 - 8Q + 32$",
+              "title": "Walkthrough: $TR = -10Q^2 + 40Q$ and $TC = 6Q^2 - 8Q + 32$",
               "steps": [
-                "<strong>Find $MR, MC, \\pi, \\pi'$:</strong> $MR = -20Q + 40$; $MC = 12Q - 8$; $\\pi = TR - TC = -16Q^2 + 48Q - 32$; $\\pi' = -32Q + 48$.",
-                "<strong>Maximize $TR$:</strong> Set $MR = 0 \\implies Q = 2$ ($TR'' = -20 < 0$, max $TR = 40$).",
-                "<strong>Maximize Profit $\\pi$:</strong> Set $\\pi' = 0 \\implies Q = 1.5$ ($\\pi'' = -32 < 0$, max profit $\\pi(1.5) = 4$ SAR).",
-                "<strong>Minimize $TC$:</strong> Set $MC = 0 \\implies Q = \\frac{2}{3}$ ($TC'' = 12 > 0$).",
-                "<strong>Breakeven ($\\pi = 0$):</strong> $-16Q^2 + 48Q - 32 = 0 \\implies (Q - 1)(Q - 2) = 0 \\implies Q = 1$ and $Q = 2$."
+                "<strong>(a) Marginals & Profit:</strong><br>• $MR = TR' = -20Q + 40$<br>• $MC = TC' = 12Q - 8$<br>• $\\pi = (-10Q^2 + 40Q) - (6Q^2 - 8Q + 32) = -10Q^2 + 40Q - 6Q^2 + 8Q - 32 = \\mathbf{-16Q^2 + 48Q - 32}$<br>• $\\pi' = -32Q + 48$ <em>(Quick check: $MR - MC = (-20Q+40) - (12Q-8) = -32Q+48$ ✓ Matches!)</em>",
+                "<strong>(b) Maximize $TR$:</strong> Set $MR = 0 \\implies -20Q + 40 = 0 \\implies 20Q = 40 \\implies \\mathbf{Q = 2}$. Check $TR'' = -20 < 0$ (☹️ Max ✓). Max $TR = -10(4) + 40(2) = 40$.",
+                "<strong>(c) Maximize Profit $\\pi$:</strong> Set $\\pi' = 0 \\implies -32Q + 48 = 0 \\implies Q = \\frac{48}{32} = \\mathbf{1.5}$. Check $\\pi'' = -32 < 0$ (☹️ Max ✓). Plug into original $\\pi$: $\\pi(1.5) = -16(2.25) + 48(1.5) - 32 = -36 + 72 - 32 = \\mathbf{4\\text{ SAR}}$.",
+                "<strong>(d) Minimize $TC$:</strong> Set $MC = 0 \\implies 12Q - 8 = 0 \\implies Q = \\frac{8}{12} = \\mathbf{\\frac{2}{3}}$. Check $TC'' = +12 > 0$ (😊 Min ✓).",
+                "<strong>(e) Breakeven ($\\pi = 0$):</strong> $-16Q^2 + 48Q - 32 = 0$. Divide EVERYTHING by $-16$ to make it tiny: $Q^2 - 3Q + 2 = 0 \\implies (Q - 1)(Q - 2) = 0 \\implies \\mathbf{Q = 1}$ and $\\mathbf{Q = 2}$."
               ]
             },
             {
               "type": "example",
               "badge": "Book p. 142",
               "accent": "a",
-              "title": "Exponential Variable Cost — $VC = e^{Q-4}$, Fixed Cost $k = 700$",
-              "intro": "Find Average Cost $AC$ and Marginal Cost $MC$ at $Q = 10$.",
+              "title": "Exponential Variable Cost — $VC = e^{Q-4}$, Fixed Cost $k = 700$ (Find $AC$ & $MC$ at $Q=10$)",
               "steps": [
-                "$TC = Q \\cdot VC + k = Q e^{Q-4} + 700$.",
-                "$AC = \\frac{TC}{Q} = e^{Q-4} + \\frac{700}{Q}$. At $Q = 10$: $AC = e^6 + 70 \\approx 473.429$ SAR.",
-                "Use Product Rule for $MC = TC'$: $MC = e^{Q-4}(1 + Q)$.",
-                "At $Q = 10$: $MC = 11 e^6 \\approx 4437.72$ SAR."
+                "<strong>Build Total Cost first:</strong> $VC$ is cost per ONE unit, so multiply by $Q$ and add fixed cost $k$: $TC = Q \\cdot e^{Q-4} + 700$.",
+                "<strong>Average Cost ($AC = TC \\div Q$):</strong> Divide both pieces by $Q$ → $AC = e^{Q-4} + \\frac{700}{Q}$. Plug $Q=10$: $AC = e^6 + 70 \\approx \\mathbf{473.429\\text{ SAR}}$.",
+                "<strong>Marginal Cost ($MC = TC'$):</strong> $Q \\cdot e^{Q-4}$ is a <strong>Product</strong> of $Q$ and $e^{Q-4}$! (And $700' = 0$.)<br>$MC = (1)e^{Q-4} + Q(e^{Q-4} \\cdot 1) = e^{Q-4}(1 + Q)$.",
+                "<strong>Plug $Q = 10$:</strong> $MC = e^6(1 + 10) = 11e^6 \\approx \\mathbf{4,437.72\\text{ SAR}}$."
               ]
             },
             {
               "type": "example",
               "badge": "Book p. 147",
               "accent": "a",
-              "title": "Consumption & Saving — $C(Y) = 30 + 0.4Y + 0.03Y^3$",
+              "title": "Consumption & Saving — $C(Y) = 30 + 0.4Y + 0.03Y^3$ (at $Y = 1$)",
               "steps": [
-                "$MPC = \\frac{dC}{dY} = 0.4 + 0.09Y^2$.",
-                "At $Y = 1$: $MPC = 0.49$.",
-                "$MPS = 1 - MPC = 1 - 0.49 = 0.51$.",
-                "<strong>Interpretation:</strong> For each additional 1 SAR of income (at $Y=1$), 49% is consumed and 51% is saved."
+                "<strong>Differentiate $C(Y)$ to get $MPC$:</strong> $30' = 0$, $(0.4Y)' = 0.4$, $(0.03Y^3)' = 0.09Y^2$ → $MPC = 0.4 + 0.09Y^2$.",
+                "<strong>Plug $Y = 1$:</strong> $MPC = 0.4 + 0.09(1)^2 = \\mathbf{0.49}$.",
+                "<strong>Find $MPS$:</strong> Because every riyal is either spent or saved, $MPS = 1 - MPC = 1 - 0.49 = \\mathbf{0.51}$.",
+                "<strong>Plain-English Meaning:</strong> At income $Y=1$, out of every extra 1 SAR earned, 49% (0.49 SAR) is spent and 51% (0.51 SAR) is saved."
               ]
             }
           ]
@@ -633,91 +889,222 @@
       "accent": "b",
       "shortTitle": "Integration & Business Apps",
       "title": "Chapter 5: Integration & Business Applications",
-      "subtitle": "All 7 indefinite integration rules, definite integrals, area to x-axis, and 6 business applications.",
-      "meta": "Book pp. 158–175 · 3 sections",
+      "subtitle": "Plain-English reverse-differentiation guide: how to spot which of the 7 integration rules to use in 2 seconds, definite integrals, operating hours, and surpluses.",
+      "meta": "Book pp. 158–175 · 4 step-by-step lessons",
       "sections": [
         {
-          "title": "1. The 7 Indefinite Integration Rules (Book pp. 158–163)",
-          "badge": "Core Rules",
+          "title": "0. What IS Integration? (Literally Differentiation Backwards!)",
+          "badge": "Start Here",
+          "badgeAccent": "success",
           "blocks": [
             {
-              "type": "trap",
-              "title": "Never Forget + c!",
-              "body": "Always add <strong>$+ c$</strong> on indefinite integrals, and rewrite radicals and denominators into negative/fractional exponents first."
-            },
-            {
-              "type": "grid",
+              "type": "compare",
               "columns": 2,
-              "items": [
+              "cards": [
                 {
-                  "type": "callout",
-                  "variant": "formula",
-                  "title": "Rule 1 & 2 — Constant & Power (n ≠ -1)",
-                  "body": "$\\int k\\,dx = kx + c$ &nbsp;|&nbsp; $\\int x^n\\,dx = \\frac{1}{n+1}x^{n+1} + c$<br><em>Ex: $\\int \\frac{1}{x^2}\\,dx = -\\frac{1}{x} + c$</em>"
+                  "title": "📘 Ch 4 Differentiation (Forward)",
+                  "accent": "a",
+                  "items": [
+                    "Step 1: Multiply by the old power",
+                    "Step 2: Subtract $1$ from the power",
+                    "Constants disappear into $0$"
+                  ]
                 },
                 {
-                  "type": "callout",
-                  "variant": "formula",
-                  "title": "Rule 3 — Linear Function to a Power (ax+b)^n",
-                  "body": "$\\int (ax+b)^n\\,dx = \\frac{1}{a(n+1)}(ax+b)^{n+1} + c$<br><em>Ex: $\\int \\sqrt{8x-2}\\,dx = \\frac{1}{12}\\sqrt{(8x-2)^3}+c$</em>"
-                },
-                {
-                  "type": "callout",
-                  "variant": "formula",
-                  "title": "Rule 4 — Bracket × Exact Derivative",
-                  "body": "$\\int [f(x)]^n f'(x)\\,dx = \\frac{1}{n+1}[f(x)]^{n+1} + c$<br><em>Ex: $\\int (7x^2-2)^3(14x)\\,dx = \\frac{1}{4}(7x^2-2)^4 + c$</em>"
-                },
-                {
-                  "type": "callout",
-                  "variant": "formula",
-                  "title": "Rule 5 & 7 — Log Form & Reciprocal",
-                  "body": "$\\int \\frac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + c$ &nbsp;|&nbsp; $\\int \\frac{k}{x}\\,dx = k\\ln|x| + c$<br><em>Ex: $\\int \\frac{32x}{16x^2-9}\\,dx = \\ln|16x^2-9| + c$</em>"
+                  "title": "📗 Ch 5 Integration (Exact Reverse!)",
+                  "accent": "b",
+                  "items": [
+                    "Step 1: <strong>Add $1$</strong> to the power",
+                    "Step 2: <strong>Divide</strong> by the new power",
+                    "Add <strong>$+ c$</strong> because an unknown constant might have vanished!"
+                  ]
                 }
               ]
             },
             {
               "type": "callout",
-              "variant": "formula",
-              "title": "Rule 6 — Exponential Function",
-              "body": "$\\int e^x\\,dx = e^x + c$ &nbsp;|&nbsp; $\\int e^{ax+b}\\,dx = \\frac{1}{a}e^{ax+b} + c$ &nbsp; <em>(Ex: $\\int e^{10x-40}\\,dx = \\frac{1}{10}e^{10x-40} + c$)</em>"
+              "variant": "success",
+              "title": "🛡️ The Ultimate 3-Second Exam Cheat Code: Check Every Integral by Differentiating!",
+              "body": "Finished an indefinite integral and not 100% sure? <strong>Differentiate your answer!</strong> If it turns right back into the expression inside the $\\int$, your answer is mathematically <strong>100% guaranteed correct</strong> — even on MCQs, you can literally differentiate the 4 choices to find the winner!"
             }
           ]
         },
         {
-          "title": "2. Definite Integration & Area Between Curve and x-Axis (pp. 163–167)",
+          "title": "1. Which of the 7 Integration Rules Do I Pick? (2-Second Pattern Matcher)",
+          "badge": "Core Rules",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "What the Integral Looks Like",
+                "Rule # & Name",
+                "Exact Formula + Plain-English Trick"
+              ],
+              "rows": [
+                [
+                  "Just a number: $\\int 12\\,dx$",
+                  "<strong>Rule 1 · Constant</strong>",
+                  "$12x + c$ — just glue an $x$ onto it!"
+                ],
+                [
+                  "Simple power $x^n$ ($n \\neq -1$): $\\int 4x^3\\,dx$ or $\\int \\frac{1}{x^2}\\,dx$",
+                  "<strong>Rule 2 · Power</strong>",
+                  "$\\frac{1}{n+1}x^{n+1} + c$ — rewrite roots/fractions FIRST, add 1 to power, divide by new power."
+                ],
+                [
+                  "<strong>ONLY</strong> $\\int \\frac{k}{x}\\,dx$ (power on bottom is $1$!)",
+                  "<strong>Rule 7 · Reciprocal</strong>",
+                  "$k\\ln|x| + c$ — because $n=-1$ would divide by $0$!"
+                ],
+                [
+                  "Linear bracket to a power: $\\int (8x+10)^4\\,dx$ or $\\int \\sqrt{5x-4}\\,dx$",
+                  "<strong>Rule 3 · Linear Power</strong>",
+                  "$\\frac{1}{\\mathbf{a}(n+1)}(ax+b)^{n+1} + c$ — same as Power Rule, just ALSO divide by the number $a$ in front of $x$!"
+                ],
+                [
+                  "Curved bracket ($x^2, x^3\\dots$) <strong>multiplied by its derivative</strong>: $\\int (5x^2-100)^3(10x)\\,dx$",
+                  "<strong>Rule 4 · Bracket × Deriv</strong>",
+                  "Check if the derivative of the inside is sitting outside! If YES, it gets absorbed: $\\frac{1}{n+1}[f(x)]^{n+1} + c$."
+                ],
+                [
+                  "Fraction where <strong>Top = Derivative of Bottom</strong>: $\\int \\frac{20x}{10x^2-500}\\,dx$",
+                  "<strong>Rule 5 · Log Form</strong>",
+                  "Derivative on top, original on bottom? Instant $\\mathbf{\\ln|\\text{bottom}| + c}$!"
+                ],
+                [
+                  "$e$ raised to a linear power: $\\int e^{10x-40}\\,dx$",
+                  "<strong>Rule 6 · Exponential</strong>",
+                  "Copy-paste $e^{ax+b}$, then <strong>divide by $a$</strong> → $\\frac{1}{a}e^{ax+b} + c$."
+                ]
+              ]
+            },
+            {
+              "type": "trap",
+              "title": "The #1 Integration Trap Pair: $\\frac{1}{x}$ vs. $\\frac{1}{x^2}$!",
+              "body": "• $\\int \\frac{1}{x}\\,dx = \\mathbf{\\ln|x| + c}$ (ONLY when the bottom is plain $x^1$!)<br>• $\\int \\frac{1}{x^2}\\,dx$ is <strong>NOT $\\ln|x^2|$</strong>! Rewrite as $\\int x^{-2}\\,dx = \\frac{x^{-1}}{-1} + c = \\mathbf{-\\frac{1}{x} + c}$!"
+            },
+            {
+              "type": "example",
+              "badge": "Rule 3 · Linear + Negative Power",
+              "accent": "b",
+              "title": "Step-by-Step: $\\int \\frac{1}{(4 - 7x)^3}\\,dx$",
+              "steps": [
+                "<strong>Move bracket upstairs:</strong> $\\int (4 - 7x)^{-3}\\,dx$.",
+                "<strong>Spot the shape:</strong> Inside is linear ($ax+b$ with $a = -7$ — don't miss the minus sign!) and power $n = -3$.",
+                "<strong>Add 1 to power:</strong> $-3 + 1 = -2$.",
+                "<strong>Divide by $a \\times (n+1) = (-7) \\times (-2) = +14$:</strong> $\\frac{1}{14}(4 - 7x)^{-2} + c$.",
+                "<strong>Move negative power back downstairs:</strong> $\\mathbf{\\frac{1}{14(4 - 7x)^2} + c}$. <em>(Check by differentiating: $\\frac{1}{14}(-2)(4-7x)^{-3}(-7) = (4-7x)^{-3}$ ✓!)</em>"
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Rule 4 vs Rule 5",
+              "accent": "b",
+              "title": "Spot the Difference in 2 Seconds: Bracket × Deriv vs. Log Form",
+              "steps": [
+                "<strong>Question A:</strong> $\\int (7x^2 - 2)^3 (14x)\\,dx$. Ask: what is the derivative of $(7x^2 - 2)$? It's $14x$ — sitting right outside! So $14x$ gets eaten, power $3$ bumps to $4$, divide by $4$ → $\\mathbf{\\frac{1}{4}(7x^2 - 2)^4 + c}$.",
+                "<strong>Question B:</strong> $\\int \\frac{32x}{16x^2 - 9}\\,dx$. Ask: what is the derivative of the bottom $(16x^2 - 9)$? It's $32x$ — sitting right on top! Instant Log Form → $\\mathbf{\\ln|16x^2 - 9| + c}$."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "2. Definite Integrals & Area to the x-Axis (Plug Top Minus Bottom)",
           "badge": "Definite",
           "blocks": [
             {
-              "type": "callout",
-              "variant": "formula",
-              "body": "$\\displaystyle \\int_A^B f(x)\\,dx = \\Big[F(x)\\Big]_A^B = F(B) - F(A)$ &nbsp; <em>(No $+c$! Plug upper bound $B$ minus lower bound $A$.)</em>",
-              "items": [
-                "If bounds are <strong>not given</strong> ('area between the curve and the $x$-axis'): set $y = 0$, solve for roots $A$ and $B$ ($A < B$), then compute $\\int_A^B y\\,dx$.",
-                "<strong>Book Sign Convention (p. 167):</strong> If the definite integral is negative, the book keeps the negative value and notes: <em>'A negative sign reflects that the curve lies below the $x$-axis.'</em>"
+              "type": "flow",
+              "title": "3-Step Definite Integral Recipe: $\\int_A^B f(x)\\,dx$",
+              "steps": [
+                {
+                  "title": "Step 1: Integrate (Drop $+c$!)",
+                  "body": "Find the antiderivative $F(x)$ using the exact same 7 rules — no $+c$ needed because $c - c = 0$."
+                },
+                {
+                  "title": "Step 2: Plug TOP, then BOTTOM",
+                  "body": "Compute $F(B)$ (top number) and $F(A)$ (bottom number) separately."
+                },
+                {
+                  "title": "Step 3: Subtract $F(B) - F(A)$",
+                  "body": "Wrap $F(A)$ in parentheses so you don't drop a minus sign!"
+                }
               ]
+            },
+            {
+              "type": "trap",
+              "title": "2 Classic Definite Integral Traps!",
+              "body": "1. <strong>$e^0 = 1$, NOT $0$!</strong> When evaluating $\\int_0^5 e^x\\,dx = [e^x]_0^5 = e^5 - e^0 = \\mathbf{e^5 - 1}$ (students constantly forget the $-1$!).<br>2. <strong>No numbers on the $\\int$ sign (\"Area between curve and $x$-axis\")?</strong> Set $y = 0$, solve for the two roots $A < B$, and those roots ARE your bounds!"
             },
             {
               "type": "example",
               "badge": "Book p. 166",
               "accent": "b",
-              "title": "Area between $y = -6x^2 + 12x$ and the $x$-axis",
+              "title": "Step-by-Step Area: Between $y = -6x^2 + 12x$ and the $x$-axis",
               "steps": [
-                "Find intercepts: $-6x^2 + 12x = 0 \\implies -6x(x - 2) = 0 \\implies x = 0,\\; x = 2$.",
-                "Integrate: $\\int_0^2 (-6x^2 + 12x)\\,dx = \\left[-2x^3 + 6x^2\\right]_0^2 = (-16 + 24) - 0 = \\mathbf{8}$."
+                "<strong>Step 1 (Find the missing bounds):</strong> Set $y = 0 \\implies -6x^2 + 12x = 0$. Factor out $-6x$: $-6x(x - 2) = 0 \\implies x = 0$ and $x = 2$.",
+                "<strong>Step 2 (Integrate from $0$ to $2$):</strong> $\\int_0^2 (-6x^2 + 12x)\\,dx = \\left[-\\frac{6}{3}x^3 + \\frac{12}{2}x^2\\right]_0^2 = \\left[-2x^3 + 6x^2\\right]_0^2$.",
+                "<strong>Step 3 (Top minus Bottom):</strong> $\\big(-2(2^3) + 6(2^2)\\big) - \\big(0\\big) = (-16 + 24) - 0 = \\mathbf{8}$.",
+                "<em>Book Sign Note (p. 167):</em> If an area integral gives a negative number, keep the negative sign and write: <em>'Negative sign reflects the curve lies below the $x$-axis.'</em>"
               ]
             }
           ]
         },
         {
-          "title": "3. All 6 Business Applications of Integration (Book pp. 168–175)",
+          "title": "3. All 6 Business Applications of Integration (How to Find c + Surpluses + Hours)",
           "badge": "5-Mark Essay",
           "badgeAccent": "success",
           "blocks": [
             {
-              "type": "callout",
-              "variant": "success",
-              "title": "🔥 High-Yield Essay Tip",
-              "body": "Two of the best 5-mark essay problems in Chapter 5 appear in the end-of-chapter exercises (Book pp. 173 &amp; 175): <strong>Producer's &amp; Consumer's Surplus (Q 5/3)</strong> and <strong>Consumption from MPC (Q 5/14)</strong>!"
+              "type": "table",
+              "headers": [
+                "Given Marginal",
+                "Integrate To Get...",
+                "How Do You Find the Constant $+ c$?"
+              ],
+              "rows": [
+                [
+                  "$MR$ (Marginal Revenue)",
+                  "$TR = \\int MR\\,dQ + c$",
+                  "<strong>Always $c = 0$!</strong> (If you sell $Q=0$ units, revenue is $0$.) Then demand $P(Q) = TR \\div Q$."
+                ],
+                [
+                  "$MC$ (Marginal Cost)",
+                  "$TC = \\int MC\\,dQ + c$",
+                  "<strong>$c =$ Fixed Cost!</strong> Plug the given cost point (e.g. $TC(10) = 2000$) and solve for $c$."
+                ],
+                [
+                  "$MPC$ (Marginal Propensity to Consume)",
+                  "$C(Y) = \\int MPC\\,dY + c$",
+                  "Plug the given consumption value (e.g. $C(0) = 20 \\implies c = 20$)."
+                ]
+              ]
+            },
+            {
+              "type": "compare",
+              "columns": 2,
+              "cards": [
+                {
+                  "title": "⏰ Operating Hours Trick (Visual Clock!)",
+                  "accent": "b",
+                  "body": "Think of a stopwatch starting at 0:",
+                  "items": [
+                    "Hour 1 runs from $0 \\to 1$, Hour 2 runs from $1 \\to 2$...",
+                    "<strong>\"During the 7th hour\"</strong> runs from $6 \\to 7$ → $\\mathbf{\\int_6^7 MC\\,dQ}$!",
+                    "<strong>\"During the 10th hour\"</strong> runs from $9 \\to 10$ → $\\mathbf{\\int_9^{10} MC\\,dQ}$!",
+                    "<strong>\"First 20 hours\"</strong> runs from $0 \\to 20$ → $\\mathbf{\\int_0^{20} MC\\,dQ}$!"
+                  ]
+                },
+                {
+                  "title": "⚖️ Consumer's vs. Producer's Surplus (Never Mix Them Up!)",
+                  "accent": "a",
+                  "body": "Step 1: Set $P_D = P_S$ to find equilibrium $(Q_0, P_0)$, then multiply $Q_0 P_0$ (total money paid).",
+                  "items": [
+                    "<strong>Consumer's Surplus ($CS$):</strong> Buyers were willing to pay MORE than $P_0$ → $\\mathbf{CS = \\int_0^{Q_0} P_D\\,dQ - Q_0 P_0}$",
+                    "<strong>Producer's Surplus ($PS$):</strong> Sellers were willing to accept LESS than $P_0$ → $\\mathbf{PS = Q_0 P_0 - \\int_0^{Q_0} P_S\\,dQ}$",
+                    "<strong>Sanity Check:</strong> Both $CS$ and $PS$ MUST be <strong>positive</strong>! Negative = you subtracted backwards!"
+                  ]
+                }
+              ]
             },
             {
               "type": "example",
@@ -725,9 +1112,9 @@
               "accent": "b",
               "title": "Total Revenue $TR$ & Demand $P(Q)$ from $MR = 600 - 12Q$",
               "steps": [
-                "$TR = \\int (600 - 12Q)\\,dQ = 600Q - 6Q^2 + c$.",
-                "Since $TR(0) = 0 \\implies c = 0$, so $TR = 600Q - 6Q^2$.",
-                "Demand function: $P(Q) = \\frac{TR}{Q} = \\mathbf{600 - 6Q}$."
+                "<strong>Integrate $MR$:</strong> $TR = \\int (600 - 12Q)\\,dQ = 600Q - \\frac{12}{2}Q^2 + c = 600Q - 6Q^2 + c$.",
+                "<strong>Set $c = 0$:</strong> When $Q = 0$, $TR = 0 \\implies c = 0$, so $TR = 600Q - 6Q^2$.",
+                "<strong>Get Demand $P(Q)$:</strong> Since $TR = Q \\cdot P(Q)$, just divide every term by $Q$: $P(Q) = \\frac{600Q - 6Q^2}{Q} = \\mathbf{600 - 6Q}$."
               ]
             },
             {
@@ -736,9 +1123,10 @@
               "accent": "b",
               "title": "Total Cost $TC$ from $MC = 0.18Q^2 - 0.6Q + 22$ with $TC(10) = 2000$",
               "steps": [
-                "$TC = \\int (0.18Q^2 - 0.6Q + 22)\\,dQ = 0.06Q^3 - 0.3Q^2 + 22Q + c$.",
-                "Plug $Q = 10$, $TC = 2000$: $2000 = 60 - 30 + 220 + c = 250 + c \\implies c = 1750$ SAR.",
-                "Final function: $\\mathbf{TC = 0.06Q^3 - 0.3Q^2 + 22Q + 1750}$."
+                "<strong>Integrate $MC$:</strong> $TC = \\frac{0.18}{3}Q^3 - \\frac{0.6}{2}Q^2 + 22Q + c = 0.06Q^3 - 0.3Q^2 + 22Q + c$.",
+                "<strong>Plug the clue ($Q = 10$ gives $TC = 2000$):</strong> $2000 = 0.06(1000) - 0.3(100) + 22(10) + c = 60 - 30 + 220 + c = 250 + c$.",
+                "<strong>Solve for fixed cost $c$:</strong> $c = 2000 - 250 = \\mathbf{1750\\text{ SAR}}$.",
+                "<strong>Final Cost Function:</strong> $\\mathbf{TC = 0.06Q^3 - 0.3Q^2 + 22Q + 1750}$."
               ]
             },
             {
@@ -747,21 +1135,21 @@
               "accent": "b",
               "title": "Operating Hours — $MC = 0.2Q^3 + 0.12Q^2 + 2Q + 10$ (First 20 hrs & 7th hr)",
               "steps": [
-                "Antiderivative: $F(Q) = 0.05Q^4 + 0.04Q^3 + Q^2 + 10Q$.",
-                "<strong>First 20 hours:</strong> $\\int_0^{20} MC\\,dQ = F(20) - F(0) = 8000 + 320 + 400 + 200 = \\mathbf{8,920\\text{ SAR}}$.",
-                "<strong>During the 7th hour ($\\int_6^7$):</strong> $F(7) - F(6) = 252.77 - 169.44 = \\mathbf{83.33\\text{ SAR}}$."
+                "<strong>Integrate ONCE and reuse $F(Q)$ for both parts!</strong><br>$F(Q) = \\frac{0.2}{4}Q^4 + \\frac{0.12}{3}Q^3 + \\frac{2}{2}Q^2 + 10Q = 0.05Q^4 + 0.04Q^3 + Q^2 + 10Q$.",
+                "<strong>Part (a) First 20 hours ($\\int_0^{20}$):</strong> $F(20) - F(0) = 0.05(160000) + 0.04(8000) + 400 + 200 = 8000 + 320 + 400 + 200 = \\mathbf{8,920\\text{ SAR}}$.",
+                "<strong>Part (b) During the 7th hour ($\\int_6^7$, NOT $\\int_0^7$!):</strong><br>• $F(7) = 0.05(2401) + 0.04(343) + 49 + 70 = 120.05 + 13.72 + 49 + 70 = 252.77$.<br>• $F(6) = 0.05(1296) + 0.04(216) + 36 + 60 = 64.80 + 8.64 + 36 + 60 = 169.44$.<br>• Subtract: $252.77 - 169.44 = \\mathbf{83.33\\text{ SAR}}$."
               ]
             },
             {
               "type": "example",
-              "badge": "App 4 · Q 5/3",
+              "badge": "App 4 · 5-Mark Essay · Q 5/3",
               "accent": "b",
               "title": "Producer's & Consumer's Surplus — $P_D = 35 - Q^2$, $P_S = 3 + Q^2$",
               "steps": [
-                "<strong>Equilibrium ($P_D = P_S$):</strong> $35 - Q^2 = 3 + Q^2 \\implies 2Q^2 = 32 \\implies Q_0 = 4$.",
-                "<strong>Equilibrium Price:</strong> $P_0 = 3 + 16 = 19$, so $Q_0 P_0 = 76$.",
-                "<strong>Producer's Surplus:</strong> $PS = 76 - \\int_0^4 (3 + Q^2)\\,dQ = 76 - \\frac{100}{3} = \\mathbf{\\frac{128}{3} \\approx 42.667}$.",
-                "<strong>Consumer's Surplus:</strong> $CS = \\int_0^4 (35 - Q^2)\\,dQ - 76 = \\frac{356}{3} - 76 = \\mathbf{\\frac{128}{3} \\approx 42.667}$."
+                "<strong>Step 1 (Equilibrium $P_D = P_S$):</strong> $35 - Q^2 = 3 + Q^2 \\implies 32 = 2Q^2 \\implies Q^2 = 16 \\implies \\mathbf{Q_0 = 4}$ (ignore $-4$ since quantity is positive).",
+                "<strong>Step 2 (Equilibrium Price & Rectangle $Q_0 P_0$):</strong> Plug $Q_0=4$ into either curve: $P_0 = 3 + 4^2 = \\mathbf{19}$. Rectangle $Q_0 P_0 = 4 \\times 19 = \\mathbf{76}$.",
+                "<strong>Step 3 (Producer's Surplus $= Q_0P_0 - \\int_0^{Q_0} P_S\\,dQ$):</strong><br>$\\int_0^4 (3 + Q^2)\\,dQ = \\left[3Q + \\frac{Q^3}{3}\\right]_0^4 = 12 + \\frac{64}{3} = \\frac{100}{3}$.<br>$PS = 76 - \\frac{100}{3} = \\mathbf{\\frac{128}{3} \\approx 42.667}$ (Positive ✓).",
+                "<strong>Step 4 (Consumer's Surplus $= \\int_0^{Q_0} P_D\\,dQ - Q_0P_0$):</strong><br>$\\int_0^4 (35 - Q^2)\\,dQ = \\left[35Q - \\frac{Q^3}{3}\\right]_0^4 = 140 - \\frac{64}{3} = \\frac{356}{3}$.<br>$CS = \\frac{356}{3} - 76 = \\mathbf{\\frac{128}{3} \\approx 42.667}$ (Positive ✓)."
               ]
             },
             {
@@ -770,9 +1158,10 @@
               "accent": "b",
               "title": "Consumption from $MPC = 0.5 + \\frac{2}{Y^{0.5}}$ ($C=20$ when $Y=0$, find $C$ at $Y=16$)",
               "steps": [
-                "Rewrite $MPC = 0.5 + 2Y^{-0.5}$ and integrate: $C(Y) = 0.5Y + 4\\sqrt{Y} + c$.",
-                "Use $C(0) = 20 \\implies c = 20$.",
-                "Evaluate at $Y = 16$: $C(16) = 8 + 16 + 20 = \\mathbf{44}$."
+                "<strong>Rewrite fraction as negative power:</strong> $MPC = 0.5 + 2Y^{-0.5}$.",
+                "<strong>Integrate carefully:</strong> Power $-0.5 + 1 = +0.5$. Dividing by $0.5$ is the same as multiplying by $2$! So $2 \\div 0.5 = 4$ → $C(Y) = 0.5Y + 4Y^{0.5} + c = 0.5Y + 4\\sqrt{Y} + c$.",
+                "<strong>Find $c$ using $C(0) = 20$:</strong> $20 = 0 + 0 + c \\implies c = 20$.",
+                "<strong>Plug $Y = 16$:</strong> $C(16) = 0.5(16) + 4\\sqrt{16} + 20 = 8 + 16 + 20 = \\mathbf{44}$."
               ]
             },
             {
@@ -781,9 +1170,10 @@
               "accent": "b",
               "title": "Profit Maximization from $MR$ & $MC$ — $MC = 14Q^2 - 40Q + 20$, $MR = -20Q + 240$",
               "steps": [
-                "$TR = \\int (-20Q + 240)\\,dQ = -10Q^2 + 240Q$ ($c=0$).",
-                "$\\pi' = MR - MC = -14Q^2 + 20Q + 220 = 0 \\implies 7Q^2 - 10Q - 110 = 0 \\implies Q \\approx 4.742$.",
-                "2nd Derivative Check: $\\pi'' = -28Q + 20 \\approx -112.8 < 0 \\implies$ Maximum!"
+                "<strong>Total Revenue (if asked):</strong> $TR = \\int (-20Q + 240)\\,dQ = -10Q^2 + 240Q$ ($c=0$).",
+                "<strong>Shortcut for Max Profit:</strong> You don't even need $TC$ to find the best $Q$! Just use $\\pi' = MR - (MC) = (-20Q + 240) - (14Q^2 - 40Q + 20) = -14Q^2 + 20Q + 220$.",
+                "<strong>Set $\\pi' = 0$:</strong> Divide by $-2$: $7Q^2 - 10Q - 110 = 0$. Quadratic formula: $Q = \\frac{10 + \\sqrt{100 + 3080}}{14} \\approx \\mathbf{4.742}$ (keep positive root).",
+                "<strong>Smile/Frown check:</strong> $\\pi'' = -28Q + 20$; at $Q = 4.742$, $\\pi'' \\approx -112.8 < 0$ (☹️ Max ✓)."
               ]
             }
           ]
@@ -796,39 +1186,148 @@
       "accent": "c",
       "shortTitle": "Financial Mathematics",
       "title": "Chapter 6: Financial Mathematics",
-      "subtitle": "Simple interest, exact day-count, rate conversions, compound interest (annual, mismatch, and non-annual), plus interactive solver.",
+      "subtitle": "Plain-English guide to Simple Interest, Date Counting, the IAU Ordinary vs. Commercial flip, all 3 Compound Interest cases, exact calculator keystrokes, and an interactive checker.",
       "excluded": "Scope: Simple Interest + Compound Interest (NO PV / Annuities / Discount)",
-      "meta": "Book pp. 177–206 · 3 sections + Calculator",
+      "meta": "Book pp. 177–206 · 4 step-by-step lessons + Calculator",
       "sections": [
         {
-          "title": "1. 5-Second Formula Decision Flowchart",
-          "badge": "Strategy",
+          "title": "0. Simple vs. Compound Interest + 5-Second Decision Flowchart",
+          "badge": "Start Here",
+          "badgeAccent": "success",
           "blocks": [
             {
+              "type": "compare",
+              "columns": 2,
+              "cards": [
+                {
+                  "title": "💵 Simple Interest (Flat Growth)",
+                  "accent": "c",
+                  "body": "Interest is calculated <strong>ONLY on your original principal $P$</strong>.",
+                  "items": [
+                    "<strong>Keyword in question:</strong> literally says <em>'simple interest'</em> (or gives dates / days / commercial / ordinary).",
+                    "<strong>Formulas:</strong> $I = P \\cdot r \\cdot t$ and $S = P + I$."
+                  ]
+                },
+                {
+                  "title": "📈 Compound Interest (Snowball Growth)",
+                  "accent": "a",
+                  "body": "Interest gets <strong>added into the balance</strong>, so you earn interest ON interest (uses an exponent <code>^</code>).",
+                  "items": [
+                    "<strong>Keyword in question:</strong> says <em>'compound interest'</em> or <em>'interest is added every ...'</em>.",
+                    "<strong>Formulas:</strong> $S = P(1+r)^t$ or $S = P\\left(1+\\frac{r}{m}\\right)^{tm}$, then $I = S - P$."
+                  ]
+                }
+              ]
+            },
+            {
               "type": "flow",
+              "title": "5-Second Exam Decision Flowchart",
               "steps": [
                 {
                   "title": "Step 1: Simple or Compound?",
-                  "body": "Look for <strong>'simple interest'</strong> vs <strong>'compound interest'</strong> (or 'interest is added every ...')."
+                  "body": "Circle the keyword: <strong>simple</strong> vs. <strong>compound / added every...</strong>."
                 },
                 {
-                  "title": "Step 2: Simple — Fix Rate First!",
-                  "body": "Convert non-annual rate to annual $r$: Semi ($\\times 2$), 4-mo ($\\times 3$), Qtr ($\\times 4$), 2-mo ($\\times 6$), Mo ($\\times 12$)."
+                  "title": "Step 2: Simple → Fix Rate $r$ First!",
+                  "body": "Always turn $r$ into a <strong>YEARLY</strong> rate: Semi ($\\times 2$), 4-mo ($\\times 3$), Qtr ($\\times 4$), 2-mo ($\\times 6$), Mo ($\\times 12$)."
                 },
                 {
-                  "title": "Step 3: Simple — Fix Time t",
-                  "body": "Years: $t$ · Months / same day of month: $\\frac{\\text{mo}}{12}$ · Days: <strong>Commercial</strong> $\\frac{n}{360}$ · <strong>Ordinary</strong> $\\frac{n}{365}$ (simple) or $\\frac{n}{366}$ (leap)."
+                  "title": "Step 3: Simple → Fix Time $t$",
+                  "body": "Years = $t$ · Months (or same day of month!) = $\\frac{\\text{mo}}{12}$ · Days = <strong>Commercial</strong> $\\frac{n}{360}$ or <strong>Ordinary</strong> $\\frac{n}{365}$ (simple) / $\\frac{n}{366}$ (leap)."
                 },
                 {
-                  "title": "Step 4: Compound — Check Adding Period!",
-                  "body": "<strong>Added yearly + non-annual rate:</strong> multiply $r$ to annual, $S=P(1+r)^t$.<br><strong>Annual rate + added $m$ times/yr:</strong> $S=P(1+\\frac{r}{m})^{tm}$."
+                  "title": "Step 4: Compound → Which of the 3 Cases?",
+                  "body": "1) Annual + added yearly → $(1+r)^t$<br>2) Non-annual rate + added yearly (<strong>Mismatch!</strong>) → multiply $r$ to annual, use $(1+r)^t$<br>3) Annual rate + added $m$ times/yr → $\\left(1+\\frac{r}{m}\\right)^{tm}$."
                 }
               ]
             }
           ]
         },
         {
-          "title": "2. Month Days Reference & Date Counting Formula (Book pp. 186–188)",
+          "title": "1. Simple Interest: The Universal 3-Step Recipe & IAU Book Traps",
+          "badge": "Trap Alert",
+          "badgeAccent": "trap",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Rate Wording in Question",
+                "Periods Per Year",
+                "Multiply By → Annual Rate $r$"
+              ],
+              "rows": [
+                [
+                  "Annually / per year",
+                  "1",
+                  "$\\times 1$ (already annual)"
+                ],
+                [
+                  "Semi-annually / every 6 months",
+                  "2",
+                  "$\\times 2$ (e.g. $3\\%$ semi-ann → $6\\%$)"
+                ],
+                [
+                  "Every 4 months",
+                  "3",
+                  "$\\times 3$ (e.g. $4\\%$ every 4 mo → $12\\%$)"
+                ],
+                [
+                  "Quarterly / every 3 months",
+                  "4",
+                  "$\\times 4$ (e.g. $2\\%$ quarterly → $8\\%$)"
+                ],
+                [
+                  "Every 2 months",
+                  "6",
+                  "$\\times 6$ (e.g. $1.5\\%$ every 2 mo → $9\\%$)"
+                ],
+                [
+                  "Monthly / per month",
+                  "12",
+                  "$\\times 12$ (e.g. $2\\%$ monthly → $24\\%$)"
+                ]
+              ]
+            },
+            {
+              "type": "compare",
+              "columns": 2,
+              "cards": [
+                {
+                  "title": "🧠 Memory Hook: Ordinary vs. Commercial (IAU Book!)",
+                  "accent": "red",
+                  "items": [
+                    "<strong>C</strong>ommercial = <strong>C</strong>lean round <strong>360</strong> ($\\frac{n}{360}$ ALWAYS — even in leap years!).",
+                    "<strong>O</strong>rdinary = <strong>O</strong>rdinary real calendar: <strong>365</strong> (simple year) or <strong>366</strong> (leap year).",
+                    "<em>Never use Google's US textbook rule here — your IAU exam follows your book!</em>"
+                  ]
+                },
+                {
+                  "title": "📅 Memory Hook: Same Day of Month = Exact Months!",
+                  "accent": "warn",
+                  "items": [
+                    "Check the day number FIRST! <strong>Feb 18 → Aug 18</strong> (both 18th!) = <strong>6 months ($\\frac{6}{12}$)</strong>.",
+                    "<strong>Jan 2, 2023 → Oct 2, 2024</strong> (both 2nd!) = 12 + 9 = <strong>21 months ($\\frac{21}{12}$)</strong>.",
+                    "Do NOT count days when both dates share the same day of the month!"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Multiple Deposits · Q 6/27",
+              "accent": "c",
+              "title": "Step-by-Step: Several Amounts at $2\\%$ Semi-Annually (Commercial)",
+              "intro": "Deposits: $1000$ SAR for $200$d, $1200$ SAR for $250$d, $1500$ SAR for $310$d. Find total $I_c$ and $S$.",
+              "steps": [
+                "<strong>Step 1 (Fix Rate First):</strong> $2\\%$ semi-annually $\\times 2 = \\mathbf{4\\%}$ annually ($0.04$).",
+                "<strong>Step 2 (Find each $I_i$ using Commercial $\\div 360$):</strong><br>• $I_1 = 1000 \\times 0.04 \\times \\frac{200}{360} = 22.222$ SAR<br>• $I_2 = 1200 \\times 0.04 \\times \\frac{250}{360} = 33.333$ SAR<br>• $I_3 = 1500 \\times 0.04 \\times \\frac{310}{360} = 51.667$ SAR",
+                "<strong>Step 3 (Sum all interests & all principals):</strong><br>• Total $I_c = 22.222 + 33.333 + 51.667 = \\mathbf{107.222\\text{ SAR}}$<br>• Total $P = 1000 + 1200 + 1500 = 3700$ SAR<br>• Total $S = 3700 + 107.222 = \\mathbf{3,807.222\\text{ SAR}}$."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "2. Counting Exact Days Between Two Dates (Zero-Error 3-Box Method)",
           "badge": "Reference",
           "blocks": [
             {
@@ -886,8 +1385,15 @@
               ]
             },
             {
-              "type": "text",
-              "body": "<strong>*Leap Year Test:</strong> Year $\\div 4$ has no remainder (2016, 2020, 2024, 2028 &rarr; Feb = 29, Ordinary divisor = 366).<br><strong>Day Count Formula:</strong> $n = (\\text{days in start month} - \\text{start day}) + (\\text{full months between}) + (\\text{end day})$."
+              "type": "callout",
+              "variant": "info",
+              "title": "✋ The 3-Box Day Counting Method (Never Off By 1 Day Again!)",
+              "body": "<strong>First check Leap Year:</strong> Divide the year by $4$ on your calculator. No decimals (2016, 2020, 2024, 2028)? → <strong>Leap Year</strong> (Feb = <strong>29</strong>, Ordinary $\\div 366$). Has decimals (2017, 2023, 2025, 2026)? → <strong>Simple Year</strong> (Feb = <strong>28</strong>, Ordinary $\\div 365$).",
+              "items": [
+                "<strong>Box 1 (Start month leftover):</strong> $(\\text{Total days in start month}) - (\\text{Start day})$. <em>(You never count the deposit day itself!)</em>",
+                "<strong>Box 2 (Full months strictly in between):</strong> List EVERY month between start and end and write its days (30, 31, or Feb 28/29).",
+                "<strong>Box 3 (End month):</strong> Just add the <strong>end day</strong> number!"
+              ]
             },
             {
               "type": "grid",
@@ -895,28 +1401,96 @@
               "items": [
                 {
                   "type": "example",
-                  "badge": "Ex 10 · p. 187",
+                  "badge": "Leap Year · Ex 10",
                   "accent": "c",
-                  "title": "Leap Year Ordinary: 10,000 SAR, 14%, Jan 16, 2016 → Sep 12, 2016",
+                  "title": "10,000 SAR, 14%, Jan 16, 2016 → Sep 12, 2016 (Ordinary)",
                   "steps": [
-                    "2016 is a leap year ($2016 \\div 4 = 504$) &rarr; Feb = 29, divisor = 366.",
-                    "$n = (31-16) + 29 + 31 + 30 + 31 + 30 + 31 + 31 + 12 = 240$ days.",
-                    "$I_o = 10000 \\times 0.14 \\times \\frac{240}{366} = \\mathbf{918.033\\text{ SAR}}$, $S = \\mathbf{10,918.033\\text{ SAR}}$."
+                    "<strong>Leap check:</strong> $2016 \\div 4 = 504$ (whole number!) → <strong>Leap Year</strong> (Feb = 29, Ordinary $\\div 366$).",
+                    "<strong>3 Boxes:</strong> Box 1 (Jan): $31 - 16 = 15$. Box 2 (Feb→Aug): $29 + 31 + 30 + 31 + 30 + 31 + 31 = 213$. Box 3 (Sep): $12$.",
+                    "<strong>Total days:</strong> $n = 15 + 213 + 12 = \\mathbf{240\\text{ days}}$.",
+                    "<strong>Interest & Amount:</strong> $I_o = 10000 \\times 0.14 \\times \\frac{240}{366} = \\mathbf{918.033\\text{ SAR}}$, $S = \\mathbf{10,918.033\\text{ SAR}}$."
                   ]
                 },
                 {
                   "type": "example",
-                  "badge": "Ex 22 & 25",
+                  "badge": "Simple Year · Q 6/18",
                   "accent": "c",
-                  "title": "Compound Mismatch vs. Non-Annual Compounding",
-                  "body": "<p style='margin-top:0;'><strong>Mismatch (Ex 22, p. 194):</strong> 8,000 SAR at 5% semi-annually, <em>added every year</em>, 3 yrs &rarr; $r = 10\\%$, $S = 8000(1.10)^3 = \\mathbf{10,648\\text{ SAR}}$, $I = 2,648$ SAR.</p><p style='margin-bottom:0;'><strong>Non-Annual (Ex 25, p. 196):</strong> 3,500 SAR at 12% annually, <em>added every 3 months</em> ($m=4$), 4 yrs &rarr; $\\frac{r}{m}=3\\%$, $tm=16$, $S = 3500(1.03)^{16} = \\mathbf{5,616.473\\text{ SAR}}$.</p>"
+                  "title": "Same Dates in 2023! Jan 16, 2023 → Sep 12, 2023 (15,000 SAR, 12%)",
+                  "steps": [
+                    "<strong>Leap check:</strong> $2023 \\div 4 = 505.75$ (decimal!) → <strong>Simple Year</strong> (Feb = 28, Ordinary $\\div 365$).",
+                    "<strong>3 Boxes:</strong> $n = (31-16) + 28 + 31 + 30 + 31 + 30 + 31 + 31 + 12 = \\mathbf{239\\text{ days}}$ (1 day less than 2016!).",
+                    "<strong>Ordinary ($\\div 365$):</strong> $I_o = 15000 \\times 0.12 \\times \\frac{239}{365} = \\mathbf{1,178.630\\text{ SAR}}$, $S = \\mathbf{16,178.630\\text{ SAR}}$."
+                  ]
                 }
               ]
             }
           ]
         },
         {
-          "title": "3. Interactive Financial Math Checker",
+          "title": "3. Compound Interest: All 3 Cases + Exact Calculator Keystrokes",
+          "badge": "High-Yield",
+          "badgeAccent": "hl",
+          "blocks": [
+            {
+              "type": "compare",
+              "columns": 3,
+              "cards": [
+                {
+                  "title": "Case 1: Standard Annual",
+                  "accent": "a",
+                  "body": "<em>\"$10\\%$ annually, added every year, $5$ yrs\"</em>",
+                  "items": [
+                    "Formula: $S = P(1 + r)^t$",
+                    "Plug straight in: $S = P(1.10)^5$",
+                    "Interest: $I = S - P$"
+                  ]
+                },
+                {
+                  "title": "Case 2: Mismatch Rule (IAU Trap!)",
+                  "accent": "red",
+                  "body": "<em>\"$6\\%$ semi-annually, <strong>added every year</strong>, $3$ yrs\"</em>",
+                  "items": [
+                    "Rate is non-annual, but compounding is YEARLY!",
+                    "<strong>Multiply rate to annual first:</strong> $6\\% \\times 2 = 12\\%$",
+                    "Then use Case 1: $S = P(1.12)^3$"
+                  ]
+                },
+                {
+                  "title": "Case 3: Non-Annual Compounding",
+                  "accent": "b",
+                  "body": "<em>\"$12\\%$ annually, <strong>added every 3 months</strong>, $4$ yrs\"</em>",
+                  "items": [
+                    "Find $m$: 6-mo=$2$, 4-mo=$3$, 3-mo=$4$, Mo=$12$",
+                    "<strong>Divide rate by $m$</strong> & <strong>multiply years by $m$</strong>",
+                    "$S = P\\left(1 + \\frac{0.12}{4}\\right)^{4 \\times 4} = P(1.03)^{16}$"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "formula",
+              "title": "🧮 Exact Scientific Calculator Keystrokes (Zero Parenthesis Errors!)",
+              "items": [
+                "<strong>For $S = 5800\\left(1 + \\frac{0.10}{3}\\right)^{15}$:</strong> Type <code>5800 × ( 1 + 0.10 ÷ 3 ) ^ 15 =</code> → <strong>9,484.940</strong>. <em>(Never round $0.10 \\div 3$ early to $0.033$ — let the calculator keep all digits!)</em>",
+                "<strong>Check whether the question asks for $S$ (Total Amount) or $I$ (Compound Interest)!</strong> Compound formulas ALWAYS output $S$ first — if the question asks for <strong>Interest $I$</strong>, you MUST subtract $P$ at the end: <strong>$I = S - P$</strong>!",
+                "<strong>Scale Factor Quick Formula (Book p. 193):</strong> $SF = \\frac{V_{\\text{new}}}{V_{\\text{old}}} = 1 + r$ (increase) or $1 - r$ (decrease)."
+              ]
+            },
+            {
+              "type": "example",
+              "badge": "Ex 22 vs Ex 25",
+              "accent": "c",
+              "title": "Side-by-Side Walkthrough: Mismatch Rule vs. Quarterly Compounding",
+              "steps": [
+                "<strong>Case 2 — Mismatch (Book Ex. 22, p. 194):</strong> $8,000$ SAR at $5\\%$ semi-annually, <em>added every year</em>, $3$ years.<br>→ Step 1: Convert rate to annual ($5\\% \\times 2 = 10\\%$).<br>→ Step 2: $S = 8000(1 + 0.10)^3 = 8000(1.331) = \\mathbf{10,648\\text{ SAR}}$.<br>→ Step 3: $I = 10648 - 8000 = \\mathbf{2,648\\text{ SAR}}$.",
+                "<strong>Case 3 — Quarterly (Book Ex. 25, p. 196):</strong> $3,500$ SAR at $12\\%$ annually, <em>added every 3 months</em>, $4$ years.<br>→ Step 1: Every 3 months means $m = 12 \\div 3 = 4$ times/year.<br>→ Step 2: Rate per period $= 12\\% \\div 4 = 3\\%$ ($0.03$). Total periods $= 4 \\times 4 = 16$.<br>→ Step 3: $S = 3500(1.03)^{16} = \\mathbf{5,616.473\\text{ SAR}}$; $I = 5616.473 - 3500 = \\mathbf{2,116.473\\text{ SAR}}$."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "4. Interactive Book-Accurate Financial Math Checker",
           "badge": "Interactive Tool",
           "badgeAccent": "success",
           "blocks": [
@@ -2257,5 +2831,346 @@
         }
       ]
     }
-  ]
+  ],
+  "flashcards": [
+    {
+      "id": "mfc1",
+      "ch": "ch4",
+      "tag": "Algebra Prep",
+      "front": "How do you rewrite $\\frac{6}{\\sqrt{x^3}}$ as a clean power BEFORE differentiating?",
+      "back": "$6x^{-3/2}$ — turn $\\sqrt{x^3}$ into $x^{3/2}$ (inside power on top, root on bottom), then move $x$ upstairs by flipping the exponent sign to minus.",
+      "tip": "Always rewrite roots and bottom $x$'s FIRST before touching the Power Rule!"
+    },
+    {
+      "id": "mfc2",
+      "ch": "ch4",
+      "tag": "Quotient Rule",
+      "front": "What is the Quotient Rule for $\\left(\\frac{f_1}{f_2}\\right)'$ — and what is the #1 mistake?",
+      "back": "$\\frac{f_1' f_2 - f_1 f_2'}{(f_2)^2}$. #1 mistake: putting $+$ instead of $-$ or swapping the order of the numerator!",
+      "tip": "Always start with (Top)' × Bottom FIRST, then MINUS."
+    },
+    {
+      "id": "mfc3",
+      "ch": "ch4",
+      "tag": "Chain Rule",
+      "front": "In plain English, how do you differentiate $[f(x)]^n$ (Chain Rule)?",
+      "back": "Differentiate the outside power (bring $n$ down, subtract $1$, keep inside untouched), then multiply by the derivative of the inside: $n[f(x)]^{n-1} \\cdot f'(x)$.",
+      "tip": "Peel the onion: Outside × Inside'!"
+    },
+    {
+      "id": "mfc4",
+      "ch": "ch4",
+      "tag": "Exp & Log",
+      "front": "What are the derivatives of $e^{f(x)}$ and $\\log(f(x))$ (IAU book convention)?",
+      "back": "• $(e^{f(x)})' = e^{f(x)} \\cdot f'(x)$ (copy-paste, then × exponent's derivative).<br>• $(\\log(f(x)))' = \\frac{f'(x)}{f(x)}$ (derivative on top, original inside on bottom).",
+      "tip": "Your book writes $\\log$ to mean natural log $\\ln$! Shortcut: $\\log(1/u) = -\\log(u)$."
+    },
+    {
+      "id": "mfc5",
+      "ch": "ch4",
+      "tag": "Implicit",
+      "front": "When differentiating an equation like $2x^2 + y^2 = 10xy$ implicitly, what is the golden rule?",
+      "back": "Differentiate every term with respect to $x$, and multiply by $y'$ EVERY time you differentiate a $y$ term (and use Product Rule on $10xy$!). Then collect all $y'$ terms on one side and divide.",
+      "tip": "Answer to Q 4/8(1): $y' = \\frac{5y - 2x}{y - 5x}$."
+    },
+    {
+      "id": "mfc6",
+      "ch": "ch4",
+      "tag": "Smile/Frown Test",
+      "front": "After solving $y' = 0$, how does $y''$ tell you Maximum vs. Minimum without graphing?",
+      "back": "• $y'' < 0$ (Negative = Sad Frown ☹️) → <strong>Maximum</strong>!<br>• $y'' > 0$ (Positive = Happy Smile 😊) → <strong>Minimum</strong>!",
+      "tip": "Then plug $x$ into the ORIGINAL $y$ (never $y'$ or $y''$) to get the max/min value!"
+    },
+    {
+      "id": "mfc7",
+      "ch": "ch4",
+      "tag": "Inflection Point",
+      "front": "What are the 3 steps to find an Inflection Point $(x, y)$?",
+      "back": "1) Find $y'$ and $y''$.<br>2) Set $y'' = 0$ and solve for $x$.<br>3) Plug that $x$ into the ORIGINAL equation $y = f(x)$ to write $(x, y)$.",
+      "tip": "Turning points use $y' = 0$; Inflection points use $y'' = 0$!"
+    },
+    {
+      "id": "mfc8",
+      "ch": "ch4",
+      "tag": "Business Formulas",
+      "front": "How do you build $TR$, $TC$, $AC$, and Profit $\\pi$ from $P(Q)$, $VC$, and fixed cost $k$?",
+      "back": "• $TR = Q \\cdot P(Q)$<br>• $TC = Q \\cdot VC + k$<br>• $AC = \\frac{TC}{Q}$<br>• $\\pi = TR - (TC)$",
+      "tip": "ALWAYS wrap $TC$ in parentheses when subtracting $TR - (TC)$!"
+    },
+    {
+      "id": "mfc9",
+      "ch": "ch4",
+      "tag": "Essay Checklist",
+      "front": "What equation do you solve for: (a) Max $TR$, (b) Max Profit, (c) Min $TC$, (d) Breakeven?",
+      "back": "• Max $TR$: $MR = 0$ ($TR'' < 0$)<br>• Max Profit: $\\pi' = 0$ ($\\pi'' < 0$)<br>• Min $TC$: $MC = 0$ ($TC'' > 0$)<br>• Breakeven: $\\pi = 0$ (or $TR = TC$)",
+      "tip": "Notice $\\pi' = MR - MC$, so $\\pi' = 0$ is the exact same as $MR = MC$."
+    },
+    {
+      "id": "mfc10",
+      "ch": "ch4",
+      "tag": "Consumption",
+      "front": "Given consumption $C(Y)$, how do you find $MPC$ and $MPS$?",
+      "back": "$MPC = C'(Y) = \\frac{dC}{dY}$, and $MPS = 1 - MPC$.",
+      "tip": "$MPC + MPS$ ALWAYS equals $1$ (every riyal is either spent or saved)."
+    },
+    {
+      "id": "mfc11",
+      "ch": "ch5",
+      "tag": "Trap Pair",
+      "front": "Compare $\\int \\frac{1}{x}\\,dx$ vs. $\\int \\frac{1}{x^2}\\,dx$ — which one becomes $\\ln$?",
+      "back": "• $\\int \\frac{1}{x}\\,dx = \\ln|x| + c$ (ONLY power 1 on bottom!)<br>• $\\int \\frac{1}{x^2}\\,dx = \\int x^{-2}\\,dx = -\\frac{1}{x} + c$ (Power Rule!).",
+      "tip": "Never write $\\ln|x^2|$ for $\\frac{1}{x^2}$!"
+    },
+    {
+      "id": "mfc12",
+      "ch": "ch5",
+      "tag": "Linear Power",
+      "front": "How do you integrate a linear bracket $\\int (ax + b)^n\\,dx$ (Rule 3)?",
+      "back": "$\\frac{1}{a(n+1)}(ax + b)^{n+1} + c$ — add $1$ to the power, and divide by BOTH the new power $(n+1)$ AND the coefficient $a$ of $x$.",
+      "tip": "Watch negative $a$! For $(4 - 7x)^n$, $a = -7$."
+    },
+    {
+      "id": "mfc13",
+      "ch": "ch5",
+      "tag": "Pattern Match",
+      "front": "You see $\\int (5x^2 - 100)^3 (10x)\\,dx$. Which rule & what is the instant answer?",
+      "back": "Rule 4 (Bracket × Derivative)! Since $(5x^2-100)' = 10x$ is right outside, it gets absorbed → $\\frac{1}{4}(5x^2 - 100)^4 + c$.",
+      "tip": "Always check if the derivative of the inside is sitting right next to the bracket!"
+    },
+    {
+      "id": "mfc14",
+      "ch": "ch5",
+      "tag": "Log Form",
+      "front": "You see $\\int \\frac{20x}{10x^2 - 500}\\,dx$. How do you solve it in 2 seconds?",
+      "back": "Rule 5 (Log Form)! Top ($20x$) is the exact derivative of Bottom ($10x^2 - 500$) → $\\ln|10x^2 - 500| + c$.",
+      "tip": "Top = Bottom' → instant $\\ln|\\text{Bottom}| + c$."
+    },
+    {
+      "id": "mfc15",
+      "ch": "ch5",
+      "tag": "Exponential Trap",
+      "front": "What is $\\int e^{ax+b}\\,dx$, AND what is $\\int_0^5 e^x\\,dx$?",
+      "back": "• $\\int e^{ax+b}\\,dx = \\frac{1}{a}e^{ax+b} + c$ (divide by $a$, NOT multiply!)<br>• $\\int_0^5 e^x\\,dx = e^5 - e^0 = e^5 - 1$.",
+      "tip": "Don't forget $e^0 = 1$, NOT $0$!"
+    },
+    {
+      "id": "mfc16",
+      "ch": "ch5",
+      "tag": "Area to x-Axis",
+      "front": "A question asks for 'the area between $y = -6x^2 + 12x$ and the $x$-axis' with NO bounds given. What's Step 1?",
+      "back": "Set $y = 0$ and solve for the two roots $A$ and $B$ ($-6x(x-2)=0 \\implies x=0, 2$). Those roots are your integration limits $\\int_0^2 y\\,dx$!",
+      "tip": "If the result is negative, your book keeps the minus sign and notes the curve lies below the $x$-axis."
+    },
+    {
+      "id": "mfc17",
+      "ch": "ch5",
+      "tag": "Finding c",
+      "front": "How do you find $+ c$ when integrating: (a) $MR \\to TR$, (b) $MC \\to TC$, (c) $MPC \\to C(Y)$?",
+      "back": "• $MR \\to TR$: Always $c = 0$ (zero units sold = zero revenue).<br>• $MC \\to TC$: Plug the given cost point like $TC(10)=2000$ to solve for fixed cost $c$.<br>• $MPC \\to C(Y)$: Plug $C(0)$ to get $c$.",
+      "tip": "And to get demand $P(Q)$ from $TR$: just divide $TR$ by $Q$!"
+    },
+    {
+      "id": "mfc18",
+      "ch": "ch5",
+      "tag": "Operating Hours",
+      "front": "What integral limits give: (a) First 20 hours, (b) During the 7th hour, (c) During the 10th hour?",
+      "back": "• First 20 hours: $\\int_0^{20} MC\\,dQ$<br>• During the 7th hour: $\\int_6^7 MC\\,dQ$<br>• During the 10th hour: $\\int_9^{10} MC\\,dQ$",
+      "tip": "During the $k$-th hour is ALWAYS $\\int_{k-1}^k$!"
+    },
+    {
+      "id": "mfc19",
+      "ch": "ch5",
+      "tag": "Surpluses",
+      "front": "Write the exact formulas for Producer's Surplus ($PS$) and Consumer's Surplus ($CS$) under pure competition.",
+      "back": "First solve $P_D = P_S$ for $(Q_0, P_0)$.<br>• $PS = Q_0 P_0 - \\int_0^{Q_0} P_S\\,dQ$<br>• $CS = \\int_0^{Q_0} P_D\\,dQ - Q_0 P_0$",
+      "tip": "Sanity check: BOTH $PS$ and $CS$ must be POSITIVE! Negative means you subtracted backwards."
+    },
+    {
+      "id": "mfc20",
+      "ch": "ch5",
+      "tag": "Sanity Check",
+      "front": "How can you guarantee an indefinite integral MCQ or essay answer is 100% right before moving on?",
+      "back": "Differentiate your answer! If the derivative matches the integrand inside $\\int$, your integral is guaranteed correct.",
+      "tip": "Works even backwards on MCQs — differentiate the 4 choices if stuck!"
+    },
+    {
+      "id": "mfc21",
+      "ch": "ch6",
+      "tag": "IAU Book Flip",
+      "front": "In your IAU textbook, what do you divide days $n$ by for Ordinary Interest ($I_o$) vs. Commercial Interest ($I_c$)?",
+      "back": "• <strong>Ordinary ($I_o$)</strong> = $\\div 365$ (simple year) or $\\div 366$ (leap year).<br>• <strong>Commercial ($I_c$)</strong> = $\\div 360$ ALWAYS.",
+      "tip": "Memory hook: Commercial = Clean 360; Ordinary = Ordinary calendar (365/366)!"
+    },
+    {
+      "id": "mfc22",
+      "ch": "ch6",
+      "tag": "Same-Day Trap",
+      "front": "A deposit runs from Jan 2, 2023 to Oct 2, 2024 at simple interest. What is $t$?",
+      "back": "Same day of month (2nd to 2nd) → exact months! $12 + 9 = 21$ months, so $t = \\frac{21}{12}$.",
+      "tip": "NEVER count days when deposit & withdrawal share the exact same day of the month!"
+    },
+    {
+      "id": "mfc23",
+      "ch": "ch6",
+      "tag": "Rate Multipliers",
+      "front": "What do you multiply a simple rate by to convert it to an annual rate: Semi-annual, Every 4 mo, Quarterly, Every 2 mo, Monthly?",
+      "back": "Semi $\\times 2$ · 4-mo $\\times 3$ · Quarterly $\\times 4$ · 2-mo $\\times 6$ · Monthly $\\times 12$.",
+      "tip": "Always divide 12 by the number of months in the stated period (e.g. $12 \\div 2 = 6$)."
+    },
+    {
+      "id": "mfc24",
+      "ch": "ch6",
+      "tag": "Leap Year Rule",
+      "front": "How do you test for a leap year, and how does it affect Commercial vs. Ordinary interest?",
+      "back": "Divide the year by $4$ — no remainder (2016, 2020, 2024, 2028) = Leap Year → Feb has <strong>29 days</strong> when counting $n$ for BOTH! Then Ordinary divides by <strong>366</strong> while Commercial still divides by <strong>360</strong>.",
+      "tip": "2023 and 2025 are simple years (Feb = 28, Ordinary ÷ 365)."
+    },
+    {
+      "id": "mfc25",
+      "ch": "ch6",
+      "tag": "3-Box Days",
+      "front": "What is the 3-Box formula for counting exact days $n$ between two dates?",
+      "back": "$n = (\\text{Days in start month} - \\text{Start day}) + (\\text{Full months between}) + (\\text{End day})$.",
+      "tip": "Months with 30 days: Apr, Jun, Sep, Nov. Feb = 28 (or 29 leap). All others = 31."
+    },
+    {
+      "id": "mfc26",
+      "ch": "ch6",
+      "tag": "Several Amounts",
+      "front": "How do you compute total interest $I$ and total amount $S$ for 3 separate simple-interest deposits?",
+      "back": "1) Convert $r$ to annual.<br>2) Compute each $I_i = P_i r t_i$ and add them: $I = I_1 + I_2 + I_3$.<br>3) Add all principals plus total interest: $S = (P_1 + P_2 + P_3) + I$.",
+      "tip": "Don't forget to sum ALL principals $P_i$ when finding $S$!"
+    },
+    {
+      "id": "mfc27",
+      "ch": "ch6",
+      "tag": "Compound Mismatch",
+      "front": "10,000 SAR at 6% compound interest semi-annually, <em>interest added every year</em>, for 3 years. What formula do you use?",
+      "back": "Book Mismatch Rule (pp. 194–195): convert stated rate to annual ($6\\% \\times 2 = 12\\%$), then compound yearly: $S = 10000(1.12)^3 = 14,049.28$ SAR.",
+      "tip": "Added every YEAR + non-annual rate → multiply rate to annual, keep exponent $= t$!"
+    },
+    {
+      "id": "mfc28",
+      "ch": "ch6",
+      "tag": "Non-Annual Compound",
+      "front": "5,500 SAR at 10% annually, <em>added every 3 months</em>, for 5 years. What are $m$, $r/m$, and $tm$?",
+      "back": "Every 3 months → $m = 4$.<br>• $\\frac{r}{m} = \\frac{10\\%}{4} = 2.5\\% = 0.025$<br>• $t \\times m = 5 \\times 4 = 20$<br>• $S = 5500(1.025)^{20} = 9,012.390$ SAR.",
+      "tip": "Compounding values: 6-mo ($m=2$), 4-mo ($m=3$), 3-mo ($m=4$), Monthly ($m=12$)."
+    },
+    {
+      "id": "mfc29",
+      "ch": "ch6",
+      "tag": "S vs I Trap",
+      "front": "You just typed $P(1 + r/m)^{tm}$ into your calculator. Did you find Compound Interest $I$ or Total Amount $S$?",
+      "back": "You found <strong>Total Amount $S$</strong>! If the question asks for <strong>Compound Interest $I$</strong>, you MUST subtract $P$: $I = S - P$!",
+      "tip": "MCQs almost ALWAYS include BOTH $S$ and $I$ as choices — re-read which one is asked!"
+    },
+    {
+      "id": "mfc30",
+      "ch": "ch6",
+      "tag": "Scale Factor",
+      "front": "What is the Scale Factor ($SF$) formula on Book p. 193?",
+      "back": "$SF = \\frac{V_{\\text{new}}}{V_{\\text{old}}} = 1 + r$ (for an increase of $r$) or $1 - r$ (for a decrease of $r$).",
+      "tip": "Example: a 12% increase has $SF = 1.12$; a 15% decrease has $SF = 0.85$."
+    }
+  ],
+  "cram": {
+    "title": "☀️ Sunday-Morning 1-Page Exam Survival Sheet",
+    "subtitle": "Skim this once Saturday night and once Sunday morning before walking into the exam hall.",
+    "cards": [
+      {
+        "title": "🚨 6 Deadly IAU Exam Traps (Read First!)",
+        "variant": "alert",
+        "fullSpan": true,
+        "blocks": [
+          {
+            "type": "grid",
+            "columns": 2,
+            "items": [
+              {
+                "type": "callout",
+                "variant": "danger",
+                "body": "<strong>1. Ordinary vs. Commercial is FLIPPED:</strong> Ordinary = $\\div 365$ (simple) / $\\div 366$ (leap) · Commercial = $\\div 360$.<br><strong>2. Same Day of Month = Exact Months:</strong> Feb 18 → Aug 18 is $\\frac{6}{12}$, NOT day-counting!<br><strong>3. Compound Mismatch:</strong> Non-annual rate + <em>added yearly</em> → multiply $r$ to annual, use $(1+r)^t$."
+              },
+              {
+                "type": "callout",
+                "variant": "danger",
+                "body": "<strong>4. During the $k$-th Hour = $\\int_{k-1}^k$:</strong> 7th hour is $\\int_6^7$, NOT $\\int_0^7$!<br><strong>5. Don't forget $e^0 = 1$:</strong> $\\int_0^5 e^x\\,dx = e^5 - 1$ (NOT $e^5$!).<br><strong>6. Re-read $S$ vs. $I$:</strong> Compound formula gives $S$; subtract $P$ if it asks for interest $I$!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "📘 Ch 4: Differentiation Speed Card",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "info",
+            "items": [
+              "<strong>Rewrite FIRST:</strong> $\\sqrt[n]{x^m} = x^{m/n}$ · $\\frac{k}{x^n} = kx^{-n}$",
+              "<strong>Product:</strong> $f_1'f_2 + f_1f_2'$ · <strong>Quotient:</strong> $\\frac{\\text{Top}'\\text{Bot} - \\text{Top}\\text{Bot}'}{\\text{Bot}^2}$",
+              "<strong>Chain:</strong> $n[f(x)]^{n-1}f'(x)$ · <strong>Exp:</strong> $e^{f(x)}f'(x)$ · <strong>Log:</strong> $\\frac{f'(x)}{f(x)}$",
+              "<strong>Turning Points:</strong> Solve $y'=0$ → $y''<0$ ☹️ Max, $y''>0$ 😊 Min → plug $x$ into ORIGINAL $y$!",
+              "<strong>Inflection:</strong> Solve $y''=0$ → plug $x$ into ORIGINAL $y$ → write $(x,y)$.",
+              "<strong>Business Essay:</strong> $TR = Q\\cdot P$, $TC = Q\\cdot VC + k$, $\\pi = TR - (TC)$, $MPC = C'$, $MPS = 1 - MPC$."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "📗 Ch 5: Integration Speed Card",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "teal",
+            "items": [
+              "<strong>Power ($n\\neq -1$):</strong> $\\frac{1}{n+1}x^{n+1}+c$ · <strong>ONLY $\\frac{1}{x}$:</strong> $\\ln|x|+c$",
+              "<strong>Linear $(ax+b)^n$:</strong> divide by $a(n+1)$ · <strong>$e^{ax+b}$:</strong> $\\frac{1}{a}e^{ax+b}+c$",
+              "<strong>$[f(x)]^n f'(x)$:</strong> $\\frac{1}{n+1}[f(x)]^{n+1}+c$ · <strong>$\\frac{f'(x)}{f(x)}$:</strong> $\\ln|f(x)|+c$",
+              "<strong>Definite:</strong> $F(\\text{Top}) - F(\\text{Bottom})$ · <strong>Area:</strong> set $y=0$ for roots!",
+              "<strong>Find $c$:</strong> $MR\\to TR$ ($c=0$, $P=TR/Q$) · $MC\\to TC$ (use $TC(q_0)$) · $MPC\\to C$ (use $C(0)$).",
+              "<strong>Surpluses ($P_D=P_S$):</strong> $PS = Q_0P_0 - \\int_0^{Q_0}P_S$ · $CS = \\int_0^{Q_0}P_D - Q_0P_0$ (both $>0$!)."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "📙 Ch 6: Financial Math Speed Card",
+        "fullSpan": true,
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Situation",
+              "Formula",
+              "Key Check"
+            ],
+            "rows": [
+              [
+                "Simple Interest (Years / Months)",
+                "$I = P\\cdot r\\cdot t$, $S = P + I$",
+                "Convert $r$ to ANNUAL first (Semi $\\times 2$, 4-mo $\\times 3$, Qtr $\\times 4$, 2-mo $\\times 6$, Mo $\\times 12$)."
+              ],
+              [
+                "Simple Interest (Days)",
+                "Commercial: $\\frac{n}{360}$ · Ordinary: $\\frac{n}{365}$ or $\\frac{n}{366}$",
+                "3-Box Day Count: $(M_{\\text{start}} - d_1) + \\text{full months} + d_2$. Leap year (yr $\\div 4$) → Feb = 29."
+              ],
+              [
+                "Compound Annual / Mismatch",
+                "$S = P(1 + r)^t$, $I = S - P$",
+                "If non-annual rate is <em>added yearly</em>, multiply $r$ to annual FIRST!"
+              ],
+              [
+                "Compound Non-Annual ($m$)",
+                "$S = P\\left(1 + \\frac{r}{m}\\right)^{tm}$, $I = S - P$",
+                "6-mo: $m=2$ · 4-mo: $m=3$ · 3-mo: $m=4$ · Monthly: $m=12$. Don't round $r/m$ early!"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }
